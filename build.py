@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """Generate the LDI website. Edit people.json (or the text below), then run: python3 build.py"""
 import json
+import re
 import unicodedata
+from itertools import groupby
 from html import escape as e
 from pathlib import Path
 
@@ -24,9 +26,10 @@ GROUP = "Language and Data Intelligence"
 ICONS = {
     "home": "M12 3 2 11.5h3V21h5.5v-6h3v6H19v-9.5h3z",
     "people": "M8.5 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zm8 0a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM1 20c0-4 3.4-6.5 7.5-6.5S16 16 16 20zm17 0h5c0-3.6-2.8-6-6.5-6l-1 .1C17.200 15.500 18 17.500 18 20z",
+    "publications": "M3 4c3.500-1 6.500-.5 8.200 1v15C9.500 18.500 6.500 18 3 19zm18 0c-3.500-1-6.500-.5-8.200 1v15c1.700-1.500 4.700-2 8.200-1z",
     "contact": "M2 5h20v1.500l-10 6.500L2 6.500zm0 4 10 6.500L22 9v10H2z",
 }
-NAV = [("index.html", "home", "Home"), ("people.html", "people", "People"), ("contact.html", "contact", "Contact")]
+NAV = [("index.html", "home", "Home"), ("people.html", "people", "People"), ("publications.html", "publications", "Publications"), ("contact.html", "contact", "Contact")]
 # (keyword, icon path: 24x24 outline)
 KEYWORDS = [
     ("Machine Learning", "M4 20 20 4M6 7h.01M10 5h.01M6 12h.01M13 18h.01M18 12h.01M18 18h.01"),
@@ -129,6 +132,47 @@ page("people.html", "People", """<div class="pagehead"><div class="wrap"><p clas
     + section("PhD Students", cards(PEOPLE["phd"]), "shade")
     + section("Visiting Researchers", cards(PEOPLE["visiting"]))
     + section("Collaborators", cards(PEOPLE["collaborators"]), "shade"))
+
+
+def letters(s):
+    return "".join(c for c in unicodedata.normalize("NFKD", s).casefold() if c.isalpha())
+
+
+def authors_html(pub, limit=12):
+    """Authors as "Y. He", primary members in bold; long lists keep the first few authors and the members."""
+    keys = set()
+    for m in PEOPLE["primary"]:
+        if m["name"] in pub["members"]:
+            words = [w for w in m["name"].split() if w not in ("Dr", "Professor")]
+            keys.add((letters(m.get("surname") or words[-1]), words[0][0]))
+    out, skipped = [], False
+    for n, author in enumerate(pub["authors"]):
+        surname, _, initials = author.partition(", ")
+        ours = (letters(surname), initials[:1]) in keys
+        if len(pub["authors"]) > limit and n >= 6 and not ours:
+            skipped = True
+            continue
+        name = e(f"{initials} {surname}".strip()).replace(" ", "&nbsp;")
+        out.append(("… " if skipped else "") + (f"<b>{name}</b>" if ours else name))
+        skipped = False
+    return ", ".join(out) + (" et&nbsp;al." if skipped else "")
+
+
+def pub_html(p):
+    venue = p["venue"]
+    if venue.isupper():
+        venue = re.sub(r"\b(Of|In|And|For|The)\b", lambda m: m[0].lower(), venue.title())
+    meta = [f"<i>{e(venue)}</i>" if venue else "", e(p["when"]).replace(" ", "&nbsp;"), "In&nbsp;press" if p["in_press"] else ""]
+    return (f'<li><h3><a href="{e(p["url"])}">{e(p["title"])}</a></h3><p>{authors_html(p)}</p>'
+            f'<p class="meta">{" &middot; ".join(m for m in meta if m)}</p></li>')
+
+
+PUBS = json.loads((ROOT / "publications.json").read_text(encoding="utf-8"))
+years = groupby(PUBS["publications"], key=lambda p: p["date"][:4])
+page("publications.html", "Publications", """<div class="pagehead"><div class="wrap"><p class="eyebrow">King's College London &middot; Department of Informatics</p><h1>Publications</h1>
+<p>Publications by our primary members from the last two years, taken from <a href="https://kclpure.kcl.ac.uk/portal/">King's research portal</a>. Names of primary members are in bold.</p>
+</div></div>
+""" + "".join(section(y, '<ul class="pubs">' + "\n".join(map(pub_html, group)) + "</ul>", "shade" if i % 2 else "") for i, (y, group) in enumerate(years)))
 
 page("contact.html", "Contact", """<div class="pagehead"><div class="wrap"><p class="eyebrow">King's College London &middot; Department of Informatics</p><h1>Contact</h1>
 <p>To get in touch about research, collaboration or PhD opportunities, please contact the relevant academic directly: their email addresses are on the profiles linked from our <a href="people.html">People</a> page.</p>

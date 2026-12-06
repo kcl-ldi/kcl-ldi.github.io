@@ -42,6 +42,7 @@ section{padding:84px 0 64px}section.shade{background:#f5f5f5}
 .role{font-style:italic;margin:4px 0 6px}
 .card h3+p:not(.role){margin-top:4px}
 .card p:last-child{margin-bottom:0}
+.pubs li+li{margin-top:22px}.pubs h3{font-size:18px;font-weight:400;line-height:1.35}.pubs p{font-size:15px;line-height:1.45;margin:4px 0 0}.pubs .meta{color:#666}
 .more{margin-top:32px;text-align:center}
 address{font-style:normal;text-align:center}
 @media(max-width:1259px){.intro{grid-template-columns:minmax(0,1fr) minmax(0,1.500fr)}}
@@ -49,7 +50,7 @@ address{font-style:normal;text-align:center}
 .sidebar{position:static;width:auto;display:grid;grid-template-columns:1fr auto;align-items:center;overflow:visible}
 .kcl{grid-area:1/2;margin:0 20px 0 0;padding:0}.kcl p{display:none}.kcl img{width:52px}
 .logo{padding:14px 20px}.logo img{width:44px;height:44px}
-nav{grid-column:1/-1;border-top:1px solid #444}nav ul{display:flex}nav li{border:0;flex:1}
+nav{grid-column:1/-1;border-top:1px solid #444}nav ul{display:flex}nav li{border:0;flex:auto}
 nav a{background:none;justify-content:center;height:46px;font-size:16px}.icon{display:none}
 nav a[aria-current]{box-shadow:inset 0 -3px #ff5a6e}
 main{margin:0}

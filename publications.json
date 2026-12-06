@@ -1,0 +1,2204 @@
+{
+ "updated": "2026-12-06",
+ "publications": [
+  {
+   "title": "An antibody-drug conjugate designed through clone and isotype selection restricts the growth of CSPG4-expressing triple-negative breast cancer",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/an-antibody-drug-conjugate-designed-through-clone-and-isotype-sel/",
+   "date": "2026-12-01",
+   "when": "Dec 2026",
+   "authors": [
+    "Esapa, B.",
+    "Liu, Y.",
+    "Chenoweth, A. M.",
+    "Stoker, K.",
+    "Łabędź, N.",
+    "Romero-Clavijo, P.",
+    "Ilieva, K. M.",
+    "Trendell, J.",
+    "Navarro-Llinas, B.",
+    "Suriawinata, E.",
+    "Butcher, T.",
+    "Wang, N.",
+    "Grandits, M.",
+    "Palhares, L. C. G. F.",
+    "McCraw, A.",
+    "Crescioli, S.",
+    "Johansson, A.",
+    "Irshad, S.",
+    "Grigoriadis, A.",
+    "Gazinska, P.",
+    "Tsoka, S.",
+    "Chudasama, V.",
+    "Baker, J. R.",
+    "Tutt, A. N. J.",
+    "Cheung, A.",
+    "Thurston, D. E.",
+    "Karagiannis, S. N."
+   ],
+   "venue": "NPJ precision oncology",
+   "in_press": false,
+   "members": [
+    "Dr Sophia Tsoka"
+   ]
+  },
+  {
+   "title": "From Recursive Self-Improvement to Human-AI Reciprocal Improvement",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/from-recursive-self-improvement-to-human-ai-reciprocal-improvemen/",
+   "date": "2026-11-14",
+   "when": "14 Nov 2026",
+   "authors": [
+    "Liu, W.",
+    "Zhang, L.",
+    "He, Y."
+   ],
+   "venue": "Preprint",
+   "in_press": false,
+   "members": [
+    "Professor Yulan He"
+   ]
+  },
+  {
+   "title": "LangChoiceBench: Measuring and Explaining Programming-Language Choice in LLMs",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/langchoicebench-measuring-and-explaining-programming-language-cho/",
+   "date": "2026-11-01",
+   "when": "Nov 2026",
+   "authors": [
+    "Twist, L.",
+    "Stone, T.",
+    "Yannakoudakis, H.",
+    "Zhang, J."
+   ],
+   "venue": "Proceedings of the 2027 Conference of the European Chapter of the Association for Computational Linguistics",
+   "in_press": true,
+   "members": [
+    "Dr Helen Yannakoudakis"
+   ]
+  },
+  {
+   "title": "Follow the Latent Roadmap: Navigating Revocable Decoding for Diffusion LLMs with Anchor Tokens",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/follow-the-latent-roadmap-navigating-revocable-decoding-for-diffu/",
+   "date": "2026-10-24",
+   "when": "24 Oct 2026",
+   "authors": [
+    "Yao, Y.",
+    "Zhu, Q.",
+    "Zhao, R.",
+    "Dai, X.",
+    "Xiang, Y.",
+    "He, Y.",
+    "Gui, L."
+   ],
+   "venue": "The 2026 Conference on Empirical Methods in Natural Language Processing",
+   "in_press": true,
+   "members": [
+    "Dr Lin Gui",
+    "Professor Yulan He"
+   ]
+  },
+  {
+   "title": "Library Hallucinations in LLM-Generated Code: A Risk Analysis Grounded in Developer Queries",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/library-hallucinations-in-llm-generated-code-a-risk-analysis-grou/",
+   "date": "2026-10-01",
+   "when": "Oct 2026",
+   "authors": [
+    "Twist, L.",
+    "Harman, M.",
+    "Yannakoudakis, H.",
+    "Zhang, J."
+   ],
+   "venue": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
+   "in_press": false,
+   "members": [
+    "Dr Helen Yannakoudakis"
+   ]
+  },
+  {
+   "title": "Reasoning-Trace Collapse: Evaluating the Loss of Explicit Reasoning During Fine-Tuning",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/reasoning-trace-collapse-evaluating-the-loss-of-explicit-reasonin/",
+   "date": "2026-10-01",
+   "when": "Oct 2026",
+   "authors": [
+    "Twist, L.",
+    "Yannakoudakis, H.",
+    "Zhang, J."
+   ],
+   "venue": "Advances in Neural Information Processing Systems",
+   "in_press": true,
+   "members": [
+    "Dr Helen Yannakoudakis"
+   ]
+  },
+  {
+   "title": "Argument Summarization: A Unified Task Definition, Taxonomy, and Survey",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/argument-summarization-a-unified-task-definition-taxonomy-and-sur/",
+   "date": "2026-09-08",
+   "when": "8 Sept 2026",
+   "authors": [
+    "Shi, Z.",
+    "Cocarascu, O."
+   ],
+   "venue": "The 5th Asia-Pacific Chapter of the Association for Computational Linguistics & the 15th International Joint Conference on Natural Language Processing",
+   "in_press": true,
+   "members": [
+    "Dr Oana Cocarascu"
+   ]
+  },
+  {
+   "title": "Explainable End-to-End Argument Mining with Toulmin-Structured Explanations",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/explainable-end-to-end-argument-mining-with-toulmin-structured-ex/",
+   "date": "2026-09-08",
+   "when": "8 Sept 2026",
+   "authors": [
+    "Shi, Z.",
+    "Cocarascu, O."
+   ],
+   "venue": "The 5th Asia-Pacific Chapter of the Association for Computational Linguistics & the 15th International Joint Conference on Natural Language Processing",
+   "in_press": true,
+   "members": [
+    "Dr Oana Cocarascu"
+   ]
+  },
+  {
+   "title": "Tumor-infiltrating B cells evolve towards interferon-rich trajectories aligned with immunotherapy in melanoma",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/tumor-infiltrating-b-cells-evolve-towards-interferon-rich-traject/",
+   "date": "2026-08-25",
+   "when": "25 Aug 2026",
+   "authors": [
+    "Stoker, K.",
+    "Laddach, R.",
+    "Booth, L.",
+    "Crescioli, S.",
+    "Maiques, O.",
+    "Adams, R.",
+    "Chauhan, J.",
+    "Stewart, A.",
+    "Patel, D.",
+    "Fitzpatrick, A.",
+    "Wu, Y.",
+    "Geh, J. L. C.",
+    "Salem, O.",
+    "MacKenzie Ross, A. D.",
+    "Lloyd-Hughes, H.",
+    "Whittaker, S.",
+    "Ng, J.",
+    "Fraternali, F.",
+    "Kipling, D.",
+    "Dunn-Walters, D. K.",
+    "Lacy, K. E.",
+    "Tull, T. J.",
+    "Tsoka, S.",
+    "Karagiannis, S. N."
+   ],
+   "venue": "Journal of Experimental & Clinical Cancer Research",
+   "in_press": false,
+   "members": [
+    "Dr Sophia Tsoka"
+   ]
+  },
+  {
+   "title": "ArgSum-X: A Structure-Aware Benchmark for Argument Summarization and Key Point Analysis",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/argsum-x-a-structure-aware-benchmark-for-argument-summarization-a/",
+   "date": "2026-08-21",
+   "when": "21 Aug 2026",
+   "authors": [
+    "Shi, Z.",
+    "Cocarascu, O."
+   ],
+   "venue": "2026 Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+   "in_press": true,
+   "members": [
+    "Dr Oana Cocarascu"
+   ]
+  },
+  {
+   "title": "End-to-End Argument Mining with LLMs: Representation Insights into Multitask Learning",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/end-to-end-argument-mining-with-llms-representation-insights-into/",
+   "date": "2026-08-21",
+   "when": "21 Aug 2026",
+   "authors": [
+    "Shi, Z.",
+    "Cocarascu, O."
+   ],
+   "venue": "Findings of the Association for Computational Linguistics: EMNLP 2026",
+   "in_press": true,
+   "members": [
+    "Dr Oana Cocarascu"
+   ]
+  },
+  {
+   "title": "IndicSafeEval: Safety Robustness of Large Language Models under Multilingual Persuasive Jailbreak Attacks",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/indicsafeeval-safety-robustness-of-large-language-models-under-mu/",
+   "date": "2026-08-21",
+   "when": "21 Aug 2026",
+   "authors": [
+    "Mondal, S.",
+    "Mamta, M.",
+    "Varshney, D.",
+    "Cocarascu, O.",
+    "Ekbal, A."
+   ],
+   "venue": "Findings of the Association for Computational Linguistics: EMNLP 2026",
+   "in_press": true,
+   "members": [
+    "Dr Oana Cocarascu"
+   ]
+  },
+  {
+   "title": "Topological Ordering for Explicit Global Structural Reasoning in Argument Relation Identification",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/topological-ordering-for-explicit-global-structural-reasoning-in-/",
+   "date": "2026-08-21",
+   "when": "21 Aug 2026",
+   "authors": [
+    "Shi, Z.",
+    "Cocarascu, O."
+   ],
+   "venue": "Findings of the Association for Computational Linguistics: EMNLP 2026",
+   "in_press": true,
+   "members": [
+    "Dr Oana Cocarascu"
+   ]
+  },
+  {
+   "title": "Why It Hurts: Identifying the Drivers of Negative Thoughts in Emotional Support Conversations",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/why-it-hurts-identifying-the-drivers-of-negative-thoughts-in-emot/",
+   "date": "2026-08-20",
+   "when": "20 Aug 2026",
+   "authors": [
+    "Xu, H.",
+    "Sun, Z.",
+    "Yan, H.",
+    "Du, J.",
+    "Catmur, C.",
+    "He, Y."
+   ],
+   "venue": "The 2026 Conference on Empirical Methods in Natural Language Processing",
+   "in_press": false,
+   "members": [
+    "Professor Yulan He",
+    "Dr Hanqi Yan"
+   ]
+  },
+  {
+   "title": "GraphMind: Unveiling Scientific Reasoning through Contextual Graphs for Novelty Assessment",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/graphmind-unveiling-scientific-reasoning-through-contextual-graph/",
+   "date": "2026-08-08",
+   "when": "8 Aug 2026",
+   "authors": [
+    "Da Silva, I. L.",
+    "Yan, H.",
+    "Gui, L.",
+    "He, Y."
+   ],
+   "venue": "KDD '26: Proceedings of the 32nd ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.2",
+   "in_press": false,
+   "members": [
+    "Dr Lin Gui",
+    "Professor Yulan He",
+    "Dr Hanqi Yan"
+   ]
+  },
+  {
+   "title": "Circulating B cell and T cell activation states predict clinical outcomes in melanoma and reveal dynamic immune reinvigoration with checkpoint inhibitor immunotherapy",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/circulating-b-cell-and-t-cell-activation-states-predict-clinical-/",
+   "date": "2026-08-07",
+   "when": "7 Aug 2026",
+   "authors": [
+    "Booth, L.",
+    "Adams, R.",
+    "Clifford, A.",
+    "Aguilar, F.",
+    "Ali, N.",
+    "Bishop, C.",
+    "Sufi, J.",
+    "Wu, Y.",
+    "Fitzpartick, A.",
+    "Geh, J. L. C.",
+    "MacKenzie Ross, A. D.",
+    "Lloyd-Hughes, H.",
+    "Stodell, M.",
+    "Daniel, C. S.",
+    "Whittaker, S.",
+    "Sinha, K.",
+    "Willsmore, Z. N.",
+    "Terranova-Barberio, M.",
+    "Ali, N.",
+    "Lacy, K. E.",
+    "Tull, T. J.",
+    "Tsoka, S.",
+    "Karagiannis, S. N."
+   ],
+   "venue": "Journal for ImmunoTherapy of Cancer",
+   "in_press": false,
+   "members": [
+    "Dr Sophia Tsoka"
+   ]
+  },
+  {
+   "title": "A Study of LLMs’ Preferences for Libraries and Programming Languages",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/a-study-of-llms-preferences-for-libraries-and-programming-languag/",
+   "date": "2026-07-31",
+   "when": "31 Jul 2026",
+   "authors": [
+    "Twist, L.",
+    "Harman, M.",
+    "Syme, D.",
+    "Noppen, J.",
+    "Yannakoudakis, H.",
+    "Nauck, D.",
+    "Zhang, J."
+   ],
+   "venue": "Findings of the Association for Computational Linguistics: ACL 2026",
+   "in_press": false,
+   "members": [
+    "Dr Helen Yannakoudakis"
+   ]
+  },
+  {
+   "title": "GRADE: Probing Knowledge Gaps in LLMs through Gradient Subspace Dynamics",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/grade-probing-knowledge-gaps-in-llms-through-gradient-subspace-dy/",
+   "date": "2026-07-08",
+   "when": "8 Jul 2026",
+   "authors": [
+    "Wang, Y.",
+    "Yan, H."
+   ],
+   "venue": "Proceedings of the Third Conference on Language Modeling (COLM 2026)",
+   "in_press": true,
+   "members": [
+    "Dr Hanqi Yan"
+   ]
+  },
+  {
+   "title": "Pull Requests as a Training Signal for Repo-Level Code Editing",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/pull-requests-as-a-training-signal-for-repo-level-code-editing/",
+   "date": "2026-07-06",
+   "when": "6 Jul 2026",
+   "authors": [
+    "Zhu, Q.",
+    "Chen, T.",
+    "Lu, S.",
+    "Ji, L.",
+    "Zhao, R.",
+    "Ma, M.",
+    "Dai, X.",
+    "He, Y.",
+    "Gui, L.",
+    "Cheng, P.",
+    "Gong, Y."
+   ],
+   "venue": "Proceedings of Machine Learning Research",
+   "in_press": false,
+   "members": [
+    "Dr Lin Gui",
+    "Professor Yulan He"
+   ]
+  },
+  {
+   "title": "Average Calibration Losses for Reliable Uncertainty in Medical Image Segmentation",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/average-calibration-losses-for-reliable-uncertainty-in-medical-im/",
+   "date": "2026-07-01",
+   "when": "1 Jul 2026",
+   "authors": [
+    "Barfoot, T.",
+    "Garcia Peraza Herrera, L.",
+    "Akcay, S.",
+    "Glocker, B.",
+    "Vercauteren, T."
+   ],
+   "venue": "IEEE Transactions on Medical Imaging",
+   "in_press": false,
+   "members": [
+    "Dr Luis C. Garcia-Peraza Herrera"
+   ]
+  },
+  {
+   "title": "Mapping Molecular Transitions in Barrett's-Associated Oesophageal Adenocarcinoma via Multi-Omics Integration and Pathway Activity Modelling",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/mapping-molecular-transitions-in-barretts-associated-oesophageal-/",
+   "date": "2026-07-01",
+   "when": "Jul 2026",
+   "authors": [
+    "Zeb, S.",
+    "da Costa Avelar, P. H.",
+    "Goh, V.",
+    "Tsoka, S."
+   ],
+   "venue": "Cancers",
+   "in_press": false,
+   "members": [
+    "Dr Sophia Tsoka"
+   ]
+  },
+  {
+   "title": "Designing scFlowVis: Visual Analytics for Single-Cell RNA Sequencing Analysis",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/designing-scflowvis-visual-analytics-for-single-cell-rna-sequenci/",
+   "date": "2026-06-27",
+   "when": "27 Jun 2026",
+   "authors": [
+    "Xing, Y.",
+    "Owomero, S.",
+    "Tsoka, S.",
+    "Borgo, R.",
+    "Abdul-Rahman, A."
+   ],
+   "venue": "IEEE COMPUTER GRAPHICS AND APPLICATIONS",
+   "in_press": true,
+   "members": [
+    "Dr Sophia Tsoka"
+   ]
+  },
+  {
+   "title": "SCONE: Subset-Contrastive Multi-Omics Network Embedding",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/scone-subset-contrastive-multi-omics-network-embedding/",
+   "date": "2026-06-15",
+   "when": "15 Jun 2026",
+   "authors": [
+    "da Costa Avelar, P. H.",
+    "Cardoso-Silva, J.",
+    "Wu, M.",
+    "Tsoka, S."
+   ],
+   "venue": "BRIEFINGS IN BIOINFORMATICS",
+   "in_press": true,
+   "members": [
+    "Dr Sophia Tsoka"
+   ]
+  },
+  {
+   "title": "SSA: Sparse Sparse Attention by Aligning Full and Sparse Attention Outputs in Feature Space",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/ssa-sparse-sparse-attention-by-aligning-full-and-sparse-attention/",
+   "date": "2026-06-04",
+   "when": "4 Jun 2026",
+   "authors": [
+    "Shen, Z.",
+    "Lu, J.",
+    "Gui, L.",
+    "Li, J.",
+    "He, Y.",
+    "Yin, D.",
+    "Sun, X."
+   ],
+   "venue": "Proceedings of Machine Learning Research",
+   "in_press": false,
+   "members": [
+    "Dr Lin Gui",
+    "Professor Yulan He"
+   ]
+  },
+  {
+   "title": "Phenotypic, functional, prognostic and predictive significance of B-cell and antibody responses in human melanoma: a scoping review",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/phenotypic-functional-prognostic-and-predictive-significance-of-b-2/",
+   "date": "2026-06-01",
+   "when": "1 Jun 2026",
+   "authors": [
+    "Booth, L.",
+    "Chen, X.",
+    "Stoker, K.",
+    "McCraw, A.",
+    "Tahiri, M.",
+    "Wu, Y.",
+    "Geh, J. L. C.",
+    "MacKenzie Ross, A. D.",
+    "Lloyd-Hughes, H.",
+    "Lacy, K. E.",
+    "Whittaker, S.",
+    "Jacków-Malinowska, J.",
+    "Van Hemelrijck, M.",
+    "Tull, T. J.",
+    "Tsoka, S.",
+    "Karagiannis, S. N."
+   ],
+   "venue": "British Journal of Dermatology",
+   "in_press": false,
+   "members": [
+    "Dr Sophia Tsoka"
+   ]
+  },
+  {
+   "title": "MLingualFC: Evaluating Jailbreak Vulnerabilities in Multilingual Vision-Language Models",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/mlingualfc-evaluating-jailbreak-vulnerabilities-in-multilingual-v/",
+   "date": "2026-05-21",
+   "when": "21 May 2026",
+   "authors": [
+    "Makwana, R.",
+    "Mamta, M.",
+    "Varshney, D.",
+    "Cocarascu, O."
+   ],
+   "venue": "Proceedings of the 1st Workshop on Multilinguality in the Era of Large Language Models",
+   "in_press": true,
+   "members": [
+    "Dr Oana Cocarascu"
+   ]
+  },
+  {
+   "title": "Beyond RAG for Agent Memory: Retrieval by Decoupling and Aggregation",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/beyond-rag-for-agent-memory-retrieval-by-decoupling-and-aggregati/",
+   "date": "2026-05-12",
+   "when": "12 May 2026",
+   "authors": [
+    "Hu, Z.",
+    "Zhu, Q.",
+    "Zhao, R.",
+    "Liang, D.",
+    "Yan, H.",
+    "He, Y.",
+    "Gui, L."
+   ],
+   "venue": "",
+   "in_press": false,
+   "members": [
+    "Dr Lin Gui",
+    "Professor Yulan He",
+    "Dr Hanqi Yan"
+   ]
+  },
+  {
+   "title": "Argchestrators at UZH Shared Task 2026: Efficient Argument Mining in UN Resolutions: A Sub-8B Pipeline using Agentic Debate and Heuristic Retrieval",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/argchestrators-at-uzh-shared-task-2026-efficient-argument-mining--2/",
+   "date": "2026-05-04",
+   "when": "4 May 2026",
+   "authors": [
+    "Grecu, B.",
+    "Quaremba, G.",
+    "Black, E.",
+    "Vrandecic, D.",
+    "Simperl, E.",
+    "Cocarascu, O."
+   ],
+   "venue": "Proceedings of the 13th Argument mining Workshop",
+   "in_press": true,
+   "members": [
+    "Dr Oana Cocarascu"
+   ]
+  },
+  {
+   "title": "Detecting Contextual Hallucinations in Large Language Models with Frequency-Aware Attention",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/detecting-contextual-hallucinations-in-large-language-models-with/",
+   "date": "2026-04-30",
+   "when": "30 Apr 2026",
+   "authors": [
+    "Qi, S.",
+    "Chen, Y.",
+    "Zhao, R.",
+    "Zhu, Q.",
+    "Hu, Z.",
+    "Liu, W.",
+    "He, Y.",
+    "Yuan, Z.",
+    "Gui, L."
+   ],
+   "venue": "Proceedings of Machine Learning Research",
+   "in_press": true,
+   "members": [
+    "Dr Lin Gui",
+    "Professor Yulan He"
+   ]
+  },
+  {
+   "title": "Hunt Instead of Wait: Evaluating Deep Data Research on Large Language Models",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/hunt-instead-of-wait-evaluating-deep-data-research-on-large-langu-2/",
+   "date": "2026-04-30",
+   "when": "30 Apr 2026",
+   "authors": [
+    "Liu, W.",
+    "Yu, P.",
+    "Orini, M.",
+    "Du, Y.",
+    "He, Y."
+   ],
+   "venue": "Proceedings of Machine Learning Research",
+   "in_press": true,
+   "members": [
+    "Professor Yulan He"
+   ]
+  },
+  {
+   "title": "Position: Self-Play Only Evolves When Self-Synthetic Pipeline Ensures Learnable Information Gain",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/position-self-play-only-evolves-when-self-synthetic-pipeline-ensu/",
+   "date": "2026-04-30",
+   "when": "30 Apr 2026",
+   "authors": [
+    "Liu, W.",
+    "Qi, S.",
+    "Du, Y.",
+    "He, Y."
+   ],
+   "venue": "Proceedings of Machine Learning Research",
+   "in_press": true,
+   "members": [
+    "Professor Yulan He"
+   ]
+  },
+  {
+   "title": "Stop the Flip-Flop: Context-Preserving Verification for Fast Revocable Diffusion Decoding",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/stop-the-flip-flop-context-preserving-verification-for-fast-revoc/",
+   "date": "2026-04-30",
+   "when": "30 Apr 2026",
+   "authors": [
+    "Xiang, Y.",
+    "Wei, L.",
+    "Yao, Y.",
+    "Zhu, Q.",
+    "Yan, H.",
+    "Jin, C.",
+    "Alexander Teare, P.",
+    "Zhang, D.",
+    "Saseendran, A.",
+    "He, Y."
+   ],
+   "venue": "Proceedings of Machine Learning Research",
+   "in_press": true,
+   "members": [
+    "Professor Yulan He",
+    "Dr Hanqi Yan"
+   ]
+  },
+  {
+   "title": "Topic-Guided Prompting for Argument Stance Classification",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/topic-guided-prompting-for-argument-stance-classification/",
+   "date": "2026-04-29",
+   "when": "29 Apr 2026",
+   "authors": [
+    "Grecu, B.",
+    "Cocarascu, O."
+   ],
+   "venue": "Proceedings of the 13th Argument mining Workshop",
+   "in_press": true,
+   "members": [
+    "Dr Oana Cocarascu"
+   ]
+  },
+  {
+   "title": "NarSiL at SemEval-2026 Task 4: A Multi-Expert, Multi-Pathway System for Narrative Story Similarity",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/narsil-at-semeval-2026-task-4-a-multi-expert-multi-pathway-system/",
+   "date": "2026-04-13",
+   "when": "13 Apr 2026",
+   "authors": [
+    "Grecu, B.",
+    "Chiru, C.",
+    "Cocarascu, O."
+   ],
+   "venue": "Proceedings of the 20th International Workshop on Semantic Evaluation",
+   "in_press": true,
+   "members": [
+    "Dr Oana Cocarascu"
+   ]
+  },
+  {
+   "title": "TinyAttack: Exploring Stylistic Vulnerabilities in Large Language Models",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/tinyattack-exploring-stylistic-vulnerabilities-in-large-language-/",
+   "date": "2026-04-07",
+   "when": "7 Apr 2026",
+   "authors": [
+    "Mamta, M.",
+    "Grecu, B.",
+    "Cocarascu, O."
+   ],
+   "venue": "Findings of the Association for Computational Linguistics: ACL 2026",
+   "in_press": true,
+   "members": [
+    "Dr Oana Cocarascu"
+   ]
+  },
+  {
+   "title": "When Thinking Backfires: Mechanistic Insights into Reason-induced Misalignment",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/when-thinking-backfires-mechanistic-insights-into-reason-induced-/",
+   "date": "2026-04-01",
+   "when": "Apr 2026",
+   "authors": [
+    "Yan, H.",
+    "Xu, H.",
+    "Qi, S.",
+    "Yang, S.",
+    "He, Y."
+   ],
+   "venue": "The Fourteenth International Conference on Learning Representations",
+   "in_press": true,
+   "members": [
+    "Professor Yulan He",
+    "Dr Hanqi Yan"
+   ]
+  },
+  {
+   "title": "Evaluation of Surface Roughness of Titanium Implants on Human Fibroblast Cells",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/evaluation-of-surface-roughness-of-titanium-implants-on-human-fib/",
+   "date": "2026-03-27",
+   "when": "27 Mar 2026",
+   "authors": [
+    "Al-Hamadani, M.",
+    "Banu, A.",
+    "Wieczorek, K.",
+    "Seneci, C.",
+    "Irzan, H.",
+    "Garcia Peraza Herrera, L.",
+    "Garna, D.",
+    "Terry, S.",
+    "Di-Silvio, L.",
+    "Jha, P.",
+    "Ourselin, S."
+   ],
+   "venue": "Scientific Reports",
+   "in_press": true,
+   "members": [
+    "Dr Luis C. Garcia-Peraza Herrera"
+   ]
+  },
+  {
+   "title": "Spectrum Projection Score: Aligning Retrieved Summaries with Reader Models in Retrieval-Augmented Generation",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/spectrum-projection-score-aligning-retrieved-summaries-with-reade-2/",
+   "date": "2026-03-17",
+   "when": "17 Mar 2026",
+   "authors": [
+    "Hu, Z.",
+    "Zhu, Q.",
+    "Qi, S.",
+    "He, Y.",
+    "Yan, H.",
+    "Gui, L."
+   ],
+   "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+   "in_press": false,
+   "members": [
+    "Dr Lin Gui",
+    "Professor Yulan He",
+    "Dr Hanqi Yan"
+   ]
+  },
+  {
+   "title": "B cells and humoral immunity in melanoma: regulatory and autoimmune-like features and implications for immunotherapy",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/b-cells-and-humoral-immunity-in-melanoma-regulatory-and-autoimmun/",
+   "date": "2026-03-06",
+   "when": "6 Mar 2026",
+   "authors": [
+    "Booth, L.",
+    "Mahmood, M.",
+    "Chen, X.",
+    "Jacków-Malinowska, J.",
+    "Tsoka, S.",
+    "Tull, T. J.",
+    "Karagiannis, S. N."
+   ],
+   "venue": "OncoImmunology",
+   "in_press": false,
+   "members": [
+    "Dr Sophia Tsoka"
+   ]
+  },
+  {
+   "title": "Primary-ai: outcomes-based standards to safeguard primary care in the AI era",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/primary-ai-outcomes-based-standards-to-safeguard-primary-care-in-/",
+   "date": "2026-03-01",
+   "when": "Mar 2026",
+   "authors": [
+    "Zeng, D.",
+    "Car, L. T.",
+    "Khunti, K.",
+    "Liu, Y.",
+    "Bärnighausen, T.",
+    "Chavannes, N. H.",
+    "Keane, P. A.",
+    "Kunz, H.",
+    "Xue, L.",
+    "Sung, J. J. Y.",
+    "Tham, Y. C.",
+    "Righetto, L.",
+    "Sarker, R.",
+    "Wong, S. Y. S.",
+    "Boudreau, D.",
+    "Dai, Q.",
+    "Jia, W.",
+    "Liu, Y.",
+    "Shen, D.",
+    "Liu, J.",
+    "Shen, W.",
+    "Ji, J. S.",
+    "Wang, Z.",
+    "Wang, Z.",
+    "Wang, H.",
+    "Tang, S.",
+    "Pei, C.",
+    "Jiang, Z.",
+    "Zou, Z.",
+    "Qin, Y.",
+    "Li, H.",
+    "Wang, Y.",
+    "Gunasekeran, D. V.",
+    "Wong, S.",
+    "Xu, D.",
+    "Urbanowicz, R.",
+    "Laranjo, L.",
+    "Neves, A. L.",
+    "Liu, N.",
+    "He, Y.",
+    "Le, P. V.",
+    "Bressler, N.",
+    "Atun, R.",
+    "Klonoff, D. C.",
+    "Sheng, B.",
+    "Shah, N.",
+    "Car, J.",
+    "Wong, T. Y."
+   ],
+   "venue": "Nature Medicine",
+   "in_press": false,
+   "members": [
+    "Professor Yulan He"
+   ]
+  },
+  {
+   "title": "A Stitch in Time: Learning Procedural Workflow via Self-Supervised Plackett-Luce Ranking",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/a-stitch-in-time-learning-procedural-workflow-via-self-supervised/",
+   "date": "2026-02-20",
+   "when": "20 Feb 2026",
+   "authors": [
+    "Che, C.",
+    "Wang, C.",
+    "Chen, X.",
+    "Tsoka, S.",
+    "Garcia Peraza Herrera, L."
+   ],
+   "venue": "IEEE/CVF Conference on Computer Vision and Pattern Recognition 2026",
+   "in_press": true,
+   "members": [
+    "Dr Luis C. Garcia-Peraza Herrera",
+    "Dr Sophia Tsoka"
+   ]
+  },
+  {
+   "title": "Back to the Feature: Explaining Video Classifiers with Video Counterfactual Explanations",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/back-to-the-feature-explaining-video-classifiers-with-video-count/",
+   "date": "2026-02-20",
+   "when": "20 Feb 2026",
+   "authors": [
+    "Wang, C.",
+    "Che, C.",
+    "Chen, X.",
+    "Tsoka, S.",
+    "Garcia Peraza Herrera, L."
+   ],
+   "venue": "IEEE/CVF Conference on Computer Vision and Pattern Recognition 2026",
+   "in_press": true,
+   "members": [
+    "Dr Luis C. Garcia-Peraza Herrera",
+    "Dr Sophia Tsoka"
+   ]
+  },
+  {
+   "title": "Can LLM-Generated Text Empower Surgical Vision-Language Pre-training?",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/can-llm-generated-text-empower-surgical-vision-language-pre-train/",
+   "date": "2026-02-20",
+   "when": "20 Feb 2026",
+   "authors": [
+    "Che, C.",
+    "Wang, C.",
+    "Huang, J.",
+    "Chen, X.",
+    "Garcia Peraza Herrera, L."
+   ],
+   "venue": "Proceedings of the 2026 IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW)",
+   "in_press": true,
+   "members": [
+    "Dr Luis C. Garcia-Peraza Herrera"
+   ]
+  },
+  {
+   "title": "LEMON: A Large Endoscopic MONocular Dataset and Foundation Model for Perception in Surgical Settings",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/lemon-a-large-endoscopic-monocular-dataset-and-foundation-model-f/",
+   "date": "2026-02-20",
+   "when": "20 Feb 2026",
+   "authors": [
+    "Che, C.",
+    "Wang, C.",
+    "Vercauteren, T.",
+    "Tsoka, S.",
+    "Garcia Peraza Herrera, L."
+   ],
+   "venue": "IEEE/CVF Conference on Computer Vision and Pattern Recognition 2026",
+   "in_press": true,
+   "members": [
+    "Dr Luis C. Garcia-Peraza Herrera",
+    "Dr Sophia Tsoka"
+   ]
+  },
+  {
+   "title": "Improving Dialect Robustness in Large Language Models via LoRA and Mixture-of-Experts",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/improving-dialect-robustness-in-large-language-models-via-lora-an/",
+   "date": "2026-01-29",
+   "when": "29 Jan 2026",
+   "authors": [
+    "Maheshwari, S.",
+    "Rajpoot, A. S.",
+    "Cocarascu, O.",
+    "Mamta, M."
+   ],
+   "venue": "The Thirteenth Workshop on NLP for Similar Languages, Varieties and Dialects (VarDial)",
+   "in_press": true,
+   "members": [
+    "Dr Oana Cocarascu"
+   ]
+  },
+  {
+   "title": "Beyond Perplexity: Let the Reader Select Retrieval Summaries via Spectrum Projection Score",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/beyond-perplexity-let-the-reader-select-retrieval-summaries-via-s/",
+   "date": "2026-01-20",
+   "when": "20 Jan 2026",
+   "authors": [
+    "Hu, Z.",
+    "Zhu, Q.",
+    "Qi, S.",
+    "He, Y.",
+    "Yan, H.",
+    "Gui, L."
+   ],
+   "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+   "in_press": false,
+   "members": [
+    "Dr Lin Gui",
+    "Professor Yulan He",
+    "Dr Hanqi Yan"
+   ]
+  },
+  {
+   "title": "Optimizing treatment allocation in the presence of interference",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/optimizing-treatment-allocation-in-the-presence-of-interference/",
+   "date": "2026-01-16",
+   "when": "16 Jan 2026",
+   "authors": [
+    "Caljon, D.",
+    "Van Belle, J.",
+    "Berrevoets, J.",
+    "Verbeke, W."
+   ],
+   "venue": "EUROPEAN JOURNAL OF OPERATIONAL RESEARCH",
+   "in_press": false,
+   "members": [
+    "Dr Jeroen Berrevoets"
+   ]
+  },
+  {
+   "title": "HiMe: Real-Time Self-Hosted Personal Agent Platform for Health Insights with Wearable Devices",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/hime-real-time-self-hosted-personal-agent-platform-for-health-ins/",
+   "date": "2026-01-01",
+   "when": "2026",
+   "authors": [
+    "Liu, W.",
+    "Qi, S.",
+    "Zhang, L.",
+    "Tudor Car, L.",
+    "He, Y."
+   ],
+   "venue": "Conference on Empirical Methods in Natural Language Processing Demo Track 2026",
+   "in_press": false,
+   "members": [
+    "Professor Yulan He"
+   ]
+  },
+  {
+   "title": "Immunophenotyping TCF1-expressing TILs: spatial profiling and prognostic value in operable non-small cell lung cancer",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/immunophenotyping-tcf1-expressing-tils-spatial-profiling-and-prog/",
+   "date": "2026-01-01",
+   "when": "2026",
+   "authors": [
+    "Ntostoglou, K.",
+    "Christodoulopoulos, G.",
+    "Stoker, K.",
+    "Descarpentrie, J.",
+    "Xagara, A.",
+    "Chatzidaki, D.",
+    "Anastasopoulou, V.",
+    "Nikas, I. P.",
+    "Ieronimaki, A. I.",
+    "Booth, L.",
+    "Tsoka, S.",
+    "Vamvakaris, I.",
+    "Klinakis, A.",
+    "Patsea, E.",
+    "Karagiannis, S. N.",
+    "Panayiotides, I. G.",
+    "Frisan, T.",
+    "Georgoulias, V.",
+    "Kotsakis, A.",
+    "Pateras, I. S."
+   ],
+   "venue": "Frontiers in Immunology",
+   "in_press": false,
+   "members": [
+    "Dr Sophia Tsoka"
+   ]
+  },
+  {
+   "title": "KidsArtBench: Multi-Dimensional Children’s Art Evaluation with Attribute-Aware MLLMs",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/kidsartbench-multi-dimensional-childrens-art-evaluation-with-attr/",
+   "date": "2026-01-01",
+   "when": "2026",
+   "authors": [
+    "Ye, M.",
+    "Zheng, C.",
+    "Yu, Z.",
+    "Xiang, C.",
+    "Zhao, Z.",
+    "Yuan, Z.",
+    "Yannakoudakis, H."
+   ],
+   "venue": "EACL 2026 mainconference",
+   "in_press": false,
+   "members": [
+    "Dr Helen Yannakoudakis"
+   ]
+  },
+  {
+   "title": "Linear Probing Provides Robust and Efficient Detection of Machine-Generated Text",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/linear-probing-provides-robust-and-efficient-detection-of-machine/",
+   "date": "2026-01-01",
+   "when": "2026",
+   "authors": [
+    "Quaremba, G.",
+    "Yan, H.",
+    "Black, E.",
+    "Vrandecic, D.",
+    "Simperl, E."
+   ],
+   "venue": "The 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP 2026)",
+   "in_press": false,
+   "members": [
+    "Dr Hanqi Yan"
+   ]
+  },
+  {
+   "title": "SymbolicThought: Integrating Language Models and Symbolic Reasoning for Consistent and Interpretable Human Relationship Understanding",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/symbolicthought-integrating-language-models-and-symbolic-reasonin/",
+   "date": "2026-01-01",
+   "when": "2026",
+   "authors": [
+    "Zhao, R.",
+    "Zhu, Q.",
+    "Xu, H.",
+    "Liang, B.",
+    "He, Y.",
+    "Gui, L."
+   ],
+   "venue": "Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 3: System Demonstrations)",
+   "in_press": false,
+   "members": [
+    "Dr Lin Gui",
+    "Professor Yulan He"
+   ]
+  },
+  {
+   "title": "RGAR: Recurrence Generation-augmented Retrieval for Factual-aware Medical Question Answering",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/rgar-recurrence-generation-augmented-retrieval-for-factual-aware-/",
+   "date": "2025-11-30",
+   "when": "30 Nov 2025",
+   "authors": [
+    "Liang, S.",
+    "Zhang, L.",
+    "Zhu, H.",
+    "Wang, W.",
+    "He, Y.",
+    "Zhou, D."
+   ],
+   "venue": "",
+   "in_press": false,
+   "members": [
+    "Professor Yulan He"
+   ]
+  },
+  {
+   "title": "An Fc-Engineered Glycomodified Antibody Supports Pro-inflammatory Activation of Immune Effector Cells and Restricts Progression of Breast Cancer: Fc Engineered Antibodies Restrict Breast Cancer Growth",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/an-fc-engineered-glycomodified-antibody-supports-pro-inflammatory/",
+   "date": "2025-11-15",
+   "when": "15 Nov 2025",
+   "authors": [
+    "Chenoweth, A.",
+    "Cheung, A.",
+    "Chauhan, J.",
+    "Adams, R.",
+    "Osborn, G.",
+    "Stoker, K.",
+    "Grandits, M.",
+    "Laddach, R.",
+    "Trendell, J.",
+    "Navarro-Llinas, B.",
+    "Suriawinata, E.",
+    "Gross, A.",
+    "Clarke, A.",
+    "Brown, L.",
+    "Cserny, J.",
+    "Moise, L.",
+    "Jatiani, S.",
+    "McCraw, A.",
+    "Esapa, B.",
+    "Haider, S. A.",
+    "Quist, J.",
+    "Ilieva, K.",
+    "Davies, A. M.",
+    "Romero Clavijo, P.",
+    "Senard, T.",
+    "Cheeseman, J.",
+    "Gardner, R. A.",
+    "Spencer, D. I. R.",
+    "Tsoka, S.",
+    "Irshad, S.",
+    "McDonnell, J.",
+    "Grigoriadis, A.",
+    "Tutt, A.",
+    "Karagiannis, S. N."
+   ],
+   "venue": "Cancer Research",
+   "in_press": false,
+   "members": [
+    "Dr Sophia Tsoka"
+   ]
+  },
+  {
+   "title": "Beyond Quantification: Navigating Uncertainty in Professional AI Systems",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/beyond-quantification-navigating-uncertainty-in-professional-ai-s/",
+   "date": "2025-11-08",
+   "when": "8 Nov 2025",
+   "authors": [
+    "Delacroix, S.",
+    "Robinson, D.",
+    "Bhatt, U.",
+    "Domenicucci, J.",
+    "Montgomery, J.",
+    "Varoquaux, G.",
+    "Ek, C. H.",
+    "Fortuin, V.",
+    "He, Y.",
+    "Diethe, T.",
+    "Campbell, N.",
+    "El-Assady, M.",
+    "Hauberg, S.",
+    "Dusparic, I.",
+    "Lawrence, N. D."
+   ],
+   "venue": "RSS: Data Science and Artificial Intelligence",
+   "in_press": false,
+   "members": [
+    "Professor Yulan He"
+   ]
+  },
+  {
+   "title": "A Survey of Cognitive Distortion Detection and Classification in NLP",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/a-survey-of-cognitive-distortion-detection-and-classification-in-/",
+   "date": "2025-11-04",
+   "when": "4 Nov 2025",
+   "authors": [
+    "Sage, A.",
+    "Keppens, J.",
+    "Yannakoudakis, H."
+   ],
+   "venue": "Findings of the Association for Computational Linguistics: EMNLP 2025",
+   "in_press": false,
+   "members": [
+    "Dr Helen Yannakoudakis"
+   ]
+  },
+  {
+   "title": "AERA Chat: An Interactive Platform for Automated Explainable Student Answer Assessment",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/aera-chat-an-interactive-platform-for-automated-explainable-stude-2/",
+   "date": "2025-11-04",
+   "when": "4 Nov 2025",
+   "authors": [
+    "Li, J.",
+    "Bobrov, A.",
+    "Zhao, R.",
+    "Aloisi, C.",
+    "He, Y."
+   ],
+   "venue": "The 2025 Conference on Empirical Methods in Natural Language Processing",
+   "in_press": false,
+   "members": [
+    "Professor Yulan He"
+   ]
+  },
+  {
+   "title": "CODI: Compressing chain-of-thought into continuous space via self-distillation",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/codi-compressing-chain-of-thought-into-continuous-space-via-self-/",
+   "date": "2025-11-04",
+   "when": "4 Nov 2025",
+   "authors": [
+    "Shen, Z.",
+    "Yan, H.",
+    "Zhang, L.",
+    "Hu, Z.",
+    "Du, Y.",
+    "He, Y."
+   ],
+   "venue": "King's College London",
+   "in_press": false,
+   "members": [
+    "Professor Yulan He",
+    "Dr Hanqi Yan"
+   ]
+  },
+  {
+   "title": "Few-Shot Open-Set Classification via Reasoning-Aware Decomposition",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/few-shot-open-set-classification-via-reasoning-aware-decompositio/",
+   "date": "2025-11-04",
+   "when": "4 Nov 2025",
+   "authors": [
+    "Singh, A.",
+    "Yannakoudakis, H."
+   ],
+   "venue": "",
+   "in_press": false,
+   "members": [
+    "Dr Helen Yannakoudakis"
+   ]
+  },
+  {
+   "title": "Linguistic Neuron Overlap Patterns to Facilitate Cross-lingual Transfer on Low-resource Languages",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/linguistic-neuron-overlap-patterns-to-facilitate-cross-lingual-tr/",
+   "date": "2025-11-01",
+   "when": "Nov 2025",
+   "authors": [
+    "Xu, Y.",
+    "Xu, K.",
+    "Zhou, J.",
+    "Hu, L.",
+    "Gui, L."
+   ],
+   "venue": "The 2025 Conference on Empirical Methods in Natural Language Processing",
+   "in_press": false,
+   "members": [
+    "Dr Lin Gui"
+   ]
+  },
+  {
+   "title": "Calibration and Uncertainty for multiRater Volume Assessment in multiorgan Segmentation (CURVAS) challenge results",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/calibration-and-uncertainty-for-multirater-volume-assessment-in-m/",
+   "date": "2025-10-01",
+   "when": "Oct 2025",
+   "authors": [
+    "Riera-Marín, M.",
+    "O.K., S.",
+    "Rodríguez-Comas, J.",
+    "May, M. S.",
+    "Pan, Z.",
+    "Zhou, X.",
+    "Liang, X.",
+    "Erick, F. X.",
+    "Prenner, A.",
+    "Hémon, C.",
+    "Boussot, V.",
+    "Dillenseger, J. L.",
+    "Nunes, J. C.",
+    "Qayyum, A.",
+    "Mazher, M.",
+    "Niederer, S. A.",
+    "Kushibar, K.",
+    "Martín-Isla, C.",
+    "Radeva, P.",
+    "Lekadir, K.",
+    "Barfoot, T.",
+    "Garcia Peraza Herrera, L. C.",
+    "Glocker, B.",
+    "Vercauteren, T.",
+    "Gago, L.",
+    "Englemann, J.",
+    "Kleiss, J. M.",
+    "Aubanell, A.",
+    "Antolin, A.",
+    "García-López, J.",
+    "González Ballester, M. A.",
+    "Galdrán, A."
+   ],
+   "venue": "Computers in Biology and Medicine",
+   "in_press": false,
+   "members": [
+    "Dr Luis C. Garcia-Peraza Herrera"
+   ]
+  },
+  {
+   "title": "SGRRG: Leveraging radiology scene graphs for improved and abnormality-aware radiology report generation",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/sgrrg-leveraging-radiology-scene-graphs-for-improved-and-abnormal/",
+   "date": "2025-10-01",
+   "when": "Oct 2025",
+   "authors": [
+    "Wang, J.",
+    "Zhu, L.",
+    "Bhalerao, A.",
+    "He, Y."
+   ],
+   "venue": "Computerized Medical Imaging and Graphics",
+   "in_press": false,
+   "members": [
+    "Professor Yulan He"
+   ]
+  },
+  {
+   "title": "Modeling Subjectivity in Cognitive Appraisal with Language Models",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/modeling-subjectivity-in-cognitive-appraisal-with-language-models/",
+   "date": "2025-09-23",
+   "when": "23 Sept 2025",
+   "authors": [
+    "Zhou, Y.",
+    "Xu, H.",
+    "Ong, D.",
+    "Liakata, M.",
+    "Slovak, P.",
+    "He, Y."
+   ],
+   "venue": "Modeling Subjectivity in Cognitive Appraisal with Language Models",
+   "in_press": false,
+   "members": [
+    "Professor Yulan He"
+   ]
+  },
+  {
+   "title": "I-GUARD: Interpretability-Guided Parameter Optimization for Adversarial Defense",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/i-guard-interpretability-guided-parameter-optimization-for-advers/",
+   "date": "2025-08-20",
+   "when": "20 Aug 2025",
+   "authors": [
+    "Mamta, M.",
+    "Cocarascu, O."
+   ],
+   "venue": "Findings of the Association for Computational Linguistics: EMNLP 2025",
+   "in_press": true,
+   "members": [
+    "Dr Oana Cocarascu"
+   ]
+  },
+  {
+   "title": "Non-allergic urticarial skin reactions associated with MOv18 IgE, a first-in-class IgE antibody recognizing Folate Receptor alpha (FR⍺): Non-allergic urticarial reactions linked to MOv18 IgE",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/non-allergic-urticarial-skin-reactions-associated-with-mov18-ige--2/",
+   "date": "2025-08-01",
+   "when": "Aug 2025",
+   "authors": [
+    "Stavraka, C.",
+    "Chauhan, J.",
+    "Crescioli, S.",
+    "McSweeney, S.",
+    "Pope, A.",
+    "Gillett, C.",
+    "Di Meo, A.",
+    "Prassas, I.",
+    "Laddach, R.",
+    "Stoker, K.",
+    "McCraw, A.",
+    "Adams, R.",
+    "Tull, T.",
+    "Naban, N.",
+    "Willsmore, Z.",
+    "Semkova, K.",
+    "Grattan, C. E.",
+    "McGrath, J.",
+    "Till, S.",
+    "Corrigan, C.",
+    "Kristeleit, R.",
+    "Tsoka, S.",
+    "Diamandis, E. P.",
+    "Lacy, K. E.",
+    "Pinder, S.",
+    "Josephs, D.",
+    "Spicer, J.",
+    "Bax, H.",
+    "Karagiannis, S. N."
+   ],
+   "venue": "Allergy: European Journal of Allergy and Clinical Immunology",
+   "in_press": false,
+   "members": [
+    "Dr Sophia Tsoka"
+   ]
+  },
+  {
+   "title": "Can Large Language Models Understand Argument Schemes?",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/can-large-language-models-understand-argument-schemes/",
+   "date": "2025-07-31",
+   "when": "31 Jul 2025",
+   "authors": [
+    "Bezou Vrakatseli, E.",
+    "Cocarascu, O.",
+    "Modgil, S."
+   ],
+   "venue": "Findings of the Association for Computational Linguistics: ACL 2025 - Findings",
+   "in_press": false,
+   "members": [
+    "Dr Oana Cocarascu"
+   ]
+  },
+  {
+   "title": "Explainable Depression Detection in Clinical Interviews with Personalized Retrieval-Augmented Generation",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/explainable-depression-detection-in-clinical-interviews-with-pers/",
+   "date": "2025-07-31",
+   "when": "31 Jul 2025",
+   "authors": [
+    "Zhang, L.",
+    "Gao, Z.",
+    "Zhou, D.",
+    "He, Y."
+   ],
+   "venue": "Findings of the Association for Computational Linguistics: ACL 2025",
+   "in_press": false,
+   "members": [
+    "Professor Yulan He"
+   ]
+  },
+  {
+   "title": "Individual Consistency eXplorer (ICX): An Interactive Dashboard for the Exploration of Individual Fairness",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/individual-consistency-explorer-icx-an-interactive-dashboard-for-/",
+   "date": "2025-07-16",
+   "when": "16 Jul 2025",
+   "authors": [
+    "Waller, M.",
+    "Rodrigues, O.",
+    "Cocarascu, O."
+   ],
+   "venue": "28th European Conference on Artificial Intelligence Demonstration Track",
+   "in_press": true,
+   "members": [
+    "Dr Oana Cocarascu"
+   ]
+  },
+  {
+   "title": "SciReplicate-Bench: Benchmarking LLMs in Agent-driven Algorithmic Reproduction from Research Papers",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/scireplicate-bench-benchmarking-llms-in-agent-driven-algorithmic-/",
+   "date": "2025-07-08",
+   "when": "8 Jul 2025",
+   "authors": [
+    "Xiang, Y.",
+    "Yan, H.",
+    "Ouyang, S.",
+    "Gui, L.",
+    "He, Y."
+   ],
+   "venue": "Proceedings of the Conference on Language Modeling (COLM)",
+   "in_press": false,
+   "members": [
+    "Dr Lin Gui",
+    "Professor Yulan He",
+    "Dr Hanqi Yan"
+   ]
+  },
+  {
+   "title": "Can Local Representation Alignment RNNs Solve Temporal Tasks?",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/can-local-representation-alignment-rnns-solve-temporal-tasks/",
+   "date": "2025-07-05",
+   "when": "5 Jul 2025",
+   "authors": [
+    "Manchev, N.",
+    "Garcia Peraza Herrera, L."
+   ],
+   "venue": "International Conference on Computer, Software and Modeling",
+   "in_press": false,
+   "members": [
+    "Dr Luis C. Garcia-Peraza Herrera"
+   ]
+  },
+  {
+   "title": "Evaluating LLMs’ Assessment of Mixed-Context Hallucination Through the Lens of Summarization",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/evaluating-llms-assessment-of-mixed-context-hallucination-through/",
+   "date": "2025-07-01",
+   "when": "Jul 2025",
+   "authors": [
+    "Qi, S.",
+    "Cao, R.",
+    "He, Y.",
+    "Yuan, Z."
+   ],
+   "venue": "Findings of the Association for Computational Linguistics: ACL 2025",
+   "in_press": false,
+   "members": [
+    "Professor Yulan He"
+   ]
+  },
+  {
+   "title": "Hatevolution: What Static Benchmarks Don’t Tell Us",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/hatevolution-what-static-benchmarks-dont-tell-us-2/",
+   "date": "2025-07-01",
+   "when": "Jul 2025",
+   "authors": [
+    "Di Bonaventura, C.",
+    "McGillivray, B.",
+    "He, Y.",
+    "Merono Penuela, A."
+   ],
+   "venue": "Proceedings of the 2025 Annual Meeting of the Association for Computational Linguistics (ACL), Findings",
+   "in_press": false,
+   "members": [
+    "Professor Yulan He"
+   ]
+  },
+  {
+   "title": "PROPER: A Progressive Learning Framework for Personalized Large Language Models with Group-Level Adaptation",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/proper-a-progressive-learning-framework-for-personalized-large-la/",
+   "date": "2025-07-01",
+   "when": "Jul 2025",
+   "authors": [
+    "Zhang, L.",
+    "Wu, J.",
+    "Zhou, D.",
+    "He, Y."
+   ],
+   "venue": "Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
+   "in_press": false,
+   "members": [
+    "Professor Yulan He"
+   ]
+  },
+  {
+   "title": "Beyond Consistency: Nuanced Metrics for Individual Fairness",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/beyond-consistency-nuanced-metrics-for-individual-fairness/",
+   "date": "2025-06-23",
+   "when": "23 Jun 2025",
+   "authors": [
+    "Waller, M.",
+    "Rodrigues, O.",
+    "Cocarascu, O."
+   ],
+   "venue": "ACM Conference on Fairness, Accountability, and Transparency 2025",
+   "in_press": false,
+   "members": [
+    "Dr Oana Cocarascu"
+   ]
+  },
+  {
+   "title": "Bacterial diversity, viability and stability in lyophilised faecal microbiota capsules support ongoing clinical use",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/bacterial-diversity-viability-and-stability-in-lyophilised-faecal/",
+   "date": "2025-06-10",
+   "when": "10 Jun 2025",
+   "authors": [
+    "Zain, N. M.",
+    "Merrick, B.",
+    "Martin-Lilley, T.",
+    "Edwards, L. A.",
+    "ter Linden, D.",
+    "Tsoka, S.",
+    "Mason, J.",
+    "Hatton, G.",
+    "Allen, E.",
+    "Royall, P.",
+    "Lilley, A.",
+    "Bruce, K.",
+    "Shawcross, D.",
+    "Goldenberg, S.",
+    "Forbes, B."
+   ],
+   "venue": "International Journal of Pharmaceutics",
+   "in_press": false,
+   "members": [
+    "Dr Sophia Tsoka"
+   ]
+  },
+  {
+   "title": "PECAN: LLM-Guided Dynamic Progress Control with Attention-Guided Hierarchical Weighted Graph for Long-Document QA",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/pecan-llm-guided-dynamic-progress-control-with-attention-guided-h/",
+   "date": "2025-05-15",
+   "when": "15 May 2025",
+   "authors": [
+    "Wang, X.",
+    "Xiang, Y.",
+    "Gui, L.",
+    "He, Y."
+   ],
+   "venue": "Findings of the Association for Computational Linguistics: ACL 2025",
+   "in_press": false,
+   "members": [
+    "Dr Lin Gui",
+    "Professor Yulan He"
+   ]
+  },
+  {
+   "title": "Position: LLMs Need a Bayesian Meta-Reasoning Framework for More Robust and Generalizable Reasoning",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/position-llms-need-a-bayesian-meta-reasoning-framework-for-more-r/",
+   "date": "2025-05-01",
+   "when": "1 May 2025",
+   "authors": [
+    "Yan, H.",
+    "Zhang, L.",
+    "Li, J.",
+    "Shen, Z.",
+    "He, Y."
+   ],
+   "venue": "",
+   "in_press": true,
+   "members": [
+    "Professor Yulan He",
+    "Dr Hanqi Yan"
+   ]
+  },
+  {
+   "title": "FactEval: Evaluating the Robustness of Fact Verification Systems in the Era of Large Language Models",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/facteval-evaluating-the-robustness-of-fact-verification-systems-i/",
+   "date": "2025-04-30",
+   "when": "30 Apr 2025",
+   "authors": [
+    "Mamta, M.",
+    "Cocarascu, O."
+   ],
+   "venue": "2025 Annual Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics",
+   "in_press": false,
+   "members": [
+    "Dr Oana Cocarascu"
+   ]
+  },
+  {
+   "title": "Mitigating Biases of Large Language Models in Stance Detection with Counterfactual Augmented Calibration",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/mitigating-biases-of-large-language-models-in-stance-detection-wi/",
+   "date": "2025-04-29",
+   "when": "29 Apr 2025",
+   "authors": [
+    "Li, A.",
+    "Zhao, J.",
+    "Gui, L.",
+    "Liang, B.",
+    "Wang, H.",
+    "Zeng, X.",
+    "Liang, X.",
+    "Wong, K.-F.",
+    "Xu, R."
+   ],
+   "venue": "2025 Annual Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics",
+   "in_press": false,
+   "members": [
+    "Dr Lin Gui"
+   ]
+  },
+  {
+   "title": "Centrality-guided Pre-training for Graph",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/centrality-guided-pre-training-for-graph/",
+   "date": "2025-04-24",
+   "when": "24 Apr 2025",
+   "authors": [
+    "Liang, B.",
+    "Chen, S.",
+    "Gui, L.",
+    "Wang, H.",
+    "Yu, Y.",
+    "Xu, R.",
+    "Wong, K.-F."
+   ],
+   "venue": "The Thirteenth International Conference on Learning Representations (ICLR)",
+   "in_press": false,
+   "members": [
+    "Dr Lin Gui"
+   ]
+  },
+  {
+   "title": "An Automated Explainable Educational Assessment System Built on LLMs",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/an-automated-explainable-educational-assessment-system-built-on-l/",
+   "date": "2025-04-11",
+   "when": "11 Apr 2025",
+   "authors": [
+    "Li, J.",
+    "Bobrov, A.",
+    "West, D.",
+    "Aloisi, C.",
+    "He, Y."
+   ],
+   "venue": "",
+   "in_press": false,
+   "members": [
+    "Professor Yulan He"
+   ]
+  },
+  {
+   "title": "Enhancing Generalized Few-Shot Semantic Segmentation via Effective Knowledge Transfer",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/enhancing-generalized-few-shot-semantic-segmentation-via-effectiv/",
+   "date": "2025-04-11",
+   "when": "11 Apr 2025",
+   "authors": [
+    "Chen, X.",
+    "Shi, M.",
+    "Zhou, Z.",
+    "He, L.",
+    "Tsoka, S."
+   ],
+   "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+   "in_press": false,
+   "members": [
+    "Dr Sophia Tsoka"
+   ]
+  },
+  {
+   "title": "ExDDI: Explaining Drug-Drug Interaction Predictions with Natural Language",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/exddi-explaining-drug-drug-interaction-predictions-with-natural-l-2/",
+   "date": "2025-04-11",
+   "when": "11 Apr 2025",
+   "authors": [
+    "Sun, Z.",
+    "Li, J.",
+    "Pergola, G.",
+    "He, Y."
+   ],
+   "venue": "",
+   "in_press": false,
+   "members": [
+    "Professor Yulan He"
+   ]
+  },
+  {
+   "title": "Hyperinflammatory repolarisation of ovarian cancer patient macrophages by anti-tumour IgE antibody, MOv18, restricts an immunosuppressive macrophage:Treg cell interaction",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/hyperinflammatory-repolarisation-of-ovarian-cancer-patient-macrop/",
+   "date": "2025-04-10",
+   "when": "10 Apr 2025",
+   "authors": [
+    "Osborn, G.",
+    "López-Abente, J.",
+    "Adams, R.",
+    "Laddach, R.",
+    "Grandits, M.",
+    "Bax, H. J.",
+    "Chauhan, J.",
+    "Pellizzari, G.",
+    "Nakamura, M.",
+    "Stavraka, C.",
+    "Chenoweth, A.",
+    "Palhares, L. C. G. F.",
+    "Evan, T.",
+    "Lim, J. H. C.",
+    "Gross, A.",
+    "Moise, L.",
+    "Jatiani, S.",
+    "Figini, M.",
+    "Bianchini, R.",
+    "Jensen-Jarolim, E.",
+    "Ghosh, S.",
+    "Montes, A.",
+    "Sayasneh, A.",
+    "Kristeleit, R.",
+    "Tsoka, S.",
+    "Spicer, J.",
+    "Josephs, D. H.",
+    "Karagiannis, S. N."
+   ],
+   "venue": "Nature Communications",
+   "in_press": false,
+   "members": [
+    "Dr Sophia Tsoka"
+   ]
+  },
+  {
+   "title": "Argumentative review aggregation and dialogical explanations",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/argumentative-review-aggregation-and-dialogical-explanations/",
+   "date": "2025-03-01",
+   "when": "Mar 2025",
+   "authors": [
+    "Rago, A.",
+    "Cocarascu, O.",
+    "Oksanen, J.",
+    "Toni, F."
+   ],
+   "venue": "Artificial Intelligence",
+   "in_press": false,
+   "members": [
+    "Dr Oana Cocarascu"
+   ]
+  },
+  {
+   "title": "Matrix mechano-sensing at the invasive front induces a cytoskeletal and transcriptional memory supporting metastasis",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/matrix-mechano-sensing-at-the-invasive-front-induces-a-cytoskelet/",
+   "date": "2025-02-14",
+   "when": "14 Feb 2025",
+   "authors": [
+    "Maiques, O.",
+    "Sallan, M. C.",
+    "Laddach, R.",
+    "Pandya, P.",
+    "Varela, A.",
+    "Crosas-Molist, E.",
+    "Barcelo, J.",
+    "Courbot, O.",
+    "Liu, Y.",
+    "Graziani, V.",
+    "Arafat, Y.",
+    "Sewell, J.",
+    "Rodriguez-Hernandez, I.",
+    "Fanshawe, B.",
+    "Jung-Garcia, Y.",
+    "Imbert, P. R.",
+    "Grasset, E. M.",
+    "Albrengues, J.",
+    "Santacana, M.",
+    "Macià, A.",
+    "Tarragona, J.",
+    "Matias-Guiu, X.",
+    "Marti, R. M.",
+    "Tsoka, S.",
+    "Gaggioli, C.",
+    "Orgaz, J. L.",
+    "Fruhwirth, G. O.",
+    "Wallberg, F.",
+    "Betteridge, K.",
+    "Reyes-Aldasoro, C. C.",
+    "Haider, S.",
+    "Braun, A.",
+    "Karagiannis, S. N.",
+    "Elosegui-Artola, A.",
+    "Sanz-Moreno, V."
+   ],
+   "venue": "Nature Communications",
+   "in_press": false,
+   "members": [
+    "Dr Sophia Tsoka"
+   ]
+  },
+  {
+   "title": "An IgE antibody targeting HER2 identified by clonal selection restricts breast cancer growth via immune-stimulating activities",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/an-ige-antibody-targeting-her2identified-by-clonal-selectionrestr/",
+   "date": "2025-02-12",
+   "when": "12 Feb 2025",
+   "authors": [
+    "Palhares, L. C. G. F.",
+    "Grandits, M.",
+    "Stoker, K.",
+    "Chauhan, J.",
+    "Sow, H. S.",
+    "Fruhwirth, G. O.",
+    "Tsoka, S.",
+    "Birtley, J.",
+    "Partington, L.",
+    "Wilson, T.",
+    "Hardaker, E.",
+    "Karagiannis, S. N.",
+    "Bax, H. J.",
+    "FitzGerald, K."
+   ],
+   "venue": "Journal Of Experimental & Clinical Cancer Research",
+   "in_press": false,
+   "members": [
+    "Dr Sophia Tsoka"
+   ]
+  },
+  {
+   "title": "Interpretable optimisation-based approach for hyper-box classification",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/interpretable-optimisation-based-approach-for-hyper-box-classific/",
+   "date": "2025-02-06",
+   "when": "6 Feb 2025",
+   "authors": [
+    "Liapis, G.",
+    "Tsoka, S.",
+    "Papageorgiou, L."
+   ],
+   "venue": "Machine Learning",
+   "in_press": false,
+   "members": [
+    "Dr Sophia Tsoka"
+   ]
+  },
+  {
+   "title": "LoViT: Long Video Transformer for surgical phase recognition",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/lovit-long-video-transformer-for-surgical-phase-recognition/",
+   "date": "2025-01-31",
+   "when": "31 Jan 2025",
+   "authors": [
+    "Liu, Y.",
+    "Boels, M.",
+    "Garcia-Peraza-Herrera, L. C.",
+    "Vercauteren, T.",
+    "Dasgupta, P.",
+    "Granados, A.",
+    "Ourselin, S."
+   ],
+   "venue": "Medical Image Analysis",
+   "in_press": false,
+   "members": [
+    "Dr Luis C. Garcia-Peraza Herrera"
+   ]
+  },
+  {
+   "title": "Pathway Activity Autoencoders for Enhanced Omics Analysis and Clinical Interpretability",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/pathway-activity-autoencoders-for-enhanced-omics-analysis-and-cli/",
+   "date": "2025-01-10",
+   "when": "10 Jan 2025",
+   "authors": [
+    "da Costa Avelar, P. H.",
+    "Ou-Yang, L.",
+    "Wu, M.",
+    "Tsoka, S."
+   ],
+   "venue": "IEEE International Conference on Bioinformatics and Biomedicine",
+   "in_press": false,
+   "members": [
+    "Dr Sophia Tsoka"
+   ]
+  },
+  {
+   "title": "Beyond Prompting: An Efficient Embedding Framework for Open-Domain Question Answering",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/beyond-prompting-an-efficient-embedding-framework-for-open-domain/",
+   "date": "2025-01-01",
+   "when": "2025",
+   "authors": [
+    "Hu, Z.",
+    "Yan, H.",
+    "Zhu, Q. Z.",
+    "Shen, Z.",
+    "He, Y.",
+    "Gui, L."
+   ],
+   "venue": "The 63rd Annual Meeting of the Association for Computational Linguistics, ACL 2025 - Proceedings of the Conference",
+   "in_press": false,
+   "members": [
+    "Dr Lin Gui",
+    "Professor Yulan He",
+    "Dr Hanqi Yan"
+   ]
+  },
+  {
+   "title": "Drift: Enhancing LLM Faithfulness in Rationale Generation via Dual-Reward Probabilistic Inference",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/drift-enhancing-llm-faithfulness-in-rationale-generation-via-dual/",
+   "date": "2025-01-01",
+   "when": "2025",
+   "authors": [
+    "Li, J.",
+    "Yan, H.",
+    "He, Y."
+   ],
+   "venue": "",
+   "in_press": false,
+   "members": [
+    "Professor Yulan He",
+    "Dr Hanqi Yan"
+   ]
+  },
+  {
+   "title": "EnigmaToM: Improve LLMs' Theory-of-Mind Reasoning Capabilities with Neural Knowledge Base of Entity States",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/enigmatom-improve-llms-theory-of-mind-reasoning-capabilities-with/",
+   "date": "2025-01-01",
+   "when": "2025",
+   "authors": [
+    "Xu, H.",
+    "Qi, S.",
+    "Li, J.",
+    "Zhou, Y.",
+    "Du, J.",
+    "Catmur, C.",
+    "He, Y."
+   ],
+   "venue": "Findings of the Association for Computational Linguistics: ACL 2025",
+   "in_press": false,
+   "members": [
+    "Professor Yulan He"
+   ]
+  },
+  {
+   "title": "Flexibly Utilize Memory for Long-Term Conversation via a Fragment-then-Compose Framework",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/flexibly-utilize-memory-for-long-term-conversation-via-a-fragment/",
+   "date": "2025-01-01",
+   "when": "2025",
+   "authors": [
+    "Ke, C.",
+    "Du, Y.",
+    "Liang, B.",
+    "Xiang, Y.",
+    "Gui, L.",
+    "Wang, B.",
+    "Li, Z.",
+    "Yu, Y.",
+    "Wang, H.",
+    "Wong, K.-F.",
+    "Xu, R."
+   ],
+   "venue": "The 2025 Conference on Empirical Methods in Natural Language Processing",
+   "in_press": false,
+   "members": [
+    "Dr Lin Gui"
+   ]
+  },
+  {
+   "title": "GraphMind: Interactive Novelty Assessment System for Accelerating Scientific Discovery",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/graphmind-interactive-novelty-assessment-system-for-accelerating-/",
+   "date": "2025-01-01",
+   "when": "2025",
+   "authors": [
+    "Da Silva, I. L.",
+    "Yan, H.",
+    "Gui, L.",
+    "He, Y."
+   ],
+   "venue": "The 2025 Conference on Empirical Methods in Natural Language Processing",
+   "in_press": false,
+   "members": [
+    "Dr Lin Gui",
+    "Professor Yulan He",
+    "Dr Hanqi Yan"
+   ]
+  },
+  {
+   "title": "Latent refinement decoding: Enhancing diffusion-based language models by refining belief states",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/latent-refinement-decoding-enhancing-diffusion-based-language-mod/",
+   "date": "2025-01-01",
+   "when": "2025",
+   "authors": [
+    "Zhu, Q.",
+    "Yao, Y.",
+    "Zhao, R.",
+    "Xiang, Y.",
+    "Saseendran, A.",
+    "Jin, C.",
+    "Teare, P.",
+    "Bin, L.",
+    "He, Y.",
+    "Gui, L."
+   ],
+   "venue": "arXiv preprint arXiv:2510.11052",
+   "in_press": false,
+   "members": [
+    "Dr Lin Gui",
+    "Professor Yulan He"
+   ]
+  },
+  {
+   "title": "LearnLens: LLM-Enabled Personalised, Curriculum-Grounded Feedback with Educators in the Loop",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/learnlens-llm-enabled-personalised-curriculum-grounded-feedback-w/",
+   "date": "2025-01-01",
+   "when": "2025",
+   "authors": [
+    "Zhao, R.",
+    "Bobrov, A.",
+    "Li, J.",
+    "Aloisi, C.",
+    "He, Y."
+   ],
+   "venue": "The 2025 Conference on Empirical Methods in Natural Language Processing",
+   "in_press": false,
+   "members": [
+    "Professor Yulan He"
+   ]
+  },
+  {
+   "title": "NOVER: Incentive Training for Language Models via Verifier-Free Reinforcement Learning",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/nover-incentive-training-for-language-models-via-verifier-free-re-2/",
+   "date": "2025-01-01",
+   "when": "2025",
+   "authors": [
+    "Liu, W.",
+    "Qi, S.",
+    "Wang, X.",
+    "Qian, C.",
+    "Du, Y.",
+    "He, Y."
+   ],
+   "venue": "Conference on Empirical Methods in Natural Language Processing 2025",
+   "in_press": false,
+   "members": [
+    "Professor Yulan He"
+   ]
+  },
+  {
+   "title": "RoleMRC: A Fine-Grained Composite Benchmark for Role-Playing and Instruction-Following",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/rolemrc-a-fine-grained-composite-benchmark-for-role-playing-and-i/",
+   "date": "2025-01-01",
+   "when": "2025",
+   "authors": [
+    "Lu, J.",
+    "Li, J.",
+    "Shen, G.",
+    "Gui, L.",
+    "An, S.",
+    "He, Y.",
+    "Yin, D.",
+    "Sun, X."
+   ],
+   "venue": "",
+   "in_press": false,
+   "members": [
+    "Dr Lin Gui",
+    "Professor Yulan He"
+   ]
+  },
+  {
+   "title": "Soft Reasoning: Navigating Solution Spaces in Large Language Models through Controlled Embedding Exploration",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/soft-reasoning-navigating-solution-spaces-in-large-language-model/",
+   "date": "2025-01-01",
+   "when": "2025",
+   "authors": [
+    "Zhu, Q. Z.",
+    "Zhao, R.",
+    "Yan, H.",
+    "He, Y.",
+    "Chen, Y.",
+    "Gui, L."
+   ],
+   "venue": "Forty-second International Conference on Machine Learning. ICML 2025",
+   "in_press": false,
+   "members": [
+    "Dr Lin Gui",
+    "Professor Yulan He",
+    "Dr Hanqi Yan"
+   ]
+  },
+  {
+   "title": "Sparse Activation Editing for Reliable Instruction Following in Narratives",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/sparse-activation-editing-for-reliable-instruction-following-in-n/",
+   "date": "2025-01-01",
+   "when": "2025",
+   "authors": [
+    "Zhao, R.",
+    "Cao, C.",
+    "Zhu, Q.",
+    "Lv, X.",
+    "Shao, S.",
+    "Gui, L.",
+    "Xu, R.",
+    "He, Y."
+   ],
+   "venue": "Conference on Empirical Methods in Natural Language Processing 2025",
+   "in_press": false,
+   "members": [
+    "Dr Lin Gui",
+    "Professor Yulan He"
+   ]
+  },
+  {
+   "title": "Two Heads Are Better Than One: Dual-Model Verbal Reflection at Inference-Time",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/two-heads-are-better-than-one-dual-model-verbal-reflection-at-inf/",
+   "date": "2025-01-01",
+   "when": "2025",
+   "authors": [
+    "Li, J.",
+    "Zhou, Y.",
+    "Lu, J.",
+    "Tyen, G.",
+    "Gui, L.",
+    "Aloisi, C.",
+    "He, Y."
+   ],
+   "venue": "The 2025 Conference on Empirical Methods in Natural Language Processing",
+   "in_press": false,
+   "members": [
+    "Dr Lin Gui",
+    "Professor Yulan He"
+   ]
+  },
+  {
+   "title": "Bias Mitigation Methods: Applicability, Legality, and Recommendations for Development",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/bias-mitigation-methods-applicability-legality-and-recommendation/",
+   "date": "2024-12-27",
+   "when": "27 Dec 2024",
+   "authors": [
+    "Waller, M.",
+    "Rodrigues, O.",
+    "Lee, M. S. A.",
+    "Cocarascu, O."
+   ],
+   "venue": "Journal of Artificial Intelligence Research",
+   "in_press": false,
+   "members": [
+    "Dr Oana Cocarascu"
+   ]
+  },
+  {
+   "title": "Uncertainty-aware automatic TNM staging classification for [18F] Fluorodeoxyglucose PET-CT reports for lung cancer utilising transformer-based language models and multi-task learning",
+   "url": "https://kclpure.kcl.ac.uk/portal/en/publications/uncertainty-aware-automatic-tnm-staging-classification-for-18f-fl/",
+   "date": "2024-12-18",
+   "when": "18 Dec 2024",
+   "authors": [
+    "Barlow, S.",
+    "Chicklore, S.",
+    "He, Y.",
+    "Ourselin, S.",
+    "Wagner, T.",
+    "Barnes, A.",
+    "Cook, G."
+   ],
+   "venue": "BMC medical informatics and decision making",
+   "in_press": false,
+   "members": [
+    "Professor Yulan He"
+   ]
+  }
+ ]
+}
