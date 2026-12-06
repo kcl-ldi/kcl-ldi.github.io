@@ -110,7 +110,7 @@ def section(title, content, shade=""):
 
 
 page("index.html", "Home", f"""<div class="pagehead"><div class="wrap intro">
-<div class="hero"><img src="img/hero.svg" width="600" height="600" alt="Abstract motifs for language, attention, sound, data, generative AI, images, causality, statistics and dialogue"></div>
+<div class="hero"><img src="img/hero.svg" width="600" height="600" alt="Abstract motifs for language, attention, sound, data, generative AI, multimodality, causality, statistics and information retrieval"></div>
 <div><p class="eyebrow">King's College London &middot; Department of Informatics</p><h1>{GROUP}</h1>
 <p>The Language and Data Intelligence group develops large language models, foundation models, and data-driven methods for extracting knowledge and insight from data, i.e., language, audio, structured data, and multimodal data.</p>
 <p>Its research spans data science, machine learning, natural language processing, foundation models, generative AI, speech and dialogue, recommender systems, information retrieval, causality, and responsible analytics.</p>
