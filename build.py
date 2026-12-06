@@ -1,0 +1,137 @@
+#!/usr/bin/env python3
+"""Generate the LDI website. Edit people.json (or the text below), then run: python3 build.py"""
+import json
+import unicodedata
+from html import escape as e
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent
+PEOPLE = json.loads((ROOT / "people.json").read_text(encoding="utf-8"))
+
+
+def by_surname(p):
+    """Sort key: surname (the last word unless "surname" is set in people.json), then full name; accents ignored."""
+    def fold(s):
+        return "".join(c for c in unicodedata.normalize("NFKD", s) if not unicodedata.combining(c)).casefold()
+    return fold(p.get("surname") or p["name"].split()[-1]), fold(p["name"])
+
+
+for members in PEOPLE.values():
+    members.sort(key=by_surname)
+
+GROUP = "Language and Data Intelligence"
+
+ICONS = {
+    "home": "M12 3 2 11.5h3V21h5.5v-6h3v6H19v-9.5h3z",
+    "people": "M8.5 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zm8 0a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM1 20c0-4 3.4-6.5 7.5-6.5S16 16 16 20zm17 0h5c0-3.6-2.8-6-6.5-6l-1 .1C17.200 15.500 18 17.500 18 20z",
+    "contact": "M2 5h20v1.500l-10 6.500L2 6.500zm0 4 10 6.500L22 9v10H2z",
+}
+NAV = [("index.html", "home", "Home"), ("people.html", "people", "People"), ("contact.html", "contact", "Contact")]
+# (keyword, icon path: 24x24 outline)
+KEYWORDS = [
+    ("Machine Learning", "M4 20 20 4M6 7h.01M10 5h.01M6 12h.01M13 18h.01M18 12h.01M18 18h.01"),
+    ("Foundation Models", "m12 3 9 5-9 5-9-5zM3 12l9 5 9-5M3 16l9 5 9-5"),
+    ("Generative AI", "M11 4c.6 5 2 6.500 7 7-5 .6-6.400 2-7 7-.6-5-2-6.400-7-7 5-.5 6.400-2 7-7zM19 16v5M16.500 18.500h5"),
+    ("Large Language Models", "M3 4h18v13h-9l-5 4v-4H3zM7 8.500h10M7 12.500h6"),
+    ("Natural Language Processing", "M3 18 8 5l5 13M5 13.500h6M16 8h5M16 13h5M16 18h5"),
+    ("Language Technologies", "M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM3 12h18M12 3c-5 5-5 13 0 18M12 3c5 5 5 13 0 18"),
+    ("Multimodal AI", "M9 3a6 6 0 1 0 0 12A6 6 0 0 0 9 3zM10 10h11v11H10z"),
+    ("Data Science", "M4 6c0-4 16-4 16 0s-16 4-16 0v12c0 4 16 4 16 0V6M4 12c0 4 16 4 16 0"),
+    ("Data Analytics", "M3 21h18M6 21v-7M11 21V9M16 21v-5M20 21V4"),
+    ("Speech and Dialogue Systems", "M12 3a3 3 0 0 0-3 3v5a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3zM5 11a7 7 0 0 0 14 0M12 18v3M8 21h8"),
+    ("Statistical Learning", "M3 3v18h18M6 17c5 0 6-10 14-11M8 11h.01M12 15h.01M14 6h.01M18 11h.01"),
+    ("Mathematical Statistics", "M18 7V4H6l7 8-7 8h12v-3"),
+]
+
+
+def icon(name):
+    return f'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="{ICONS[name]}"/></svg>'
+
+
+def page(filename, title, body):
+    nav = "\n".join(
+        f'<li><a href="{href}"{" aria-current=" + chr(34) + "page" + chr(34) if href == filename else ""}>'
+        f'<span class="icon">{icon(i)}</span><span>{label}</span></a></li>' for href, i, label in NAV)
+    full = f"{GROUP} @ King's College London" if title == "Home" else f"{title} | {GROUP} @ King's College London"
+    (ROOT / filename).write_text(f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{full}</title>
+<meta name="description" content="The Language and Data Intelligence group in the Department of Informatics at King's College London.">
+<link rel="icon" href="img/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,300;0,400;0,700;1,400&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="sidebar">
+<a class="logo" href="index.html"><img src="img/logo.svg" width="64" height="64" alt=""><span><b>{GROUP}</b><small>Department of Informatics</small></span></a>
+<nav aria-label="Main"><ul>
+{nav}
+</ul></nav>
+<div class="kcl"><a href="https://www.kcl.ac.uk/"><img src="img/kcl-logo.svg" width="64" height="49" alt="King's College London"></a>
+<p><a href="https://www.kcl.ac.uk/informatics">Department of Informatics</a><br><a href="https://www.kcl.ac.uk/nmes">Faculty of Natural,<br>Mathematical &amp;<br>Engineering Sciences</a></p></div>
+</header>
+<main id="main">
+{body}
+</main>
+</body>
+</html>
+""", encoding="utf-8")
+
+
+def name_html(p):
+    return f'<a href="{e(p["url"])}">{e(p["name"])}</a>' if p.get("url") else e(p["name"])
+
+
+def portrait(p):
+    slug = p.get("photo", "")
+    if slug and (ROOT / f"img/people/{slug}.jpg").exists():
+        return f'<img class="portrait" src="img/people/{slug}.jpg" width="84" height="84" alt="" loading="lazy">'
+    parts = [w for w in p["name"].split() if w not in ("Dr", "Professor")]
+    return f'<span class="portrait initials" aria-hidden="true">{e(parts[0][0] + parts[-1][0])}</span>'
+
+
+def cards(group, brief=False):
+    out = []
+    for p in group:
+        extra = f'<p>{e(p["interests"])}</p>' if p.get("interests") and not brief else ""
+        role = f'<p class="role">{e(p["title"])}</p>' if p.get("title") else ""
+        out.append(f'<li class="card">{portrait(p)}<div><h3>{name_html(p)}</h3>{role}{extra}</div></li>')
+    return '<ul class="cards">' + "\n".join(out) + "</ul>"
+
+
+def section(title, content, shade=""):
+    return f'<section class="{shade}"><div class="wrap"><h2>{title}</h2>{content}</div></section>'
+
+
+page("index.html", "Home", f"""<div class="pagehead"><div class="wrap intro">
+<div class="hero"><img src="img/hero.svg" width="600" height="600" alt="Abstract motifs for language, attention, sound, data, generative AI, images, causality, statistics and dialogue"></div>
+<div><p class="eyebrow">King's College London &middot; Department of Informatics</p><h1>{GROUP}</h1>
+<p>The Language and Data Intelligence group develops large language models, foundation models, and data-driven methods for extracting knowledge and insight from data, i.e., language, audio, structured data, and multimodal data.</p>
+<p>Its research spans data science, machine learning, natural language processing, foundation models, generative AI, speech and dialogue, recommender systems, information retrieval, causality, and responsible analytics.</p>
+<p>We are based in the <a href="https://www.kcl.ac.uk/informatics">Department of Informatics</a> at King's College London. On this website you can find <a href="people.html">a list of our group members</a> and <a href="contact.html">how to contact us</a>.</p>
+</div></div></div>
+""" + section("Research Keywords", '<ul class="keywords">' + "".join(f'<li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="{d}"/></svg>{e(k)}</li>' for k, d in KEYWORDS) + "</ul>")
+    + section("Primary Members", cards(PEOPLE["primary"], brief=True) + '<p class="more"><a href="people.html">Meet the whole group &rarr;</a></p>', "shade"))
+
+page("people.html", "People", """<div class="pagehead"><div class="wrap"><p class="eyebrow">King's College London &middot; Department of Informatics</p><h1>People</h1>
+<p>Our group brings together primary and affiliate academic staff, research staff, PhD students, visiting researchers and collaborators. For more information and contact details, follow the links to individual profiles or search <a href="https://www.kcl.ac.uk/informatics/about/people">the King's directory</a>.</p>
+</div></div>
+""" + section("Primary Members", cards(PEOPLE["primary"]))
+    + section("Affiliate Members", cards(PEOPLE["affiliate"]), "shade")
+    + section("Postdocs and Research Staff", cards(PEOPLE["researchers"]))
+    + section("PhD Students", cards(PEOPLE["phd"]), "shade")
+    + section("Visiting Researchers", cards(PEOPLE["visiting"]))
+    + section("Collaborators", cards(PEOPLE["collaborators"]), "shade"))
+
+page("contact.html", "Contact", """<div class="pagehead"><div class="wrap"><p class="eyebrow">King's College London &middot; Department of Informatics</p><h1>Contact</h1>
+<p>To get in touch about research, collaboration or PhD opportunities, please contact the relevant academic directly: their email addresses are on the profiles linked from our <a href="people.html">People</a> page.</p>
+</div></div>
+""" + section("Find Us", """<address>Language and Data Intelligence<br>Department of Informatics<br>King's College London<br>Bush House, 30 Aldwych<br>London WC2B 4BG<br>United Kingdom</address>
+<p class="more"><a href="https://www.openstreetmap.org/search?query=Bush%20House%2C%20Aldwych%2C%20London">View on a map &rarr;</a></p>"""))
+print("Built", ", ".join(n for n, _, _ in NAV))

@@ -1,0 +1,421 @@
+{
+  "primary": [
+    {
+      "name": "Dr Jeroen Berrevoets",
+      "title": "Lecturer in Computer Science",
+      "interests": "Causality and machine learning, often applied to medicine",
+      "url": "https://www.kcl.ac.uk/people/jeroen-berrevoets",
+      "photo": "jeroen-berrevoets"
+    },
+    {
+      "name": "Dr Oana Cocarascu",
+      "title": "Senior Lecturer in Artificial Intelligence",
+      "interests": "Natural language processing, argument mining, explainable AI",
+      "url": "https://www.kcl.ac.uk/people/oana-cocarascu",
+      "photo": "oana-cocarascu"
+    },
+    {
+      "name": "Dr Luis C. Garcia-Peraza Herrera",
+      "title": "Lecturer in Computer Vision",
+      "interests": "Computer vision and machine learning for healthcare",
+      "url": "https://www.kcl.ac.uk/people/luis-carlos-garcia-peraza-herrera",
+      "photo": "luis-carlos-garcia-peraza-herrera",
+      "surname": "Garcia-Peraza Herrera"
+    },
+    {
+      "name": "Dr Lin Gui",
+      "title": "Lecturer in Natural Language Processing",
+      "interests": "Model interpretation, topic modelling, transfer learning",
+      "url": "https://www.kcl.ac.uk/people/lin-gui",
+      "photo": "lin-gui"
+    },
+    {
+      "name": "Dr Daniel Hauke",
+      "title": "AI+ Academic Senior Fellow",
+      "interests": "Computational psychiatry, computational modelling, neuroimaging",
+      "url": "https://www.kcl.ac.uk/people/daniel-hauke",
+      "photo": "daniel-hauke"
+    },
+    {
+      "name": "Professor Yulan He",
+      "title": "Professor in Natural Language Processing",
+      "interests": "LLM reasoning, agentic AI, interpretability, AI for education, health and science",
+      "url": "https://www.kcl.ac.uk/people/yulan-he",
+      "photo": "yulan-he"
+    },
+    {
+      "name": "Dr Eric Orenstein",
+      "title": "AI+ Academic Senior Fellow",
+      "interests": "AI for ecology, imaging and marine environments",
+      "url": "https://www.kcl.ac.uk/people/eric-orenstein",
+      "photo": "eric-orenstein"
+    },
+    {
+      "name": "Dr Sophia Tsoka",
+      "title": "Reader in Bioinformatics",
+      "interests": "Genome and disease data mining, network analysis, systems biology",
+      "url": "https://www.kcl.ac.uk/people/sophia-tsoka",
+      "photo": "sophia-tsoka"
+    },
+    {
+      "name": "Dr Hanqi Yan",
+      "title": "Lecturer in Computer Science",
+      "interests": "Large language models, representation learning, explainability",
+      "url": "https://www.kcl.ac.uk/people/hanqi-yan",
+      "photo": "hanqi-yan"
+    },
+    {
+      "name": "Dr Helen Yannakoudakis",
+      "title": "Senior Lecturer in Natural Language Processing",
+      "interests": "Reliable, safe and adaptive language and multimodal models",
+      "url": "https://www.kcl.ac.uk/people/helen-yannakoudakis",
+      "photo": "helen-yannakoudakis"
+    }
+  ],
+  "affiliate": [
+    {
+      "name": "Dr Alfie Abdul-Rahman",
+      "title": "Senior Lecturer in Computer Science",
+      "url": "https://www.kcl.ac.uk/people/alfie-abdul-rahman",
+      "photo": "alfie-abdul-rahman"
+    },
+    {
+      "name": "Dr Martim Brandão",
+      "title": "Lecturer in Robotics and Autonomous Systems",
+      "url": "https://www.kcl.ac.uk/people/martim-brandao",
+      "photo": "martim-brandao"
+    },
+    {
+      "name": "Dr Linus Dietz",
+      "title": "Lecturer in Computer Science Education",
+      "url": "https://www.kcl.ac.uk/people/linus-dietz",
+      "photo": "linus-dietz"
+    },
+    {
+      "name": "Dr Yali Du",
+      "title": "Senior Lecturer in Artificial Intelligence",
+      "url": "https://www.kcl.ac.uk/people/yali-du",
+      "photo": "yali-du"
+    },
+    {
+      "name": "Dr Karine Even-Mendoza",
+      "title": "Lecturer in Systems & Programming Languages",
+      "url": "https://www.kcl.ac.uk/people/karine-even-mendoza",
+      "photo": "karine-even-mendoza"
+    },
+    {
+      "name": "Dr Max Falkenberg",
+      "title": "AI+ Senior Research Fellow",
+      "url": "https://www.kcl.ac.uk/people/max-falkenberg",
+      "photo": "max-falkenberg"
+    },
+    {
+      "name": "Dr Tasmina Islam",
+      "title": "Senior Lecturer in Cybersecurity Education",
+      "url": "https://www.kcl.ac.uk/people/tasmina-islam",
+      "photo": "tasmina-islam"
+    },
+    {
+      "name": "Dr Niall Jeffrey",
+      "title": "AI+ Academic Senior Fellow",
+      "url": "https://www.kcl.ac.uk/people/niall-jeffrey",
+      "photo": "niall-jeffrey"
+    },
+    {
+      "name": "Dr Jeroen Keppens",
+      "title": "Senior Lecturer",
+      "url": "https://www.kcl.ac.uk/people/jeroen-keppens",
+      "photo": "jeroen-keppens"
+    },
+    {
+      "name": "Dr Dimitrios Letsios",
+      "title": "Senior Lecturer in Data Science",
+      "url": "https://www.kcl.ac.uk/people/dimitrios-letsios",
+      "photo": "dimitrios-letsios"
+    },
+    {
+      "name": "Dr Grigorios Loukides",
+      "title": "Senior Lecturer in Computer Science",
+      "url": "https://www.kcl.ac.uk/people/grigorios-loukides",
+      "photo": "grigorios-loukides"
+    },
+    {
+      "name": "Dr Héctor Menéndez Benito",
+      "title": "Lecturer in Software Engineering",
+      "url": "https://www.kcl.ac.uk/people/hector-menendez",
+      "photo": "hector-menendez",
+      "surname": "Menéndez Benito"
+    },
+    {
+      "name": "Dr Georgia Panagiotidou",
+      "title": "Lecturer in Visualisation",
+      "url": "https://www.kcl.ac.uk/people/georgia-panagiotidou",
+      "photo": "georgia-panagiotidou"
+    },
+    {
+      "name": "Dr Nicola Paoletti",
+      "title": "Senior Lecturer in Computer Science",
+      "url": "https://www.kcl.ac.uk/people/nicola-paoletti",
+      "photo": "nicola-paoletti"
+    },
+    {
+      "name": "Professor Mark Plumbley",
+      "title": "Professor of Signal Processing, Head of the Department of Informatics",
+      "url": "https://www.kcl.ac.uk/people/mark-plumbley",
+      "photo": "mark-plumbley"
+    },
+    {
+      "name": "Dr Antonio Rago",
+      "title": "Lecturer in Computer Science",
+      "url": "https://www.kcl.ac.uk/people/antonio-rago",
+      "photo": "antonio-rago"
+    },
+    {
+      "name": "Dr Zia Ush Shamszaman",
+      "title": "Lecturer in Cybersecurity Education",
+      "url": "https://www.kcl.ac.uk/people/zia-ush-shamszaman",
+      "photo": "zia-ush-shamszaman"
+    },
+    {
+      "name": "Dr Kathleen Steinhöfel",
+      "title": "Reader in Computer Science",
+      "url": "https://www.kcl.ac.uk/people/kathleen-steinhofel",
+      "photo": "kathleen-steinhofel"
+    },
+    {
+      "name": "Professor Carmine Ventre",
+      "title": "Professor of Computer Science, Chair in Computational Finance",
+      "url": "https://www.kcl.ac.uk/people/carmine-ventre",
+      "photo": "carmine-ventre"
+    }
+  ],
+  "researchers": [
+    {
+      "name": "Maxime Brouat",
+      "title": "Research Associate",
+      "photo": "maxime-brouat"
+    },
+    {
+      "name": "Jiazheng Li",
+      "title": "Research Affiliate",
+      "url": "https://www.kcl.ac.uk/people/jiazheng-li",
+      "photo": "jiazheng-li"
+    },
+    {
+      "name": "Jingyi Sun",
+      "title": "Research Associate",
+      "url": "https://kclpure.kcl.ac.uk/portal/en/persons/jingyi-sun/",
+      "photo": "jingyi-sun"
+    },
+    {
+      "name": "Zhaoyue Sun",
+      "title": "Research Associate",
+      "photo": "zhaoyue-sun"
+    },
+    {
+      "name": "Xinyu Wang",
+      "title": "Research Associate",
+      "photo": "xinyu-wang"
+    },
+    {
+      "name": "Linhai Zhang",
+      "title": "Postdoctoral Research Associate",
+      "url": "https://kclpure.kcl.ac.uk/portal/en/persons/linhai.zhang/",
+      "photo": "linhai-zhang"
+    },
+    {
+      "name": "Runcong Zhao",
+      "title": "Senior Research Scientist",
+      "url": "https://sites.google.com/view/runcongzhao/home",
+      "photo": "runcong-zhao"
+    }
+  ],
+  "phd": [
+    {
+      "name": "Hossein Anjidani",
+      "photo": "hossein-anjidani"
+    },
+    {
+      "name": "Oliver Bloodworth",
+      "url": "https://kclpure.kcl.ac.uk/portal/en/persons/oliver-bloodworth/",
+      "photo": "oliver-bloodworth"
+    },
+    {
+      "name": "Chengan Che",
+      "url": "https://www.kcl.ac.uk/people/chengan-che",
+      "photo": "chengan-che",
+      "interests": "Surgical computer vision"
+    },
+    {
+      "name": "Xinyue Chen",
+      "url": "https://www.kcl.ac.uk/people/xinyue-chen",
+      "photo": "xinyue-chen",
+      "interests": "Few-shot semantic segmentation"
+    },
+    {
+      "name": "Jack Contro",
+      "url": "https://www.kcl.ac.uk/people/jack-contro",
+      "photo": "jack-contro",
+      "interests": "Detecting deception and manipulation in AI"
+    },
+    {
+      "name": "Italo Da Silva",
+      "url": "https://www.kcl.ac.uk/people/italo-luis-da-silva",
+      "surname": "Da Silva",
+      "photo": "italo-da-silva",
+      "interests": "Causal question answering"
+    },
+    {
+      "name": "Bogdan Grecu",
+      "url": "https://www.kcl.ac.uk/people/bogdan-octavian-grecu",
+      "photo": "bogdan-grecu",
+      "interests": "Robustness of argument mining models"
+    },
+    {
+      "name": "Zhanghao Hu",
+      "url": "https://scholar.google.com/citations?user=trDOsRsAAAAJ",
+      "photo": "zhanghao-hu",
+      "interests": "Reasoning and text generation"
+    },
+    {
+      "name": "Jiayuan Huang",
+      "url": "https://www.kcl.ac.uk/people/jiayuan-huang",
+      "photo": "jiayuan-huang",
+      "interests": "Active learning, vision-language models"
+    },
+    {
+      "name": "Ye Ha Kim",
+      "url": "https://www.kcl.ac.uk/people/ye-ha-kim",
+      "photo": "ye-ha-kim",
+      "interests": "Responsible AI, geospatial machine learning"
+    },
+    {
+      "name": "Adnan Labib",
+      "url": "https://kclpure.kcl.ac.uk/portal/en/persons/adnan-labib/",
+      "photo": "adnan-labib",
+      "interests": "AI for education"
+    },
+    {
+      "name": "Wei Liu",
+      "url": "https://thinkwee.top/about/",
+      "photo": "wei-liu",
+      "interests": "LLM agents"
+    },
+    {
+      "name": "Siya Qi",
+      "url": "https://www.kcl.ac.uk/people/siya-qi",
+      "photo": "siya-qi",
+      "interests": "LLM hallucination"
+    },
+    {
+      "name": "Zhenyi Shen",
+      "url": "https://www.zhenyishen.com/",
+      "photo": "zhenyi-shen",
+      "interests": "LLM reasoning, scientific QA"
+    },
+    {
+      "name": "Zhiqiang Shi",
+      "photo": "zhiqiang-shi",
+      "interests": "Key point analysis"
+    },
+    {
+      "name": "Wendi Soto De La Cueva",
+      "url": "https://www.kcl.ac.uk/people/wendi-soto",
+      "surname": "Soto De La Cueva",
+      "photo": "wendi-soto-de-la-cueva",
+      "interests": "Agentic AI for cybersecurity education"
+    },
+    {
+      "name": "Chao Wang",
+      "photo": "chao-wang",
+      "interests": "Surgical computer vision"
+    },
+    {
+      "name": "Yujing Wang",
+      "url": "https://yjeugenia.github.io/",
+      "photo": "yujing-wang",
+      "interests": "Faithful reasoning"
+    },
+    {
+      "name": "Zhihao Wu",
+      "url": "https://kclpure.kcl.ac.uk/portal/en/persons/zhihao-wu/",
+      "photo": "zhihao-wu",
+      "interests": "AI for education"
+    },
+    {
+      "name": "Yanzheng Xiang",
+      "url": "https://www.kcl.ac.uk/people/yanzheng-xiang",
+      "photo": "yanzheng-xiang",
+      "interests": "Model interpretability, AI for science"
+    },
+    {
+      "name": "Hainiu Xu",
+      "url": "https://kclpure.kcl.ac.uk/portal/en/persons/hainiu-xu/",
+      "photo": "hainiu-xu",
+      "interests": "Theory-of-mind reasoning"
+    },
+    {
+      "name": "Yizhen Yao",
+      "photo": "yizhen-yao",
+      "interests": "Diffusion LLMs"
+    },
+    {
+      "name": "Jiangnan Ye",
+      "url": "https://kclpure.kcl.ac.uk/portal/en/persons/jiangnan-ye/",
+      "photo": "jiangnan-ye",
+      "interests": "LLM reasoning"
+    },
+    {
+      "name": "Irem Yoldas",
+      "url": "https://kclpure.kcl.ac.uk/portal/en/persons/irem-yoldas/",
+      "photo": "irem-yoldas",
+      "interests": "LLM bias in autonomous driving"
+    },
+    {
+      "name": "Qinglin Zhu",
+      "url": "https://alickzhu.github.io/",
+      "photo": "qinglin-zhu",
+      "interests": "LLM reasoning and code intelligence"
+    }
+  ],
+  "visiting": [
+    {
+      "name": "Sijia Li",
+      "title": "Chongqing University",
+      "photo": "sijia-li"
+    },
+    {
+      "name": "Xinyi Mou",
+      "title": "Fudan University",
+      "url": "https://xymou.github.io/",
+      "photo": "xinyi-mou"
+    },
+    {
+      "name": "Qingyong Su",
+      "title": "Beijing Institute of Technology",
+      "photo": "qingyong-su"
+    },
+    {
+      "name": "Xinnong Zhang",
+      "title": "Fudan University",
+      "photo": "xinnong-zhang"
+    },
+    {
+      "name": "Zhengyi Zhao",
+      "title": "The Chinese University of Hong Kong",
+      "photo": "zhengyi-zhao"
+    }
+  ],
+  "collaborators": [
+    {
+      "name": "Cesare Aloisi",
+      "title": "Head of AI for Assessment Innovation, AQA",
+      "photo": "cesare-aloisi"
+    },
+    {
+      "name": "Yuxiang Zhou",
+      "title": "Queen Mary University of London",
+      "photo": "yuxiang-zhou"
+    }
+  ]
+}
