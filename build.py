@@ -114,6 +114,7 @@ page("index.html", "Home", f"""<div class="pagehead"><div class="wrap intro">
 <div><p class="eyebrow">King's College London &middot; Department of Informatics</p><h1>{GROUP}</h1>
 <p>The Language and Data Intelligence group develops large language models, foundation models, and data-driven methods for extracting knowledge and insight from data, i.e., language, audio, structured data, and multimodal data.</p>
 <p>Its research spans data science, machine learning, natural language processing, foundation models, generative AI, speech and dialogue, recommender systems, information retrieval, causality, and responsible analytics.</p>
+<p>The group is currently led by Professor Yulan He and Dr. Lin Gui.</p>
 <p>We are based in the <a href="https://www.kcl.ac.uk/informatics">Department of Informatics</a> at King's College London. On this website you can find <a href="people.html">a list of our group members</a> and <a href="contact.html">how to contact us</a>.</p>
 </div></div></div>
 """ + section("Research Keywords", '<ul class="keywords">' + "".join(f'<li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="{d}"/></svg>{e(k)}</li>' for k, d in KEYWORDS) + "</ul>")
