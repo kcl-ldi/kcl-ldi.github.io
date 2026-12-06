@@ -1,3 +1,7 @@
+@font-face{font-family:Lato;font-style:normal;font-weight:400;font-display:swap;src:url(fonts/lato-400.woff2) format("woff2")}
+@font-face{font-family:Lato;font-style:normal;font-weight:300;font-display:swap;src:url(fonts/lato-300.woff2) format("woff2")}
+@font-face{font-family:Lato;font-style:normal;font-weight:700;font-display:swap;src:url(fonts/lato-700.woff2) format("woff2")}
+@font-face{font-family:Lato;font-style:italic;font-weight:400;font-display:swap;src:url(fonts/lato-400-italic.woff2) format("woff2")}
 :root{--red:#e2231a;--link:#b5160f;--ink:#333;--line:#ccc;--dark:#2b2b2b}
 *{box-sizing:border-box}
 body{margin:0;font:400 16px/1.5 Lato,"Helvetica Neue",Arial,sans-serif;color:var(--ink);background:#fcfcfc}
