@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Fetch the primary members' publications of the last two years from King's Pure (RSS) into publications.json.
+"""Fetch the primary members' publications since FIRST_YEAR from King's Pure (RSS) into publications.json.
 
 Run: python3 fetch_publications.py && python3 build.py
 Titles listed in EXCLUDE are left out. If any member's feed fails, publications.json is left unchanged.
@@ -18,12 +18,11 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 FEED = "https://kclpure.kcl.ac.uk/portal/en/persons/{}/publications/?format=rss"
 BY_YEAR = "&ordering=publicationYearThenTitle&descending=true"
-YEARS = 2
+FIRST_YEAR = 2025
 PAUSE = 4  # seconds between requests: the King's sites block bursts
 EXCLUDE = set()
 
-today = date.today()
-CUTOFF = f"{today.year - YEARS}-{today.month:02}-{today.day:02}"
+CUTOFF = f"{FIRST_YEAR}-01-01"
 
 
 def fetch(url):
@@ -105,5 +104,5 @@ for p in ranked:
 kept.sort(key=lambda p: p["title"])
 kept.sort(key=lambda p: p["date"], reverse=True)
 (ROOT / "publications.json").write_text(
-    json.dumps({"updated": today.isoformat(), "publications": kept}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    json.dumps({"updated": date.today().isoformat(), "publications": kept}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 print(len(kept), "publications since", CUTOFF)

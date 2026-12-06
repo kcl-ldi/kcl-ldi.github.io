@@ -170,7 +170,7 @@ def pub_html(p):
 PUBS = json.loads((ROOT / "publications.json").read_text(encoding="utf-8"))
 years = groupby(PUBS["publications"], key=lambda p: p["date"][:4])
 page("publications.html", "Publications", """<div class="pagehead"><div class="wrap"><p class="eyebrow">King's College London &middot; Department of Informatics</p><h1>Publications</h1>
-<p>Publications by our primary members from the last two years, taken from <a href="https://kclpure.kcl.ac.uk/portal/">King's research portal</a>. Names of primary members are in bold.</p>
+<p>Publications by our primary members from 2025 and 2026, taken from <a href="https://kclpure.kcl.ac.uk/portal/">King's research portal</a>. Names of primary members are in bold.</p>
 </div></div>
 """ + "".join(section(y, '<ul class="pubs">' + "\n".join(map(pub_html, group)) + "</ul>", "shade" if i % 2 else "") for i, (y, group) in enumerate(years)))
 
