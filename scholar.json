@@ -1,0 +1,4596 @@
+[
+ {
+  "title": "AI-based prognosis and chemotherapy benefit in node-positive, HR+ breast cancer: a blinded external validation on SWOG-8814 trial",
+  "year": "2026",
+  "date": "",
+  "venue": "medRxiv",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=Bq1dFNQAAAAJ:GnPB-g6toBAC",
+  "authors": [
+   "Thompson, A. M.",
+   "Meisner, A.",
+   "Albain, K. S.",
+   "Tang, C.",
+   "Biswas, D.",
+   "Park, J.",
+   "Zeng, K."
+  ],
+  "truncated": true,
+  "members": [
+   "Dr Jeroen Berrevoets"
+  ]
+ },
+ {
+  "title": "An AI model identifies chemotherapy benefit in node-negative HR+/HER2-breast cancer patients from TAILORx, a phase 3 randomized clinical trial",
+  "year": "2026",
+  "date": "",
+  "venue": "medRxiv, 2026.09. 12.26362500",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=Bq1dFNQAAAAJ:YFjsv_pBGBYC",
+  "authors": [
+   "Chan, N.",
+   "Tang, C.",
+   "Biswas, D.",
+   "Park, J.",
+   "Zeng, K. G.",
+   "Cappadona, J.",
+   "Liu, C."
+  ],
+  "truncated": true,
+  "members": [
+   "Dr Jeroen Berrevoets"
+  ]
+ },
+ {
+  "title": "Causal multi-modal AI for personalized chemosensitivity prediction",
+  "year": "2026",
+  "date": "2026-09-11",
+  "venue": "arXiv preprint arXiv:2609.13567",
+  "arxiv": "2609.13567",
+  "url": "https://arxiv.org/abs/2609.13567",
+  "authors": [
+   "Biswas, D.",
+   "Berrevoets, J.",
+   "McClean, A.",
+   "Bao, L.",
+   "Park, J.",
+   "Zeng, K. G.",
+   "Cappadona, J.",
+   "Tang, C.",
+   "Liu, C.",
+   "Machura, B.",
+   "Wu, Y.",
+   "Speirs, V.",
+   "Soliman, H.",
+   "Bhargava, R.",
+   "Kabraji, S.",
+   "Khoury, T.",
+   "Page, D.",
+   "Piening, B.",
+   "Bifulco, C.",
+   "Meurs, C.",
+   "Westenend, P.",
+   "Chabaud, S.",
+   "Lemonnier, J.",
+   "Cottu, P. H.",
+   "Dalenc, F.",
+   "Andre, F.",
+   "Penault-Llorca, F. M.",
+   "Bachelot, T.",
+   "Howard, F.",
+   "Esteva, F. J.",
+   "Kalinsky, K.",
+   "Pusztai, L.",
+   "Witowski, J.",
+   "Geras, K. J."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Jeroen Berrevoets"
+  ]
+ },
+ {
+  "title": "Uncovering the heterogeneous effect of inhaled corticosteroids on COPD exacerbations with causal machine learning",
+  "year": "2026",
+  "date": "",
+  "venue": "Respiratory Research",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=Bq1dFNQAAAAJ:NMxIlDl6LWMC",
+  "authors": [
+   "Huts, H.",
+   "Verstraete, K.",
+   "Strypsteen, T.",
+   "Gyselinck, I.",
+   "Staes, M.",
+   "Beersaerts, A."
+  ],
+  "truncated": true,
+  "members": [
+   "Dr Jeroen Berrevoets"
+  ]
+ },
+ {
+  "title": "Estimating individual benefit from adjuvant chemotherapy in hormone receptor–positive breast cancer using causal multimodal artificial intelligence.",
+  "year": "2026",
+  "date": "",
+  "venue": "Journal of Clinical Oncology 44 (16_suppl), 551-551",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=Bq1dFNQAAAAJ:hMod-77fHWUC",
+  "authors": [
+   "Howard, F.",
+   "Abdelsattar, J. M.",
+   "Biswas, D.",
+   "Berrevoets, J.",
+   "Park, J.",
+   "Cappadona, J."
+  ],
+  "truncated": true,
+  "members": [
+   "Dr Jeroen Berrevoets"
+  ]
+ },
+ {
+  "title": "Optimizing Treatment Allocation in the Presence of Interference",
+  "year": "2026",
+  "date": "",
+  "venue": "European Journal of Operational Research 328 (2), 620-632",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=Bq1dFNQAAAAJ:mB3voiENLucC",
+  "authors": [
+   "Caljon, D.",
+   "Van Belle, J.",
+   "Berrevoets, J.",
+   "Verbeke, W."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Jeroen Berrevoets"
+  ]
+ },
+ {
+  "title": "Technical Report: Facilitating the Adoption of Causal Inference Methods Through LLM-Empowered Co-Pilot",
+  "year": "2025",
+  "date": "2025-08-14",
+  "venue": "arXiv preprint arXiv:2508.10581",
+  "arxiv": "2508.10581",
+  "url": "https://arxiv.org/abs/2508.10581",
+  "authors": [
+   "Berrevoets, J.",
+   "Piskorz, J.",
+   "Davis, R.",
+   "Amad, H.",
+   "Weatherall, J.",
+   "van der Schaar, M."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Jeroen Berrevoets"
+  ]
+ },
+ {
+  "title": "Using representation balancing to learn conditional-average dose responses from clustered data",
+  "year": "2025",
+  "date": "",
+  "venue": "Transactions on Machine Learning Research (TMLR)",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=Bq1dFNQAAAAJ:j3f4tGmQtD8C",
+  "authors": [
+   "Bockel genannt Rickermann, C.",
+   "Vanderschueren, T.",
+   "Berrevoets, J."
+  ],
+  "truncated": true,
+  "members": [
+   "Dr Jeroen Berrevoets"
+  ]
+ },
+ {
+  "title": "Causal Explanation-Guided Learning for Organ Allocation",
+  "year": "2025",
+  "date": "",
+  "venue": "Neural Information Processing Systems (NeurIPS)",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=Bq1dFNQAAAAJ:blknAaTinKkC",
+  "authors": [
+   "Marchese, A.",
+   "Berrevoets, J.",
+   "Verboven, S."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Jeroen Berrevoets"
+  ]
+ },
+ {
+  "title": "Improving Treatment Effect Estimation with LLM-Based Data Augmentation",
+  "year": "2025",
+  "date": "",
+  "venue": "1st ICML Workshop on Foundation Models for Structured Data",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=Bq1dFNQAAAAJ:maZDTaKrznsC",
+  "authors": [
+   "Huynh, N.",
+   "Piskorz, J.",
+   "Berrevoets, J.",
+   "Luyten, M. R.",
+   "van der Schaar, M."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Jeroen Berrevoets"
+  ]
+ },
+ {
+  "title": "Differentiable Causal Structure Learning with Identifiability Guarantees by NOTIME",
+  "year": "2025",
+  "date": "",
+  "venue": "",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=Bq1dFNQAAAAJ:isC4tDSrTZIC",
+  "authors": [
+   "Berrevoets, J.",
+   "Raymaekers, J.",
+   "van der Schaar, M.",
+   "Verdonck, T.",
+   "Yao, R."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Jeroen Berrevoets"
+  ]
+ },
+ {
+  "title": "Causal Deep Learning with Applications in Healthcare",
+  "year": "2025",
+  "date": "",
+  "venue": "University of Cambridge",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=Bq1dFNQAAAAJ:TFP_iSt0sucC",
+  "authors": [
+   "Berrevoets, J."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Jeroen Berrevoets"
+  ]
+ },
+ {
+  "title": "Enhancing Treatment Effect Estimation with Generation-Driven Data Augmentation",
+  "year": "2025",
+  "date": "",
+  "venue": "",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=Bq1dFNQAAAAJ:iH-uZ7U-co4C",
+  "authors": [
+   "Piskorz, J.",
+   "Huynh, N.",
+   "Berrevoets, J.",
+   "Luyten, M. R.",
+   "van der Schaar, M."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Jeroen Berrevoets"
+  ]
+ },
+ {
+  "title": "Differentiable Causal Structure Learning with Identifiability",
+  "year": "2025",
+  "date": "",
+  "venue": "International Conference on Artificial Intelligence and Statistics (AISTATS)",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=Bq1dFNQAAAAJ:r0BpntZqJG4C",
+  "authors": [
+   "Berrevoets, J.",
+   "Raymaekers, J.",
+   "van der Schaar, M.",
+   "Verdonck, T.",
+   "Yao, R."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Jeroen Berrevoets"
+  ]
+ },
+ {
+  "title": "Active Feature Acquisition for Personalised Treatment Assignment",
+  "year": "2025",
+  "date": "",
+  "venue": "International Conference on Artificial Intelligence and Statistics (AISTATS)",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=Bq1dFNQAAAAJ:_Qo2XoVZTnwC",
+  "authors": [
+   "Piskorz, J.",
+   "Astorga, N.",
+   "Berrevoets, J.",
+   "van der Schaar, M."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Jeroen Berrevoets"
+  ]
+ },
+ {
+  "title": "Argument Summarization: A Unified Task Definition, Taxonomy, and Survey",
+  "year": "2026",
+  "date": "",
+  "venue": "Proceedings of the 15th International Joint Conference on Natural Language …",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=TrgGMO0AAAAJ:bFI3QPDXJZMC",
+  "authors": [
+   "Shi, Z.",
+   "Cocarascu, O."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Oana Cocarascu"
+  ]
+ },
+ {
+  "title": "Explainable End-to-End Argument Mining with Toulmin-Structured Explanations",
+  "year": "2026",
+  "date": "",
+  "venue": "Proceedings of the 15th International Joint Conference on Natural Language …",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=TrgGMO0AAAAJ:f2IySw72cVMC",
+  "authors": [
+   "Shi, Z.",
+   "Cocarascu, O."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Oana Cocarascu"
+  ]
+ },
+ {
+  "title": "End-to-End Argument Mining with LLMs: Representation Insights into Multitask Learning",
+  "year": "2026",
+  "date": "",
+  "venue": "Findings of the Association for Computational Linguistics: EMNLP 2026, 2082-2098",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=TrgGMO0AAAAJ:pyW8ca7W8N0C",
+  "authors": [
+   "Shi, Z.",
+   "Cocarascu, O."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Oana Cocarascu"
+  ]
+ },
+ {
+  "title": "Topological Ordering for Explicit Global Structural Reasoning in Argument Relation Identification",
+  "year": "2026",
+  "date": "",
+  "venue": "Findings of the Association for Computational Linguistics: EMNLP 2026, 2099-2112",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=TrgGMO0AAAAJ:D03iK_w7-QYC",
+  "authors": [
+   "Shi, Z.",
+   "Cocarascu, O."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Oana Cocarascu"
+  ]
+ },
+ {
+  "title": "ArgSum-X: A Structure-Aware Benchmark for Argument Summarization and Key Point Analysis",
+  "year": "2026",
+  "date": "",
+  "venue": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language …",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=TrgGMO0AAAAJ:a0OBvERweLwC",
+  "authors": [
+   "Shi, Z.",
+   "Cocarascu, O."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Oana Cocarascu"
+  ]
+ },
+ {
+  "title": "IndicSafeEval: Safety Robustness of Large Language Models under Multilingual Persuasive Jailbreak Attacks",
+  "year": "2026",
+  "date": "",
+  "venue": "Findings of the Association for Computational Linguistics: EMNLP 2026, 52853 …",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=TrgGMO0AAAAJ:yD5IFk8b50cC",
+  "authors": [
+   "Mondal, S.",
+   "Varshney, D.",
+   "Cocarascu, O.",
+   "Ekbal, A."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Oana Cocarascu"
+  ]
+ },
+ {
+  "title": "Key Point Analysis Needs Structure Recovery: Task Definition, Dataset Diagnosis, and a Structure-Aware Benchmark",
+  "year": "2026",
+  "date": "2026-08-26",
+  "venue": "arXiv preprint arXiv:2608.25854",
+  "arxiv": "2608.25854",
+  "url": "https://arxiv.org/abs/2608.25854",
+  "authors": [
+   "Shi, Z.",
+   "Cocarascu, O."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Oana Cocarascu"
+  ]
+ },
+ {
+  "title": "MLingualFC: Evaluating Jailbreak Vulnerabilities in Multilingual Vision-Language Models",
+  "year": "2026",
+  "date": "",
+  "venue": "Proceedings of the 1st Workshop on Multilinguality in the Era of Large …",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=TrgGMO0AAAAJ:4OULZ7Gr8RgC",
+  "authors": [
+   "Makwana, R.",
+   "Varshney, D.",
+   "Cocarascu, O."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Oana Cocarascu"
+  ]
+ },
+ {
+  "title": "Argchestrators at UZH Shared Task 2026: Efficient Argument Mining in UN Resolutions: A Sub-8B Pipeline using Agentic Debate and Heuristic Retrieval",
+  "year": "2026",
+  "date": "",
+  "venue": "Proceedings of the 13th Workshop on Argument Mining and Reasoning, 109-115",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=TrgGMO0AAAAJ:fPk4N6BV_jEC",
+  "authors": [
+   "Grecu, B. O.",
+   "Quaremba, G.",
+   "Black, E.",
+   "Vrandečić, D.",
+   "Simperl, E.",
+   "Cocarascu, O."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Oana Cocarascu"
+  ]
+ },
+ {
+  "title": "Topic-Guided Prompting for Argument Stance Classification",
+  "year": "2026",
+  "date": "",
+  "venue": "Proceedings of the 13th Workshop on Argument Mining and Reasoning, 32-36",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=TrgGMO0AAAAJ:u_35RYKgDlwC",
+  "authors": [
+   "Grecu, B.",
+   "Cocarascu, O."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Oana Cocarascu"
+  ]
+ },
+ {
+  "title": "NarSiL at SemEval-2026 Task 4: A multi-expert, multi-pathway system for narrative story similarity",
+  "year": "2026",
+  "date": "",
+  "venue": "Proceedings of the 20th International Workshop on Semantic Evaluation (2026 …",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=TrgGMO0AAAAJ:zA6iFVUQeVQC",
+  "authors": [
+   "Grecu, B. O.",
+   "Chiru, C.",
+   "Cocarascu, O."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Oana Cocarascu"
+  ]
+ },
+ {
+  "title": "TinyAttack: Exploring Stylistic Vulnerabilities in Large Language Models",
+  "year": "2026",
+  "date": "",
+  "venue": "Findings of the Association for Computational Linguistics: ACL 2026, 39933-39962",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=TrgGMO0AAAAJ:ZHo1McVdvXMC",
+  "authors": [
+   "Grecu, B.",
+   "Cocarascu, O."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Oana Cocarascu"
+  ]
+ },
+ {
+  "title": "Improving Dialect Robustness in Large Language Models via LoRA and Mixture-of-Experts",
+  "year": "2026",
+  "date": "",
+  "venue": "Proceedings of the 13th Workshop on NLP for Similar Languages, Varieties and …",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=TrgGMO0AAAAJ:SeFeTyx0c_EC",
+  "authors": [
+   "Maheshwari, S.",
+   "Rajpoot, A. S.",
+   "Cocarascu, O."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Oana Cocarascu"
+  ]
+ },
+ {
+  "title": "Proceedings of the Ninth Fact Extraction and VERification Workshop (FEVER)",
+  "year": "2026",
+  "date": "",
+  "venue": "Proceedings of the Ninth Fact Extraction and VERification Workshop (FEVER)",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=TrgGMO0AAAAJ:L8Ckcad2t8MC",
+  "authors": [
+   "Akhtar, M.",
+   "Aly, R.",
+   "Cao, R.",
+   "Christodoulopoulos, C.",
+   "Cocarascu, O.",
+   "Guo, Z."
+  ],
+  "truncated": true,
+  "members": [
+   "Dr Oana Cocarascu"
+  ]
+ },
+ {
+  "title": "Proceedings of the Second International Workshop on Argumentation and Applications (Arg&App 2025)",
+  "year": "2025",
+  "date": "",
+  "venue": "Second International Workshop on Argumentation and Applications (Arg&App 2025)",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=TrgGMO0AAAAJ:HoB7MX3m0LUC",
+  "authors": [
+   "Cocarascu, O.",
+   "Doutre, S.",
+   "Mailly, J. G.",
+   "Rago, A."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Oana Cocarascu"
+  ]
+ },
+ {
+  "title": "I-GUARD: Interpretability-Guided Parameter Optimization for Adversarial Defense",
+  "year": "2025",
+  "date": "",
+  "venue": "Findings of the Association for Computational Linguistics: EMNLP 2025, 22173 …",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=TrgGMO0AAAAJ:M05iB0D1s5AC",
+  "authors": [
+   "Cocarascu, O."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Oana Cocarascu"
+  ]
+ },
+ {
+  "title": "Individual consistency explorer (ICX): an interactive dashboard for the exploration of individual fairness",
+  "year": "2025",
+  "date": "",
+  "venue": "28th European Conference on Artificial Intelligence Demonstration Track",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=TrgGMO0AAAAJ:ldfaerwXgEUC",
+  "authors": [
+   "Waller, M.",
+   "Rodrigues, O.",
+   "Cocarascu, O."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Oana Cocarascu"
+  ]
+ },
+ {
+  "title": "Can Large Language Models Understand Argument Schemes?",
+  "year": "2025",
+  "date": "",
+  "venue": "Findings of the Association for Computational Linguistics: ACL 2025, 13666-13681",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=TrgGMO0AAAAJ:2P1L_qKh6hAC",
+  "authors": [
+   "Bezou-Vrakatseli, E.",
+   "Cocarascu, O.",
+   "Modgil, S."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Oana Cocarascu"
+  ]
+ },
+ {
+  "title": "Beyond consistency: Nuanced metrics for individual fairness",
+  "year": "2025",
+  "date": "",
+  "venue": "Proceedings of the 2025 ACM Conference on Fairness, Accountability, and …",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=TrgGMO0AAAAJ:vV6vV6tmYwMC",
+  "authors": [
+   "Waller, M.",
+   "Rodrigues, O.",
+   "Cocarascu, O."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Oana Cocarascu"
+  ]
+ },
+ {
+  "title": "FactEval: Evaluating the robustness of fact verification systems in the era of large language models",
+  "year": "2025",
+  "date": "",
+  "venue": "Proceedings of the 2025 Conference of the Nations of the Americas Chapter of …",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=TrgGMO0AAAAJ:NaGl4SEjCO4C",
+  "authors": [
+   "Cocarascu, O."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Oana Cocarascu"
+  ]
+ },
+ {
+  "title": "Argumentative review aggregation and dialogical explanations",
+  "year": "2025",
+  "date": "",
+  "venue": "Artificial Intelligence 340, 104291",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=TrgGMO0AAAAJ:RGFaLdJalmkC",
+  "authors": [
+   "Rago, A.",
+   "Cocarascu, O.",
+   "Oksanen, J.",
+   "Toni, F."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Oana Cocarascu"
+  ]
+ },
+ {
+  "title": "ArgXAI-25: Argumentation for eXplainable AI 2025: Proceedings of the 3rd International Workshop on Argumentation for eXplainable AI (ArgXAI 2025) co-located with the 28th …",
+  "year": "2025",
+  "date": "",
+  "venue": "ArgXAI-25, the 3rd International Workshop on Argumentation for eXplainable …",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=TrgGMO0AAAAJ:pqnbT2bcN3wC",
+  "authors": [
+   "Kampik, T.",
+   "Rago, A.",
+   "Čyras, K.",
+   "Cocarascu, O."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Oana Cocarascu"
+  ]
+ },
+ {
+  "title": "Can we move argumentative XAI into the research & innovation mainstream?",
+  "year": "2025",
+  "date": "",
+  "venue": "ArgXAI-25, the 3rd International Workshop on Argumentation for eXplainable …",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=TrgGMO0AAAAJ:g5m5HwL7SMYC",
+  "authors": [
+   "Kampik, T.",
+   "Rago, A.",
+   "Cocarascu, O.",
+   "Čyras, K."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Oana Cocarascu"
+  ]
+ },
+ {
+  "title": "Where and How Far: Geometry-Aware Completion for Amodal Segmentation",
+  "year": "2026",
+  "date": "2026-12-01",
+  "venue": "arXiv preprint arXiv:2612.01731",
+  "arxiv": "2612.01731",
+  "url": "https://arxiv.org/abs/2612.01731",
+  "authors": [
+   "Chen, X.",
+   "Huang, J.",
+   "Wang, C.",
+   "Che, C.",
+   "Tsoka, S.",
+   "Garcia-Peraza-Herrera, L. C."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Luis C. Garcia-Peraza Herrera",
+   "Dr Sophia Tsoka"
+  ]
+ },
+ {
+  "title": "Which Modality Decides? Counterfactual Modality Attribution for Multimodal Classifiers",
+  "year": "2026",
+  "date": "2026-07-29",
+  "venue": "arXiv preprint arXiv:2608.00076",
+  "arxiv": "2608.00076",
+  "url": "https://arxiv.org/abs/2608.00076",
+  "authors": [
+   "Hasic, V.",
+   "Wang, C.",
+   "Garcia-Peraza-Herrera, L. C.",
+   "Watson, D.",
+   "Krivic, S."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Luis C. Garcia-Peraza Herrera"
+  ]
+ },
+ {
+  "title": "Evaluation of surface roughness of titanium implants on human fibroblast cells",
+  "year": "2026",
+  "date": "",
+  "venue": "Scientific Reports 16 (1), 16974",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=R-sjuV4AAAAJ:iH-uZ7U-co4C",
+  "authors": [
+   "Hamadani, M. A.",
+   "Banu, A.",
+   "Wieczorek, K.",
+   "Seneci, C.",
+   "Irzan, H."
+  ],
+  "truncated": true,
+  "members": [
+   "Dr Luis C. Garcia-Peraza Herrera"
+  ]
+ },
+ {
+  "title": "Can LLM-Generated Text Empower Surgical Vision-Language Pre-training?",
+  "year": "2026",
+  "date": "2026-04-20",
+  "venue": "arXiv preprint arXiv:2604.18134",
+  "arxiv": "2604.18134",
+  "url": "https://arxiv.org/abs/2604.18134",
+  "authors": [
+   "Che, C.",
+   "Wang, C.",
+   "Huang, J.",
+   "Chen, X.",
+   "Garcia-Peraza-Herrera, L. C."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Luis C. Garcia-Peraza Herrera"
+  ]
+ },
+ {
+  "title": "Average calibration losses for reliable uncertainty in medical image segmentation",
+  "year": "2026",
+  "date": "",
+  "venue": "IEEE Transactions on Medical Imaging",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=R-sjuV4AAAAJ:hC7cP41nSMkC",
+  "authors": [
+   "Barfoot, T.",
+   "Garcia-Peraza-Herrera, L. C.",
+   "Akcay, S.",
+   "Glocker, B.",
+   "Vercauteren, T."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Luis C. Garcia-Peraza Herrera"
+  ]
+ },
+ {
+  "title": "Lemon: A large endoscopic monocular dataset and foundation model for perception in surgical settings",
+  "year": "2026",
+  "date": "",
+  "venue": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern …",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=R-sjuV4AAAAJ:_Qo2XoVZTnwC",
+  "authors": [
+   "Che, C.",
+   "Wang, C.",
+   "Vercauteren, T.",
+   "Tsoka, S.",
+   "Garcia-Peraza-Herrera, L. C."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Luis C. Garcia-Peraza Herrera",
+   "Dr Sophia Tsoka"
+  ]
+ },
+ {
+  "title": "A stitch in time: Learning procedural workflow via self-supervised plackett-luce ranking",
+  "year": "2026",
+  "date": "",
+  "venue": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern …",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=R-sjuV4AAAAJ:R3hNpaxXUhUC",
+  "authors": [
+   "Che, C.",
+   "Wang, C.",
+   "Chen, X.",
+   "Tsoka, S.",
+   "Garcia-Peraza-Herrera, L. C."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Luis C. Garcia-Peraza Herrera",
+   "Dr Sophia Tsoka"
+  ]
+ },
+ {
+  "title": "Back to the feature: Explaining video classifiers with video counterfactual explanations",
+  "year": "2026",
+  "date": "",
+  "venue": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern …",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=R-sjuV4AAAAJ:TQgYirikUcIC",
+  "authors": [
+   "Wang, C.",
+   "Che, C.",
+   "Chen, X.",
+   "Tsoka, S.",
+   "Garcia-Peraza-Herrera, L. C."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Luis C. Garcia-Peraza Herrera",
+   "Dr Sophia Tsoka"
+  ]
+ },
+ {
+  "title": "Calibration and Uncertainty for multiRater Volume Assessment in multiorgan Segmentation (CURVAS) challenge results",
+  "year": "2025",
+  "date": "",
+  "venue": "Computers in Biology and Medicine 197, 111024",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=R-sjuV4AAAAJ:-f6ydRqryjwC",
+  "authors": [
+   "Riera-Marín, M.",
+   "Sikha, O. K.",
+   "Rodríguez-Comas, J.",
+   "May, M. S.",
+   "Pan, Z.",
+   "Zhou, X."
+  ],
+  "truncated": true,
+  "members": [
+   "Dr Luis C. Garcia-Peraza Herrera"
+  ]
+ },
+ {
+  "title": "Can Local Representation Alignment RNNs Solve Temporal Tasks?",
+  "year": "2025",
+  "date": "",
+  "venue": "2025 9th International Conference on Computer, Software and Modeling (ICCSM …",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=R-sjuV4AAAAJ:HDshCWvjkbEC",
+  "authors": [
+   "Manchev, N.",
+   "Garcia-Peraza-Herrera, L. C."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Luis C. Garcia-Peraza Herrera"
+  ]
+ },
+ {
+  "title": "SegMatch: semi-supervised surgical instrument segmentation",
+  "year": "2025",
+  "date": "",
+  "venue": "Scientific Reports 15 (1), 14042",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=R-sjuV4AAAAJ:L8Ckcad2t8MC",
+  "authors": [
+   "Wei, M.",
+   "Budd, C.",
+   "Garcia-Peraza-Herrera, L. C.",
+   "Dorent, R.",
+   "Shi, M."
+  ],
+  "truncated": true,
+  "members": [
+   "Dr Luis C. Garcia-Peraza Herrera"
+  ]
+ },
+ {
+  "title": "Lovit: Long video transformer for surgical phase recognition",
+  "year": "2025",
+  "date": "",
+  "venue": "Medical Image Analysis 99, 103366",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=R-sjuV4AAAAJ:dhFuZR0502QC",
+  "authors": [
+   "Liu, Y.",
+   "Boels, M.",
+   "Garcia-Peraza-Herrera, L. C.",
+   "Vercauteren, T.",
+   "Dasgupta, P."
+  ],
+  "truncated": true,
+  "members": [
+   "Dr Luis C. Garcia-Peraza Herrera"
+  ]
+ },
+ {
+  "title": "On the Opportunities and Challenges of Prefill-to-Autoregressive Cross-Model Transfer",
+  "year": "2026",
+  "date": "2026-11-04",
+  "venue": "arXiv preprint arXiv:2611.06976",
+  "arxiv": "2611.06976",
+  "url": "https://arxiv.org/abs/2611.06976",
+  "authors": [
+   "Shen, Z.",
+   "Lu, J.",
+   "Liu, W.",
+   "Ye, J.",
+   "Li, J.",
+   "Yin, D.",
+   "Sun, X.",
+   "Adel, T.",
+   "Du, Y.",
+   "Gui, L.",
+   "He, Y."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Lin Gui",
+   "Professor Yulan He"
+  ]
+ },
+ {
+  "title": "One Assistant, Many Memories: Benchmarking Real-World Group Assistance When Recall Is Not Enough",
+  "year": "2026",
+  "date": "2026-11-03",
+  "venue": "arXiv preprint arXiv:2611.04867",
+  "arxiv": "2611.04867",
+  "url": "https://arxiv.org/abs/2611.04867",
+  "authors": [
+   "Hu, Z.",
+   "Zhang, L.",
+   "Zhao, Q.",
+   "Zhu, Q.",
+   "Hua, Y.",
+   "Liang, D.",
+   "Si, J.",
+   "Zhao, X.",
+   "He, Y.",
+   "Chen, Z.",
+   "Gui, L."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Lin Gui"
+  ]
+ },
+ {
+  "title": "Self-Distillation with Verbal Regularization",
+  "year": "2026",
+  "date": "2026-10-12",
+  "venue": "arXiv preprint arXiv:2610.16354",
+  "arxiv": "2610.16354",
+  "url": "https://arxiv.org/abs/2610.16354",
+  "authors": [
+   "Li, J.",
+   "Li, Y.",
+   "Lu, J.",
+   "Shen, Z.",
+   "Yin, D.",
+   "Gui, L.",
+   "Sun, X.",
+   "Rügamer, D.",
+   "Wang, X.",
+   "He, Y."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Lin Gui",
+   "Professor Yulan He"
+  ]
+ },
+ {
+  "title": "GRAFT: Graph-Distilled Generative Retrieval for Facet-Aware Scientific Literature Exploration",
+  "year": "2026",
+  "date": "2026-08-23",
+  "venue": "arXiv preprint arXiv:2608.22381",
+  "arxiv": "2608.22381",
+  "url": "https://arxiv.org/abs/2608.22381",
+  "authors": [
+   "da Silva, I. L.",
+   "Yan, H.",
+   "Wang, Y.",
+   "Ye, J.",
+   "Gui, L.",
+   "He, Y."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Lin Gui",
+   "Professor Yulan He",
+   "Dr Hanqi Yan"
+  ]
+ },
+ {
+  "title": "GraphMind: Unveiling Scientific Reasoning through Contextual Graphs for Novelty Assessment",
+  "year": "2026",
+  "date": "",
+  "venue": "Proceedings of the 32nd ACM SIGKDD Conference on Knowledge Discovery and …",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=1b3Eyx4AAAAJ:QUX0mv85b1cC",
+  "authors": [
+   "Da Silva, I. L.",
+   "Yan, H.",
+   "Gui, L.",
+   "He, Y."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Lin Gui",
+   "Professor Yulan He",
+   "Dr Hanqi Yan"
+  ]
+ },
+ {
+  "title": "OSCR-Attack: One-Shot Character Level Attacks through Self-Optimizing Continuous Relaxation",
+  "year": "2026",
+  "date": "",
+  "venue": "Findings of the Association for Computational Linguistics: ACL 2026, 24668-24683",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=1b3Eyx4AAAAJ:DkZNVXde3BIC",
+  "authors": [
+   "Kong, L.",
+   "Liu, Z.",
+   "Hu, Z.",
+   "Qiu, Q.",
+   "Yang, Y.",
+   "Xue, J.",
+   "Wang, Z.",
+   "Gui, L.",
+   "Nie, F."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Lin Gui"
+  ]
+ },
+ {
+  "title": "Follow the Latent Roadmap: Navigating Revocable Decoding for Diffusion LLMs with Anchor Tokens",
+  "year": "2026",
+  "date": "2026-06-15",
+  "venue": "arXiv preprint arXiv:2606.16847",
+  "arxiv": "2606.16847",
+  "url": "https://arxiv.org/abs/2606.16847",
+  "authors": [
+   "Yao, Y.",
+   "Zhu, Q.",
+   "Zhao, R.",
+   "Dai, X.",
+   "Xiang, Y.",
+   "He, Y.",
+   "Gui, L."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Lin Gui",
+   "Professor Yulan He"
+  ]
+ },
+ {
+  "title": "Meta-Memory for Large Language Models",
+  "year": "2026",
+  "date": "",
+  "venue": "IEEE Transactions on Audio, Speech and Language Processing",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=1b3Eyx4AAAAJ:2l5NCbZemmgC",
+  "authors": [
+   "Liang, B.",
+   "Ke, C.",
+   "Zhao, R.",
+   "Zhu, Q.",
+   "Gui, L.",
+   "Yu, Y.",
+   "Wang, H.",
+   "Xu, R.",
+   "Wong, K. F."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Lin Gui"
+  ]
+ },
+ {
+  "title": "Memguide: Intent-driven memory selection for goal-oriented multi-session llm agents",
+  "year": "2026",
+  "date": "",
+  "venue": "Proceedings of the AAAI Conference on Artificial Intelligence 40 (36), 30584 …",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=1b3Eyx4AAAAJ:WAzi4Gm8nLoC",
+  "authors": [
+   "Du, Y.",
+   "Wang, B.",
+   "He, Y.",
+   "Liang, B.",
+   "Wang, B.",
+   "Li, Z.",
+   "Gui, L.",
+   "Pan, J. Z.",
+   "Xu, R.",
+   "Wong, K. F."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Lin Gui"
+  ]
+ },
+ {
+  "title": "Beyond perplexity: Let the reader select retrieval summaries via spectrum projection score",
+  "year": "2026",
+  "date": "",
+  "venue": "Proceedings of the AAAI Conference on Artificial Intelligence 40 (37), 31104 …",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=1b3Eyx4AAAAJ:mUJArPsKIAAC",
+  "authors": [
+   "Hu, Z.",
+   "Zhu, Q.",
+   "Qi, S.",
+   "He, Y.",
+   "Yan, H.",
+   "Gui, L."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Lin Gui",
+   "Professor Yulan He",
+   "Dr Hanqi Yan"
+  ]
+ },
+ {
+  "title": "Detecting Contextual Hallucinations in LLMs with Frequency-Aware Attention",
+  "year": "2026",
+  "date": "2026-02-20",
+  "venue": "arXiv preprint arXiv:2602.18145",
+  "arxiv": "2602.18145",
+  "url": "https://arxiv.org/abs/2602.18145",
+  "authors": [
+   "Qi, S.",
+   "Chen, Y.",
+   "Zhao, R.",
+   "Zhu, Q.",
+   "Hu, Z.",
+   "Liu, W.",
+   "He, Y.",
+   "Yuan, Z.",
+   "Gui, L."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Lin Gui",
+   "Professor Yulan He"
+  ]
+ },
+ {
+  "title": "Pull Requests as a Training Signal for Repo-Level Code Editing",
+  "year": "2026",
+  "date": "2026-02-07",
+  "venue": "arXiv preprint arXiv:2602.07457",
+  "arxiv": "2602.07457",
+  "url": "https://arxiv.org/abs/2602.07457",
+  "authors": [
+   "Zhu, Q.",
+   "Chen, T.",
+   "Lu, S.",
+   "Ji, L.",
+   "Zhao, R.",
+   "Ma, M.",
+   "Dai, X.",
+   "He, Y.",
+   "Gui, L.",
+   "cheng, P.",
+   "Gong, Y."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Lin Gui",
+   "Professor Yulan He"
+  ]
+ },
+ {
+  "title": "Stop the Flip-Flop: Context-Preserving Verification for Fast Revocable Diffusion Decoding",
+  "year": "2026",
+  "date": "2026-02-05",
+  "venue": "arXiv preprint arXiv:2602.06161",
+  "arxiv": "2602.06161",
+  "url": "https://arxiv.org/abs/2602.06161",
+  "authors": [
+   "Xiang, Y.",
+   "Wei, L.",
+   "Yao, Y.",
+   "Zhu, Q.",
+   "Yan, H.",
+   "Jin, C.",
+   "Teare, P. A.",
+   "Zhang, D.",
+   "Gui, L.",
+   "Saseendran, A.",
+   "He, Y."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Lin Gui",
+   "Professor Yulan He",
+   "Dr Hanqi Yan"
+  ]
+ },
+ {
+  "title": "Beyond Static Cropping: Layer-Adaptive Visual Localization and Decoding Enhancement",
+  "year": "2026",
+  "date": "2026-02-04",
+  "venue": "arXiv preprint arXiv:2602.04304",
+  "arxiv": "2602.04304",
+  "url": "https://arxiv.org/abs/2602.04304",
+  "authors": [
+   "Zhu, Z.",
+   "Hu, Z.",
+   "Zhu, Q.",
+   "Hong, Y.",
+   "Liu, Y.",
+   "Su, J.",
+   "He, Y.",
+   "Gui, L."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Lin Gui",
+   "Professor Yulan He"
+  ]
+ },
+ {
+  "title": "Beyond RAG for Agent Memory: Retrieval by Decoupling and Aggregation",
+  "year": "2026",
+  "date": "2026-02-02",
+  "venue": "arXiv preprint arXiv:2602.02007",
+  "arxiv": "2602.02007",
+  "url": "https://arxiv.org/abs/2602.02007",
+  "authors": [
+   "Hu, Z.",
+   "Zhu, Q.",
+   "Zhao, R.",
+   "Liang, D.",
+   "Yan, H.",
+   "He, Y.",
+   "Gui, L."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Lin Gui",
+   "Professor Yulan He",
+   "Dr Hanqi Yan"
+  ]
+ },
+ {
+  "title": "Spectrum Projection Score: Aligning Retrieved Summaries with Reader Models in Retrieval-Augmented Generation",
+  "year": "2026",
+  "date": "",
+  "venue": "The 40th Annual AAAI Conference on Artificial Intelligence",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=1b3Eyx4AAAAJ:HhcuHIWmDEUC",
+  "authors": [
+   "Hu, Z.",
+   "Zhu, Q.",
+   "Qi, S.",
+   "He, Y.",
+   "Yan, H.",
+   "Gui, L."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Lin Gui",
+   "Professor Yulan He",
+   "Dr Hanqi Yan"
+  ]
+ },
+ {
+  "title": "Latent Refinement Decoding: Enhancing Diffusion Language Models by Refining Belief States",
+  "year": "2026",
+  "date": "",
+  "venue": "The Fortieth Annual Conference on Neural Information Processing Systems",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=1b3Eyx4AAAAJ:HJSXoJQnj-YC",
+  "authors": [
+   "Zhu, Q.",
+   "Yao, Y.",
+   "Zhao, R.",
+   "Xiang, Y.",
+   "Qi, S.",
+   "Saseendran, A.",
+   "Jin, C.",
+   "Teare, P. A."
+  ],
+  "truncated": true,
+  "members": [
+   "Dr Lin Gui",
+   "Professor Yulan He"
+  ]
+ },
+ {
+  "title": "SSA: Sparse Sparse Attention by Aligning Full and Sparse Attention Outputs in Feature Space",
+  "year": "2025",
+  "date": "2025-11-25",
+  "venue": "arXiv preprint arXiv:2511.20102",
+  "arxiv": "2511.20102",
+  "url": "https://arxiv.org/abs/2511.20102",
+  "authors": [
+   "Shen, Z.",
+   "Lu, J.",
+   "Gui, L.",
+   "Li, J.",
+   "He, Y.",
+   "Yin, D.",
+   "Sun, X."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Lin Gui",
+   "Professor Yulan He"
+  ]
+ },
+ {
+  "title": "Flexibly utilize memory for long-term conversation via a fragment-then-compose framework",
+  "year": "2025",
+  "date": "",
+  "venue": "Proceedings of the 2025 Conference on Empirical Methods in Natural Language …",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=1b3Eyx4AAAAJ:F2UWTTQJPOcC",
+  "authors": [
+   "Ke, C.",
+   "Du, Y.",
+   "Liang, B.",
+   "Xiang, Y.",
+   "Gui, L.",
+   "Li, Z.",
+   "Wang, B.",
+   "Yu, Y.",
+   "Wang, H."
+  ],
+  "truncated": true,
+  "members": [
+   "Dr Lin Gui"
+  ]
+ },
+ {
+  "title": "GraphMind: Interactive novelty assessment system for accelerating scientific discovery",
+  "year": "2025",
+  "date": "",
+  "venue": "Proceedings of the 2025 Conference on Empirical Methods in Natural Language …",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=1b3Eyx4AAAAJ:3bvyWxjaHKcC",
+  "authors": [
+   "Da Silva, I. L.",
+   "Yan, H.",
+   "Gui, L.",
+   "He, Y."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Lin Gui",
+   "Professor Yulan He",
+   "Dr Hanqi Yan"
+  ]
+ },
+ {
+  "title": "Linguistic neuron overlap patterns to facilitate cross-lingual transfer on low-resource languages",
+  "year": "2025",
+  "date": "",
+  "venue": "Proceedings of the 2025 Conference on Empirical Methods in Natural Language …",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=1b3Eyx4AAAAJ:FiDNX6EVdGUC",
+  "authors": [
+   "Xu, Y.",
+   "Xu, K.",
+   "Zhou, J.",
+   "Hu, L.",
+   "Gui, L."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Lin Gui"
+  ]
+ },
+ {
+  "title": "Sparse activation editing for reliable instruction following in narratives",
+  "year": "2025",
+  "date": "",
+  "venue": "Proceedings of the 2025 Conference on Empirical Methods in Natural Language …",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=1b3Eyx4AAAAJ:kWvqk_afx_IC",
+  "authors": [
+   "Zhao, R.",
+   "Cao, C.",
+   "Zhu, Q.",
+   "Ly, X.",
+   "Shao, S.",
+   "Gui, L.",
+   "Xu, R.",
+   "He, Y."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Lin Gui",
+   "Professor Yulan He"
+  ]
+ },
+ {
+  "title": "Two heads are better than one: Dual-model verbal reflection at inference-time",
+  "year": "2025",
+  "date": "",
+  "venue": "Proceedings of the 2025 Conference on Empirical Methods in Natural Language …",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=1b3Eyx4AAAAJ:-jrNzM816MMC",
+  "authors": [
+   "Li, J.",
+   "Zhou, Y.",
+   "Lu, J.",
+   "Tyen, G.",
+   "Gui, L.",
+   "Aloisi, C.",
+   "He, Y."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Lin Gui",
+   "Professor Yulan He"
+  ]
+ },
+ {
+  "title": "Latent Refinement Decoding: Enhancing Diffusion-Based Language Models by Refining Belief States",
+  "year": "2025",
+  "date": "2025-10-13",
+  "venue": "arXiv preprint arXiv:2510.11052",
+  "arxiv": "2510.11052",
+  "url": "https://arxiv.org/abs/2510.11052",
+  "authors": [
+   "Zhu, Q.",
+   "Yao, Y.",
+   "Zhao, R.",
+   "Xiang, Y.",
+   "Qi, S.",
+   "Saseendran, A.",
+   "Jin, C.",
+   "Teare, P.",
+   "Liang, B.",
+   "He, Y.",
+   "Gui, L."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Lin Gui",
+   "Professor Yulan He"
+  ]
+ },
+ {
+  "title": "Fgvirony: A chinese dataset of fine-grained verbal irony",
+  "year": "2025",
+  "date": "",
+  "venue": "Information Processing & Management 62 (5), 104169",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=1b3Eyx4AAAAJ:ce2CqMG-AY4C",
+  "authors": [
+   "Wen, Z.",
+   "Wang, R.",
+   "Wang, Q.",
+   "Gui, L.",
+   "Long, Y.",
+   "Chen, S.",
+   "Liang, B.",
+   "Yang, M.",
+   "Xu, R."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Lin Gui"
+  ]
+ },
+ {
+  "title": "SymbolicThought: Integrating Language Models and Symbolic Reasoning for Consistent and Interpretable Human Relationship Understanding",
+  "year": "2025",
+  "date": "2025-07-05",
+  "venue": "arXiv preprint arXiv:2507.04189",
+  "arxiv": "2507.04189",
+  "url": "https://arxiv.org/abs/2507.04189",
+  "authors": [
+   "Zhao, R.",
+   "Zhu, Q.",
+   "Xu, H.",
+   "Liang, B.",
+   "Gui, L.",
+   "He, Y."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Lin Gui"
+  ]
+ },
+ {
+  "title": "Pecan: Llm-guided dynamic progress control with attention-guided hierarchical weighted graph for long-document qa",
+  "year": "2025",
+  "date": "",
+  "venue": "Findings of the Association for Computational Linguistics: ACL 2025, 13317-13335",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=1b3Eyx4AAAAJ:VN7nJs4JPk0C",
+  "authors": [
+   "Wang, X.",
+   "Xiang, Y.",
+   "Gui, L.",
+   "He, Y."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Lin Gui",
+   "Professor Yulan He"
+  ]
+ },
+ {
+  "title": "Beyond prompting: An efficient embedding framework for open-domain question answering",
+  "year": "2025",
+  "date": "",
+  "venue": "Proceedings of the 63rd Annual Meeting of the Association for Computational …",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=1b3Eyx4AAAAJ:NDuN12AVoxsC",
+  "authors": [
+   "Hu, Z.",
+   "Yan, H.",
+   "Zhu, Q.",
+   "Shen, Z.",
+   "He, Y.",
+   "Gui, L."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Lin Gui",
+   "Professor Yulan He",
+   "Dr Hanqi Yan"
+  ]
+ },
+ {
+  "title": "Rolemrc: A fine-grained composite benchmark for role-playing and instruction-following",
+  "year": "2025",
+  "date": "",
+  "venue": "Findings of the Association for Computational Linguistics: ACL 2025, 21008-21030",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=1b3Eyx4AAAAJ:HGTzPopzzJcC",
+  "authors": [
+   "Lu, J.",
+   "Li, J.",
+   "Shen, G.",
+   "Gui, L.",
+   "An, S.",
+   "He, Y.",
+   "Sun, X."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Lin Gui",
+   "Professor Yulan He"
+  ]
+ },
+ {
+  "title": "COPR: Continual human preference learning via optimal policy regularization",
+  "year": "2025",
+  "date": "",
+  "venue": "Findings of the Association for Computational Linguistics: ACL 2025, 5377-5398",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=1b3Eyx4AAAAJ:prdVHNxh-e8C",
+  "authors": [
+   "Zhang, H.",
+   "Gui, L.",
+   "Lei, Y.",
+   "Zhai, Y.",
+   "Zhang, Y.",
+   "Zhang, Z.",
+   "He, Y.",
+   "Wang, H.",
+   "Yu, Y."
+  ],
+  "truncated": true,
+  "members": [
+   "Dr Lin Gui",
+   "Professor Yulan He"
+  ]
+ },
+ {
+  "title": "An Orthogonality-Based Dual-Memory Framework for Continual Text Classification",
+  "year": "2025",
+  "date": "",
+  "venue": "IEEE Transactions on Audio, Speech and Language Processing 33, 2444-2456",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=1b3Eyx4AAAAJ:uVUOdF_882EC",
+  "authors": [
+   "Zhang, H.",
+   "Lei, Y.",
+   "Liang, B.",
+   "Wang, H.",
+   "Gui, L.",
+   "Xu, R."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Lin Gui"
+  ]
+ },
+ {
+  "title": "Soft Reasoning: Navigating Solution Spaces in Large Language Models through Controlled Embedding Exploration",
+  "year": "2025",
+  "date": "2025-05-30",
+  "venue": "arXiv preprint arXiv:2505.24688",
+  "arxiv": "2505.24688",
+  "url": "https://arxiv.org/abs/2505.24688",
+  "authors": [
+   "Zhu, Q.",
+   "Zhao, R.",
+   "Yan, H.",
+   "He, Y.",
+   "Chen, Y.",
+   "Gui, L."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Lin Gui",
+   "Professor Yulan He"
+  ]
+ },
+ {
+  "title": "Unsupervised fact-checking via recursively verifying presuppositions",
+  "year": "2025",
+  "date": "",
+  "venue": "IEEE Transactions on Audio, Speech and Language Processing 33, 2189-2199",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=1b3Eyx4AAAAJ:1DsIQWDZLl8C",
+  "authors": [
+   "Lyu, X.",
+   "Zhao, R.",
+   "Li, J.",
+   "Liang, B.",
+   "Yang, M.",
+   "Gui, L.",
+   "Xu, R."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Lin Gui"
+  ]
+ },
+ {
+  "title": "MemGuide: Intent-Driven Memory Selection for Goal-Oriented Multi-Session LLM Agents",
+  "year": "2025",
+  "date": "2025-05-26",
+  "venue": "arXiv e-prints, arXiv: 2505.20231",
+  "arxiv": "2505.20231",
+  "url": "https://arxiv.org/abs/2505.20231",
+  "authors": [
+   "Du, Y.",
+   "Wang, B.",
+   "He, Y.",
+   "Liang, B.",
+   "Wang, B.",
+   "Li, Z.",
+   "Gui, L.",
+   "Pan, J. Z.",
+   "Xu, R.",
+   "Wong, K."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Lin Gui"
+  ]
+ },
+ {
+  "title": "Centrality-guided pre-training for graph",
+  "year": "2025",
+  "date": "",
+  "venue": "The Thirteenth International Conference on Learning Representations",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=1b3Eyx4AAAAJ:PyEswDtIyv0C",
+  "authors": [
+   "Liang, B.",
+   "Chen, S.",
+   "Gui, L.",
+   "Wang, H.",
+   "Yu, Y.",
+   "Xu, R.",
+   "Wong, K. F."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Lin Gui"
+  ]
+ },
+ {
+  "title": "Mitigating Biases of Large Language Models in Stance Detection with Counterfactual Augmented Calibration",
+  "year": "2025",
+  "date": "",
+  "venue": "2025 Annual Conference of the Nations of the Americas Chapter of the …",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=1b3Eyx4AAAAJ:sszUF3NjhM4C",
+  "authors": [
+   "Li, A.",
+   "Zhao, J.",
+   "Gui, L.",
+   "Liang, B.",
+   "Wang, H.",
+   "Zeng, X.",
+   "Liang, X.",
+   "Wong, K. F.",
+   "Xu, R."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Lin Gui"
+  ]
+ },
+ {
+  "title": "Bounded and Uniform Energy-based Out-of-distribution Detection for Graphs",
+  "year": "2025",
+  "date": "2025-04-18",
+  "venue": "arXiv preprint arXiv:2504.13429",
+  "arxiv": "2504.13429",
+  "url": "https://arxiv.org/abs/2504.13429",
+  "authors": [
+   "Yang, S.",
+   "Liang, B.",
+   "Liu, A.",
+   "Gui, L.",
+   "Yao, X.",
+   "Zhang, X."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Lin Gui"
+  ]
+ },
+ {
+  "title": "Correcting large language model behavior via influence function",
+  "year": "2025",
+  "date": "",
+  "venue": "Proceedings of the AAAI Conference on Artificial Intelligence 39 (13), 14477 …",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=1b3Eyx4AAAAJ:jE2MZjpN3IcC",
+  "authors": [
+   "Zhang, H.",
+   "Zhang, Z.",
+   "Zhang, Y.",
+   "Zhai, Y.",
+   "Peng, H.",
+   "Lei, Y.",
+   "Yu, Y.",
+   "Wang, H."
+  ],
+  "truncated": true,
+  "members": [
+   "Dr Lin Gui"
+  ]
+ },
+ {
+  "title": "SciReplicate-Bench: Benchmarking LLMs in Agent-driven Algorithmic Reproduction from Research Papers",
+  "year": "2025",
+  "date": "2025-03-31",
+  "venue": "arXiv preprint arXiv:2504.00255",
+  "arxiv": "2504.00255",
+  "url": "https://arxiv.org/abs/2504.00255",
+  "authors": [
+   "Xiang, Y.",
+   "Yan, H.",
+   "Ouyang, S.",
+   "Gui, L.",
+   "He, Y."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Lin Gui",
+   "Professor Yulan He"
+  ]
+ },
+ {
+  "title": "Enhance graph contrastive learning with perturbation discrimination",
+  "year": "2025",
+  "date": "",
+  "venue": "",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=1b3Eyx4AAAAJ:mWEH9CqjF64C",
+  "authors": [
+   "Liang, B.",
+   "Lang, Q.",
+   "Yang, S.",
+   "Gui, L.",
+   "Zhang, X.",
+   "Xu, R.",
+   "Wong, K. F."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Lin Gui"
+  ]
+ },
+ {
+  "title": "Navigating solution spaces in large language models through controlled embedding exploration",
+  "year": "2025",
+  "date": "",
+  "venue": "Workshop on Reasoning and Planning for Large Language Models",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=1b3Eyx4AAAAJ:RoXSNcbkSzsC",
+  "authors": [
+   "Zhu, Q.",
+   "Zhao, R.",
+   "Yan, H.",
+   "He, Y.",
+   "Chen, Y.",
+   "Gui, L."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Lin Gui",
+   "Professor Yulan He",
+   "Dr Hanqi Yan"
+  ]
+ },
+ {
+  "title": "Gazegcn: Gaze-aware graph convolutional network for text classification",
+  "year": "2025",
+  "date": "",
+  "venue": "Neurocomputing 611, 128680",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=1b3Eyx4AAAAJ:6_hjMsCP8ZoC",
+  "authors": [
+   "Wang, B.",
+   "Liang, B.",
+   "Bai, Z.",
+   "Yang, M.",
+   "Gui, L.",
+   "Xu, R."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Lin Gui"
+  ]
+ },
+ {
+  "title": "Delusion-related aberrant prediction errors are bottom-up",
+  "year": "2026",
+  "date": "",
+  "venue": "OSF",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=EabiodcAAAAJ:YFjsv_pBGBYC",
+  "authors": [
+   "Fan, S.",
+   "Castiello, S.",
+   "Meyer, M.",
+   "Suthaharan, P.",
+   "Kenney, J.",
+   "Hauke, D.",
+   "Adams, R."
+  ],
+  "truncated": true,
+  "members": [
+   "Dr Daniel Hauke"
+  ]
+ },
+ {
+  "title": "Dopaminergic Drugs Modulate Resting-State EEG Microstates in Healthy Participants",
+  "year": "2026",
+  "date": "",
+  "venue": "Brain Topography 39 (5), 79",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=EabiodcAAAAJ:NMxIlDl6LWMC",
+  "authors": [
+   "de Bock, R.",
+   "Mackintosh, A. J.",
+   "Korda, A.",
+   "Preuss, A.",
+   "Hauke, D. J.",
+   "Diaconescu, A. O."
+  ],
+  "truncated": true,
+  "members": [
+   "Dr Daniel Hauke"
+  ]
+ },
+ {
+  "title": "A canonical microcircuit for estimating Excitation/Inhibition (E/I) balance",
+  "year": "2026",
+  "date": "",
+  "venue": "Translational Psychiatry",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=EabiodcAAAAJ:hC7cP41nSMkC",
+  "authors": [
+   "Hauke, D. J.",
+   "Rodriguez-Sanchez, J.",
+   "Oloye, H.",
+   "Berndt, L. C. S.",
+   "Pinotsis, D. A."
+  ],
+  "truncated": true,
+  "members": [
+   "Dr Daniel Hauke"
+  ]
+ },
+ {
+  "title": "Loss of Pyramidal Neuron Excitability is Present From the Prodrome in Psychosis, but may not be Common to All Subgroups Within the Psychosis Spectrum",
+  "year": "2026",
+  "date": "",
+  "venue": "Biological Psychiatry 99 (10), S15",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=EabiodcAAAAJ:M3NEmzRMIkIC",
+  "authors": [
+   "Adams, R.",
+   "Hauke, D. J.",
+   "Rodriguez-Sanchez, J.",
+   "Oloye, H.",
+   "Parker, D."
+  ],
+  "truncated": true,
+  "members": [
+   "Dr Daniel Hauke"
+  ]
+ },
+ {
+  "title": "Biophysical modeling of excitation/inhibition balance and conversion to psychosis in the clinical high risk syndrome",
+  "year": "2026",
+  "date": "",
+  "venue": "Biological Psychiatry",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=EabiodcAAAAJ:maZDTaKrznsC",
+  "authors": [
+   "Rodriguez-Sanchez, J.",
+   "Hauke, D. J.",
+   "Pinotsis, D.",
+   "Berndt, L. C. S.",
+   "Oloye, H."
+  ],
+  "truncated": true,
+  "members": [
+   "Dr Daniel Hauke"
+  ]
+ },
+ {
+  "title": "Fronto-Temporal Dysconnectivity and Cortical Excitability in High Schizotypy: Associations with Symptom Dimensions",
+  "year": "2026",
+  "date": "",
+  "venue": "bioRxiv, 2026.04. 16.718911",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=EabiodcAAAAJ:k_IJM867U9cC",
+  "authors": [
+   "Hauke, D. J.",
+   "Iseli, G. C.",
+   "Rodriguez Sanchez, J.",
+   "Stone, J. M.",
+   "Coynel, D."
+  ],
+  "truncated": true,
+  "members": [
+   "Dr Daniel Hauke"
+  ]
+ },
+ {
+  "title": "Magnetoencephalography reveals altered synaptic gain linked to functional impairment in adolescents at familial risk for schizophrenia and bipolar disorder",
+  "year": "2026",
+  "date": "",
+  "venue": "medRxiv, 2026.11. 20.26368386",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=EabiodcAAAAJ:O3NaXMp0MMsC",
+  "authors": [
+   "Jefsen, O. H.",
+   "Gregersen, M.",
+   "Rohd, S. B.",
+   "Nudel, R.",
+   "Hauke, D. J.",
+   "Bundgaard, A. F."
+  ],
+  "truncated": true,
+  "members": [
+   "Dr Daniel Hauke"
+  ]
+ },
+ {
+  "title": "Structural network alterations and peripheral immune-inflammatory dysregulation define distinct subtypes of major depressive disorder with prognostic implications",
+  "year": "2026",
+  "date": "",
+  "venue": "Psychological Medicine 56, e340",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=EabiodcAAAAJ:BqipwSGYUEgC",
+  "authors": [
+   "Du, W.",
+   "Yuan, M.",
+   "Gao, Z.",
+   "Li, H.",
+   "Xue, W.",
+   "Lei, G.",
+   "Liao, E.",
+   "Hauke, D. J.",
+   "Kuang, Y."
+  ],
+  "truncated": true,
+  "members": [
+   "Dr Daniel Hauke"
+  ]
+ },
+ {
+  "title": "Neural Dynamics of Social Cognition: A Single‐Trial Computational Analysis of Learning Under Uncertainty",
+  "year": "2026",
+  "date": "",
+  "venue": "Human Brain Mapping 47 (1), e70433",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=EabiodcAAAAJ:RHpTSmoSYBkC",
+  "authors": [
+   "Charlton, C. E.",
+   "Hauke, D. J.",
+   "Litvak, V.",
+   "Wobmann, M.",
+   "De Bock, R.",
+   "Andreou, C."
+  ],
+  "truncated": true,
+  "members": [
+   "Dr Daniel Hauke"
+  ]
+ },
+ {
+  "title": "468. Computational Modelling of P300 Responses to Probe Inhibitory and Excitatory Cell Function in Schizophrenia and Across Transdiagnostic Biotypes: Insights From the B-SNIP Study",
+  "year": "2025",
+  "date": "",
+  "venue": "Biological Psychiatry 97 (9), S290",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=EabiodcAAAAJ:QIV2ME_5wuYC",
+  "authors": [
+   "Hauke, D. J.",
+   "Oloye, H.",
+   "Rodriguez-Sanchez, J.",
+   "Thakkar, V. J.",
+   "Parker, D."
+  ],
+  "truncated": true,
+  "members": [
+   "Dr Daniel Hauke"
+  ]
+ },
+ {
+  "title": "485. Harnessing Gamification for Cognitive Behavioral Research of Psychosis Spectrum Symptoms",
+  "year": "2025",
+  "date": "",
+  "venue": "Biological Psychiatry 97 (9), S297",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=EabiodcAAAAJ:9ZlFYXVOiuMC",
+  "authors": [
+   "Ogundipe, O.",
+   "Karvelis, P.",
+   "Rashid-Cocker, S.",
+   "Charlton, C. E.",
+   "Koudys, J. W."
+  ],
+  "truncated": true,
+  "members": [
+   "Dr Daniel Hauke"
+  ]
+ },
+ {
+  "title": "Localizing hierarchical prediction errors and precisions during an oddball task with volatility: Computational insights and relationship with psychosocial functioning in …",
+  "year": "2025",
+  "date": "",
+  "venue": "Imaging Neuroscience 3, imag_a_00461",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=EabiodcAAAAJ:Wp0gIr-vW9MC",
+  "authors": [
+   "Charlton, C. E.",
+   "Hauke, D. J.",
+   "Wobmann, M.",
+   "de Bock, R.",
+   "Andreou, C."
+  ],
+  "truncated": true,
+  "members": [
+   "Dr Daniel Hauke"
+  ]
+ },
+ {
+  "title": "MRCoder: Meta-Reasoning EnhancedCode Generationwith Large Language Models",
+  "year": "2026",
+  "date": "",
+  "venue": "Frontiers of Computer Science",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=SP9r32UAAAAJ:c6jgwvnsSFUC",
+  "authors": [
+   "YU, W.",
+   "ZHANG, Y.",
+   "ZHANG, L.",
+   "YAN, H.",
+   "HE, Y.",
+   "ZHOU, D."
+  ],
+  "truncated": false,
+  "members": [
+   "Professor Yulan He"
+  ]
+ },
+ {
+  "title": "From Recursive Self-Improvement to Human-AI Reciprocal Improvement",
+  "year": "2026",
+  "date": "",
+  "venue": "Preprints",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=SP9r32UAAAAJ:alQDt-lNFfsC",
+  "authors": [
+   "Liu, W.",
+   "Zhang, L.",
+   "He, Y."
+  ],
+  "truncated": false,
+  "members": [
+   "Professor Yulan He"
+  ]
+ },
+ {
+  "title": "EDU-Jev Training System-One Decision Models for Education",
+  "year": "2026",
+  "date": "2026-10-29",
+  "venue": "arXiv preprint arXiv:2610.41079",
+  "arxiv": "2610.41079",
+  "url": "https://arxiv.org/abs/2610.41079",
+  "authors": [
+   "Li, J.",
+   "He, Y."
+  ],
+  "truncated": false,
+  "members": [
+   "Professor Yulan He"
+  ]
+ },
+ {
+  "title": "EnvLunch: The Environment as a Free Lunch for Learning to Interact",
+  "year": "2026",
+  "date": "2026-10-24",
+  "venue": "arXiv preprint arXiv:2610.33817",
+  "arxiv": "2610.33817",
+  "url": "https://arxiv.org/abs/2610.33817",
+  "authors": [
+   "Liu, W.",
+   "Gao, M.",
+   "Du, Y.",
+   "He, Y."
+  ],
+  "truncated": false,
+  "members": [
+   "Professor Yulan He"
+  ]
+ },
+ {
+  "title": "Verbalising Model's Computation for Chain-of-Thought Faithfulness Detection",
+  "year": "2026",
+  "date": "2026-10-16",
+  "venue": "arXiv preprint arXiv:2610.23275",
+  "arxiv": "2610.23275",
+  "url": "https://arxiv.org/abs/2610.23275",
+  "authors": [
+   "Wang, Y.",
+   "He, Y.",
+   "Wang, W.",
+   "Yan, H."
+  ],
+  "truncated": false,
+  "members": [
+   "Professor Yulan He",
+   "Dr Hanqi Yan"
+  ]
+ },
+ {
+  "title": "ReFract: Benchmarking Perspective Awareness in Language Model Agents with Text World Models",
+  "year": "2026",
+  "date": "2026-10-02",
+  "venue": "arXiv preprint arXiv:2610.03356",
+  "arxiv": "2610.03356",
+  "url": "https://arxiv.org/abs/2610.03356",
+  "authors": [
+   "Xu, H.",
+   "Lourenço, V. N.",
+   "Dubey, M.",
+   "Bai, Y.",
+   "He, Y.",
+   "Catmur, C.",
+   "Paes, A.",
+   "Caserta, M.",
+   "Chandrayan, A.",
+   "D'Angelo, L."
+  ],
+  "truncated": false,
+  "members": [
+   "Professor Yulan He"
+  ]
+ },
+ {
+  "title": "EviDent-CBCT: Evidence-Bottlenecked Report Generation from Dental CBCT under Non-Exhaustive Report Supervision",
+  "year": "2026",
+  "date": "2026-10-01",
+  "venue": "arXiv preprint arXiv:2610.02375",
+  "arxiv": "2610.02375",
+  "url": "https://arxiv.org/abs/2610.02375",
+  "authors": [
+   "Hao, R.",
+   "Tan, Z. Q.",
+   "He, Y.",
+   "Addison, O.",
+   "Li, Y."
+  ],
+  "truncated": false,
+  "members": [
+   "Professor Yulan He"
+  ]
+ },
+ {
+  "title": "CoLearn: An Agentic Tutor that Learns its Learner in a Human–AI Co-Learning Loop",
+  "year": "2026",
+  "date": "",
+  "venue": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language …",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=SP9r32UAAAAJ:wm5evJtYF3AC",
+  "authors": [
+   "He, K.",
+   "Wu, Z.",
+   "Zhang, L.",
+   "Zhao, R.",
+   "He, Y.",
+   "Li, J."
+  ],
+  "truncated": false,
+  "members": [
+   "Professor Yulan He"
+  ]
+ },
+ {
+  "title": "Why It Hurts: Identifying the Drivers of Negative Thoughts in Emotional Support Conversations",
+  "year": "2026",
+  "date": "",
+  "venue": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language …",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=SP9r32UAAAAJ:9uvUmQZnaecC",
+  "authors": [
+   "Xu, H.",
+   "Sun, Z.",
+   "Yan, H.",
+   "Du, J.",
+   "Catmur, C.",
+   "He, Y."
+  ],
+  "truncated": false,
+  "members": [
+   "Professor Yulan He",
+   "Dr Hanqi Yan"
+  ]
+ },
+ {
+  "title": "SocioVerse2: A Longitudinal Dynamic Social Simulation Framework under a Human-AI Co-evolutionary Paradigm",
+  "year": "2026",
+  "date": "2026-09-21",
+  "venue": "arXiv preprint arXiv:2609.24911",
+  "arxiv": "2609.24911",
+  "url": "https://arxiv.org/abs/2609.24911",
+  "authors": [
+   "Zhang, X.",
+   "Lin, J.",
+   "Wang, J.",
+   "Huang, Y.",
+   "Mou, X.",
+   "Wu, Y.",
+   "Liang, J.",
+   "Lei, S.",
+   "Shi, J.",
+   "Li, G.",
+   "Wang, S.",
+   "Lyu, H.",
+   "Yin, Z.",
+   "Yin, Y.",
+   "Chen, S.",
+   "He, Y.",
+   "Luo, J.",
+   "Huang, X.",
+   "Jin, L.",
+   "Zhou, B.",
+   "Yan, H.",
+   "Wei, Z."
+  ],
+  "truncated": false,
+  "members": [
+   "Professor Yulan He",
+   "Dr Hanqi Yan"
+  ]
+ },
+ {
+  "title": "HiMe: Real-Time Self-Hosted Personal Agent Platform for Health Insights with Wearable Devices",
+  "year": "2026",
+  "date": "2026-07-23",
+  "venue": "arXiv preprint arXiv:2607.21019",
+  "arxiv": "2607.21019",
+  "url": "https://arxiv.org/abs/2607.21019",
+  "authors": [
+   "Liu, W.",
+   "Qi, S.",
+   "Zhang, L.",
+   "Car, L. T.",
+   "He, Y."
+  ],
+  "truncated": false,
+  "members": [
+   "Professor Yulan He"
+  ]
+ },
+ {
+  "title": "Beyond Cross-Modal Alignment: Measuring and Leveraging Modality Gap in Vision-Language Models",
+  "year": "2026",
+  "date": "",
+  "venue": "Findings of the Association for Computational Linguistics: ACL 2026, 12123-12138",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=SP9r32UAAAAJ:8ETf1LOvnQIC",
+  "authors": [
+   "Yan, H.",
+   "Cui, X.",
+   "Yin, L.",
+   "Gu, J.",
+   "Liang, P. P.",
+   "He, Y.",
+   "Wang, Y."
+  ],
+  "truncated": false,
+  "members": [
+   "Professor Yulan He",
+   "Dr Hanqi Yan"
+  ]
+ },
+ {
+  "title": "Beyond Meta-Reasoning: Metacognitive Consolidation for Self-Improving LLM Reasoning",
+  "year": "2026",
+  "date": "",
+  "venue": "Proceedings of the 64th Annual Meeting of the Association for Computational …",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=SP9r32UAAAAJ:F2a-4B4e-pgC",
+  "authors": [
+   "Zhuang, Z.",
+   "Zhang, L.",
+   "Si, J.",
+   "Zhou, D.",
+   "He, Y."
+  ],
+  "truncated": false,
+  "members": [
+   "Professor Yulan He"
+  ]
+ },
+ {
+  "title": "SymbolicThought: Integrating Language Models and Symbolic Reasoning for Consistent and Interpretable Human Relationship Understanding",
+  "year": "2026",
+  "date": "",
+  "venue": "Proceedings of the 64th Annual Meeting of the Association for Computational …",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=SP9r32UAAAAJ:ikt9xPlBqyoC",
+  "authors": [
+   "Zhao, R.",
+   "Zhu, Q.",
+   "Xu, H.",
+   "Liang, B.",
+   "Gui, L.",
+   "He, Y."
+  ],
+  "truncated": false,
+  "members": [
+   "Professor Yulan He"
+  ]
+ },
+ {
+  "title": "Chatbotmanip: A dataset to facilitate evaluation and oversight of manipulative chatbot behaviour",
+  "year": "2026",
+  "date": "",
+  "venue": "Proceedings of the 6th Workshop on Trustworthy NLP (TrustNLP 2026), 92-107",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=SP9r32UAAAAJ:RqjVAqjNLL8C",
+  "authors": [
+   "Contro, J. L. H.",
+   "Deol, S.",
+   "Brandao, M.",
+   "He, Y."
+  ],
+  "truncated": false,
+  "members": [
+   "Professor Yulan He"
+  ]
+ },
+ {
+  "title": "EDIT: Evidence-Diagnosed Intervention Training for Rule-Faithful LLM Grading",
+  "year": "2026",
+  "date": "2026-06-04",
+  "venue": "arXiv preprint arXiv:2606.06350",
+  "arxiv": "2606.06350",
+  "url": "https://arxiv.org/abs/2606.06350",
+  "authors": [
+   "Wu, Z.",
+   "Zhang, L.",
+   "Wang, T.",
+   "Zhao, R.",
+   "Andrews, P.",
+   "Aloisi, C.",
+   "He, Y."
+  ],
+  "truncated": false,
+  "members": [
+   "Professor Yulan He"
+  ]
+ },
+ {
+  "title": "PreAct-Bench: Benchmarking Predictive Monitoring in LLMs",
+  "year": "2026",
+  "date": "2026-06-03",
+  "venue": "arXiv preprint arXiv:2606.09890",
+  "arxiv": "2606.09890",
+  "url": "https://arxiv.org/abs/2606.09890",
+  "authors": [
+   "Xu, H.",
+   "da Silva, I. L.",
+   "Ye, J.",
+   "Wang, Y.",
+   "Liu, W.",
+   "Yang, L.",
+   "Schwarz, J. R.",
+   "Paoletti, N.",
+   "He, Y.",
+   "Yan, H."
+  ],
+  "truncated": false,
+  "members": [
+   "Professor Yulan He",
+   "Dr Hanqi Yan"
+  ]
+ },
+ {
+  "title": "Beyond the Literal: Decomposing Pragmatic Intent in Multimodal Meme Understanding",
+  "year": "2026",
+  "date": "2026-06-02",
+  "venue": "arXiv preprint arXiv:2606.03604",
+  "arxiv": "2606.03604",
+  "url": "https://arxiv.org/abs/2606.03604",
+  "authors": [
+   "Zhao, Z.",
+   "Zhang, S.",
+   "Wang, Z.",
+   "Ye, L.",
+   "Wang, H.",
+   "Yan, H.",
+   "Li, B.",
+   "Wong, K.",
+   "He, Y."
+  ],
+  "truncated": false,
+  "members": [
+   "Professor Yulan He",
+   "Dr Hanqi Yan"
+  ]
+ },
+ {
+  "title": "Large Language Models Hack Rewards, and Society",
+  "year": "2026",
+  "date": "2026-06-02",
+  "venue": "arXiv preprint arXiv:2606.04075",
+  "arxiv": "2606.04075",
+  "url": "https://arxiv.org/abs/2606.04075",
+  "authors": [
+   "Liu, W.",
+   "Mou, X.",
+   "Yan, H.",
+   "Wei, Z.",
+   "He, Y."
+  ],
+  "truncated": false,
+  "members": [
+   "Professor Yulan He",
+   "Dr Hanqi Yan"
+  ]
+ },
+ {
+  "title": "HyLaT: Efficient Multi-Agent Communication via Hybrid Latent-Text Protocol",
+  "year": "2026",
+  "date": "2026-05-25",
+  "venue": "arXiv preprint arXiv:2605.25421",
+  "arxiv": "2605.25421",
+  "url": "https://arxiv.org/abs/2605.25421",
+  "authors": [
+   "Mou, X.",
+   "Wang, S.",
+   "Li, Z.",
+   "He, Y.",
+   "Wei, Z."
+  ],
+  "truncated": false,
+  "members": [
+   "Professor Yulan He"
+  ]
+ },
+ {
+  "title": "CAREBench: Evaluating LLMs' Emotion Understanding by Assessing Cognitive Appraisal Reasoning",
+  "year": "2026",
+  "date": "2026-05-16",
+  "venue": "arXiv preprint arXiv:2605.17176",
+  "arxiv": "2605.17176",
+  "url": "https://arxiv.org/abs/2605.17176",
+  "authors": [
+   "Sun, Z.",
+   "Xu, H.",
+   "Uusberg, A.",
+   "Gross, J. J.",
+   "Slovak, P.",
+   "He, Y."
+  ],
+  "truncated": false,
+  "members": [
+   "Professor Yulan He"
+  ]
+ },
+ {
+  "title": "and Depersonalisation for Explainable Depression Detection",
+  "year": "2026",
+  "date": "",
+  "venue": "Database Systems for Advanced Applications: 31st International Conference …",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=SP9r32UAAAAJ:VaMtIHQgT-EC",
+  "authors": [
+   "Gao¹, Z.",
+   "Zhang, L.",
+   "He, Y."
+  ],
+  "truncated": false,
+  "members": [
+   "Professor Yulan He"
+  ]
+ },
+ {
+  "title": "Test-Time Personalization: A Diagnostic Framework and Probabilistic Fix for Scaling Failures",
+  "year": "2026",
+  "date": "2026-05-09",
+  "venue": "arXiv preprint arXiv:2605.10991",
+  "arxiv": "2605.10991",
+  "url": "https://arxiv.org/abs/2605.10991",
+  "authors": [
+   "Zhang, L.",
+   "He, Y."
+  ],
+  "truncated": false,
+  "members": [
+   "Professor Yulan He"
+  ]
+ },
+ {
+  "title": "From Personal to Clinical: Personalisation and Depersonalisation for Explainable Depression Detection",
+  "year": "2026",
+  "date": "",
+  "venue": "International Conference on Database Systems for Advanced Applications, 133-148",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=SP9r32UAAAAJ:Z6sJCY_snoUC",
+  "authors": [
+   "Gao, Z.",
+   "Zhang, L.",
+   "He, Y.",
+   "Zhou, D."
+  ],
+  "truncated": false,
+  "members": [
+   "Professor Yulan He"
+  ]
+ },
+ {
+  "title": "When thinking backfires: Mechanistic insights into reason-induced misalignment",
+  "year": "2026",
+  "date": "",
+  "venue": "International Conference on Learning Representations 2026, 120881-120914",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=SP9r32UAAAAJ:foh7Nj-Ytx4C",
+  "authors": [
+   "Yan, H.",
+   "Xu, H.",
+   "Qi, S.",
+   "Yang, S.",
+   "He, Y."
+  ],
+  "truncated": false,
+  "members": [
+   "Professor Yulan He",
+   "Dr Hanqi Yan"
+  ]
+ },
+ {
+  "title": "Boundary-Aware LLM Augmentation for Low-Resource Event Argument Extraction",
+  "year": "2026",
+  "date": "",
+  "venue": "Proceedings of the 19th Conference of the European Chapter of the …",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=SP9r32UAAAAJ:pu1mUoDpsTEC",
+  "authors": [
+   "Sun, Z.",
+   "Pergola, G.",
+   "He, Y."
+  ],
+  "truncated": false,
+  "members": [
+   "Professor Yulan He"
+  ]
+ },
+ {
+  "title": "PRIMARY-AI: outcomes-based standards to safeguard primary care in the AI era",
+  "year": "2026",
+  "date": "",
+  "venue": "Nature medicine 32 (3), 778-781",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=SP9r32UAAAAJ:RCxWpCfmCtUC",
+  "authors": [
+   "Zeng, D.",
+   "Car, L. T.",
+   "Khunti, K.",
+   "Liu, Y.",
+   "Bärnighausen, T.",
+   "Chavannes, N. H."
+  ],
+  "truncated": true,
+  "members": [
+   "Professor Yulan He"
+  ]
+ },
+ {
+  "title": "Self-Play Only Evolves When Self-Synthetic Pipeline Ensures Learnable Information Gain",
+  "year": "2026",
+  "date": "2026-02-10",
+  "venue": "arXiv preprint arXiv:2603.02218",
+  "arxiv": "2603.02218",
+  "url": "https://arxiv.org/abs/2603.02218",
+  "authors": [
+   "Liu, W.",
+   "Qi, S.",
+   "Du, Y.",
+   "He, Y."
+  ],
+  "truncated": false,
+  "members": [
+   "Professor Yulan He"
+  ]
+ },
+ {
+  "title": "Fix the Structural Bottleneck: Context Compression via Explicit Information Transmission",
+  "year": "2026",
+  "date": "2026-02-03",
+  "venue": "arXiv preprint arXiv:2602.03784",
+  "arxiv": "2602.03784",
+  "url": "https://arxiv.org/abs/2602.03784",
+  "authors": [
+   "Ye, J.",
+   "Yan, H.",
+   "Shen, Z.",
+   "Chang, H.",
+   "Mao, Y.",
+   "He, Y."
+  ],
+  "truncated": false,
+  "members": [
+   "Professor Yulan He",
+   "Dr Hanqi Yan"
+  ]
+ },
+ {
+  "title": "Hunt Instead of Wait: Evaluating Deep Data Research on Large Language Models",
+  "year": "2026",
+  "date": "2026-02-02",
+  "venue": "arXiv preprint arXiv:2602.02039",
+  "arxiv": "2602.02039",
+  "url": "https://arxiv.org/abs/2602.02039",
+  "authors": [
+   "Liu, W.",
+   "Yu, P.",
+   "Orini, M.",
+   "Du, Y.",
+   "He, Y."
+  ],
+  "truncated": false,
+  "members": [
+   "Professor Yulan He"
+  ]
+ },
+ {
+  "title": "ReFract: Perspective-Aware Language Model Agents in a Text World Model",
+  "year": "2026",
+  "date": "",
+  "venue": "",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=SP9r32UAAAAJ:FpPYQ0JCQKcC",
+  "authors": [
+   "Xu, J.",
+   "Lourenço, V.",
+   "Dubey, M.",
+   "Bai, Y.",
+   "He, Y.",
+   "Catmur, C.",
+   "Paes, A.",
+   "Caserta, M."
+  ],
+  "truncated": true,
+  "members": [
+   "Professor Yulan He"
+  ]
+ },
+ {
+  "title": "Topic-enhanced argument mining via mutual learning",
+  "year": "2026",
+  "date": "",
+  "venue": "Frontiers of Computer Science 20 (1), 2001304",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=SP9r32UAAAAJ:9feStdD0LQ8C",
+  "authors": [
+   "Si, J.",
+   "Zhu, Y.",
+   "Wang, R.",
+   "Lu, W.",
+   "He, Y.",
+   "Zhou, D."
+  ],
+  "truncated": false,
+  "members": [
+   "Professor Yulan He"
+  ]
+ },
+ {
+  "title": "Learnlens: Llm-enabled personalised, curriculum-grounded feedback with educators in the loop",
+  "year": "2025",
+  "date": "",
+  "venue": "Proceedings of the 2025 Conference on Empirical Methods in Natural Language …",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=SP9r32UAAAAJ:pmkFy0c9SFEC",
+  "authors": [
+   "Zhao, R.",
+   "Bobrov, A.",
+   "Li, J.",
+   "Aloisi, C.",
+   "He, Y."
+  ],
+  "truncated": false,
+  "members": [
+   "Professor Yulan He"
+  ]
+ },
+ {
+  "title": "Nover: Incentive training for language models via verifier-free reinforcement learning",
+  "year": "2025",
+  "date": "",
+  "venue": "Proceedings of the 2025 Conference on Empirical Methods in Natural Language …",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=SP9r32UAAAAJ:iLA_OlcwMCQC",
+  "authors": [
+   "Liu, W.",
+   "Qi, S.",
+   "Wang, X.",
+   "Qian, C.",
+   "Du, Y.",
+   "He, Y."
+  ],
+  "truncated": false,
+  "members": [
+   "Professor Yulan He"
+  ]
+ },
+ {
+  "title": "Codi: Compressing chain-of-thought into continuous space via self-distillation",
+  "year": "2025",
+  "date": "",
+  "venue": "Proceedings of the 2025 Conference on Empirical Methods in Natural Language …",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=SP9r32UAAAAJ:BBcaknn8KDYC",
+  "authors": [
+   "Shen, Z.",
+   "Yan, H.",
+   "Zhang, L.",
+   "Hu, Z.",
+   "Du, Y.",
+   "He, Y."
+  ],
+  "truncated": false,
+  "members": [
+   "Professor Yulan He",
+   "Dr Hanqi Yan"
+  ]
+ },
+ {
+  "title": "Aera chat: an interactive platform for automated explainable student answer assessment",
+  "year": "2025",
+  "date": "",
+  "venue": "Proceedings of the 2025 Conference on Empirical Methods in Natural Language …",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=SP9r32UAAAAJ:DWxtP5USGgwC",
+  "authors": [
+   "Li, J.",
+   "Bobrov, A.",
+   "Zhao, R.",
+   "Aloisi, C.",
+   "He, Y."
+  ],
+  "truncated": false,
+  "members": [
+   "Professor Yulan He"
+  ]
+ },
+ {
+  "title": "Improving medical visual representation learning with pathological-level cross-modal alignment and correlation exploration",
+  "year": "2025",
+  "date": "",
+  "venue": "IEEE Journal of Biomedical and Health Informatics",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=SP9r32UAAAAJ:WYjBsehLT-0C",
+  "authors": [
+   "Wang, J.",
+   "Zhu, L.",
+   "Yu, X.",
+   "Bhalerao, A.",
+   "He, Y."
+  ],
+  "truncated": false,
+  "members": [
+   "Professor Yulan He"
+  ]
+ },
+ {
+  "title": "SGRRG: Leveraging radiology scene graphs for improved and abnormality-aware radiology report generation",
+  "year": "2025",
+  "date": "",
+  "venue": "Computerized Medical Imaging and Graphics, 102644",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=SP9r32UAAAAJ:ELXbv_g87O8C",
+  "authors": [
+   "Wang, J.",
+   "Zhu, L.",
+   "Bhalerao, A.",
+   "He, Y."
+  ],
+  "truncated": false,
+  "members": [
+   "Professor Yulan He"
+  ]
+ },
+ {
+  "title": "Thinking Hard, Going Misaligned: Emergent Misalignment in LLMs",
+  "year": "2025",
+  "date": "",
+  "venue": "Mechanistic Interpretability Workshop at NeurIPS 2025",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=SP9r32UAAAAJ:ktwD37sSiqIC",
+  "authors": [
+   "Yan, H.",
+   "Xu, H.",
+   "He, Y."
+  ],
+  "truncated": false,
+  "members": [
+   "Professor Yulan He",
+   "Dr Hanqi Yan"
+  ]
+ },
+ {
+  "title": "Webwalker: Benchmarking llms in web traversal",
+  "year": "2025",
+  "date": "",
+  "venue": "Proceedings of the 63rd Annual Meeting of the Association for Computational …",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=SP9r32UAAAAJ:L3-De8om2qsC",
+  "authors": [
+   "Wu, J.",
+   "Yin, W.",
+   "Jiang, Y.",
+   "Wang, Z.",
+   "Xi, Z.",
+   "Fang, R.",
+   "Zhang, L.",
+   "He, Y.",
+   "Zhou, D.",
+   "Xie, P."
+  ],
+  "truncated": true,
+  "members": [
+   "Professor Yulan He"
+  ]
+ },
+ {
+  "title": "Hatevolution: What Static Benchmarks Don’t Tell Us",
+  "year": "2025",
+  "date": "",
+  "venue": "Findings of the Association for Computational Linguistics: ACL 2025, 17695-17707",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=SP9r32UAAAAJ:AA0X8fE1wMwC",
+  "authors": [
+   "Di Bonaventura, C.",
+   "McGillivray, B.",
+   "He, Y.",
+   "Meroño-Peñuela, A."
+  ],
+  "truncated": false,
+  "members": [
+   "Professor Yulan He"
+  ]
+ },
+ {
+  "title": "Drift: Enhancing LLM faithfulness in rationale generation via dual-reward probabilistic inference",
+  "year": "2025",
+  "date": "",
+  "venue": "Proceedings of the 63rd Annual Meeting of the Association for Computational …",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=SP9r32UAAAAJ:rxY-6i_7_qkC",
+  "authors": [
+   "Li, J.",
+   "Yan, H.",
+   "He, Y."
+  ],
+  "truncated": false,
+  "members": [
+   "Professor Yulan He",
+   "Dr Hanqi Yan"
+  ]
+ },
+ {
+  "title": "Enigmatom: Improve llms’ theory-of-mind reasoning capabilities with neural knowledge base of entity states",
+  "year": "2025",
+  "date": "",
+  "venue": "Findings of the Association for Computational Linguistics: ACL 2025, 13598-13622",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=SP9r32UAAAAJ:OnrRXi2Eg2UC",
+  "authors": [
+   "Xu, H.",
+   "Qi, S.",
+   "Li, J.",
+   "Zhou, Y.",
+   "Du, J.",
+   "Catmur, C.",
+   "He, Y."
+  ],
+  "truncated": false,
+  "members": [
+   "Professor Yulan He"
+  ]
+ },
+ {
+  "title": "Evaluating LLMs’ assessment of mixed-context hallucination through the lens of summarization",
+  "year": "2025",
+  "date": "",
+  "venue": "Findings of the Association for Computational Linguistics: ACL 2025, 16480-16503",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=SP9r32UAAAAJ:KTDIBVVWKcsC",
+  "authors": [
+   "Qi, S.",
+   "Cao, R.",
+   "He, Y.",
+   "Yuan, Z."
+  ],
+  "truncated": false,
+  "members": [
+   "Professor Yulan He"
+  ]
+ },
+ {
+  "title": "Rehearse with user: Personalized opinion summarization via role-playing based on large language models",
+  "year": "2025",
+  "date": "",
+  "venue": "Findings of the Association for Computational Linguistics: ACL 2025, 15194-15211",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=SP9r32UAAAAJ:zagfVoY6O0MC",
+  "authors": [
+   "Zhang, Y.",
+   "He, Y.",
+   "Zhou, D."
+  ],
+  "truncated": false,
+  "members": [
+   "Professor Yulan He"
+  ]
+ },
+ {
+  "title": "Proper: A progressive learning framework for personalized large language models with group-level adaptation",
+  "year": "2025",
+  "date": "",
+  "venue": "Proceedings of the 63rd Annual Meeting of the Association for Computational …",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=SP9r32UAAAAJ:bUky9QZDauUC",
+  "authors": [
+   "Zhang, L.",
+   "Wu, J.",
+   "Zhou, D.",
+   "He, Y."
+  ],
+  "truncated": false,
+  "members": [
+   "Professor Yulan He"
+  ]
+ },
+ {
+  "title": "Explainable depression detection in clinical interviews with personalized retrieval-augmented generation",
+  "year": "2025",
+  "date": "",
+  "venue": "Findings of the Association for Computational Linguistics: ACL 2025, 9927-9944",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=SP9r32UAAAAJ:-exNX1NhRpQC",
+  "authors": [
+   "Zhang, L.",
+   "Gao, Z.",
+   "Zhou, D.",
+   "He, Y."
+  ],
+  "truncated": false,
+  "members": [
+   "Professor Yulan He"
+  ]
+ },
+ {
+  "title": "Scope: Optimizing key-value cache compression in long-context generation",
+  "year": "2025",
+  "date": "",
+  "venue": "Proceedings of the 63rd Annual Meeting of the Association for Computational …",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=SP9r32UAAAAJ:OkkC-2cgFhAC",
+  "authors": [
+   "Wu, J.",
+   "Wang, Z.",
+   "Zhang, L.",
+   "Lai, Y.",
+   "He, Y.",
+   "Zhou, D."
+  ],
+  "truncated": false,
+  "members": [
+   "Professor Yulan He"
+  ]
+ },
+ {
+  "title": "Assessing the reasoning capabilities of LLMs in the context of evidence-based claim verification",
+  "year": "2025",
+  "date": "",
+  "venue": "Findings of the Association for Computational Linguistics: ACL 2025, 20604-20628",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=SP9r32UAAAAJ:XYBbmEkKTjAC",
+  "authors": [
+   "Dougrez-Lewis, J.",
+   "Akhter, M. E.",
+   "Ruggeri, F.",
+   "Löbbers, S.",
+   "He, Y.",
+   "Liakata, M."
+  ],
+  "truncated": false,
+  "members": [
+   "Professor Yulan He"
+  ]
+ },
+ {
+  "title": "EvolvTrip: Enhancing Literary Character Understanding with Temporal Theory-of-Mind Graphs",
+  "year": "2025",
+  "date": "2025-06-16",
+  "venue": "arXiv preprint arXiv:2506.13641",
+  "arxiv": "2506.13641",
+  "url": "https://arxiv.org/abs/2506.13641",
+  "authors": [
+   "Yang, B.",
+   "Xu, H.",
+   "Du, J.",
+   "Li, Z.",
+   "He, Y.",
+   "Lin, C."
+  ],
+  "truncated": false,
+  "members": [
+   "Professor Yulan He"
+  ]
+ },
+ {
+  "title": "A literature survey on multimodal and multilingual sexism detection",
+  "year": "2025",
+  "date": "",
+  "venue": "IEEE Transactions on Computational Social Systems 12 (5), 3709-3727",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=SP9r32UAAAAJ:uc6ANCUMB5EC",
+  "authors": [
+   "Luo, X.",
+   "Liang, B.",
+   "Wang, Q.",
+   "Li, J.",
+   "Cambria, E.",
+   "Zhang, X.",
+   "He, Y.",
+   "Yang, M.",
+   "Xu, R."
+  ],
+  "truncated": false,
+  "members": [
+   "Professor Yulan He"
+  ]
+ },
+ {
+  "title": "An automated explainable educational assessment system built on llms",
+  "year": "2025",
+  "date": "",
+  "venue": "Proceedings of the AAAI Conference on Artificial Intelligence 39 (28), 29658 …",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=SP9r32UAAAAJ:8pmPzg0SwZgC",
+  "authors": [
+   "Li, J.",
+   "Bobrov, A.",
+   "West, D.",
+   "Aloisi, C.",
+   "He, Y."
+  ],
+  "truncated": false,
+  "members": [
+   "Professor Yulan He"
+  ]
+ },
+ {
+  "title": "Causal prompting: Debiasing large language model prompting based on front-door adjustment",
+  "year": "2025",
+  "date": "",
+  "venue": "Proceedings of the AAAI conference on artificial intelligence 39 (24), 25842 …",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=SP9r32UAAAAJ:4hOqyt_CDOQC",
+  "authors": [
+   "Zhang, C.",
+   "Zhang, L.",
+   "Wu, J.",
+   "He, Y.",
+   "Zhou, D."
+  ],
+  "truncated": false,
+  "members": [
+   "Professor Yulan He"
+  ]
+ },
+ {
+  "title": "Exddi: Explaining drug-drug interaction predictions with natural language",
+  "year": "2025",
+  "date": "",
+  "venue": "Proceedings of the AAAI Conference on Artificial Intelligence 39 (24), 25228 …",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=SP9r32UAAAAJ:0D2kpAuYNpwC",
+  "authors": [
+   "Sun, Z.",
+   "Li, J.",
+   "Pergola, G.",
+   "He, Y."
+  ],
+  "truncated": false,
+  "members": [
+   "Professor Yulan He"
+  ]
+ },
+ {
+  "title": "Cascading large language models for salient event graph generation",
+  "year": "2025",
+  "date": "",
+  "venue": "Proceedings of the 2025 Conference of the Nations of the Americas Chapter of …",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=SP9r32UAAAAJ:uQZYMm4vmbQC",
+  "authors": [
+   "Tan, X.",
+   "Zhou, Y.",
+   "Pergola, G.",
+   "He, Y."
+  ],
+  "truncated": false,
+  "members": [
+   "Professor Yulan He"
+  ]
+ },
+ {
+  "title": "Modeling Subjectivity in Cognitive Appraisal with Language Models.",
+  "year": "2025",
+  "date": "",
+  "venue": "EMNLP (Findings), 13811-13833",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=SP9r32UAAAAJ:YQdBheiQDd0C",
+  "authors": [
+   "Zhou, Y.",
+   "Xu, H.",
+   "Ong, D. C.",
+   "Liakata, M.",
+   "Slovak, P.",
+   "He, Y."
+  ],
+  "truncated": false,
+  "members": [
+   "Professor Yulan He"
+  ]
+ },
+ {
+  "title": "RGAR: Recurrence Generation-augmented Retrieval for Factual-aware Medical Question Answering.",
+  "year": "2025",
+  "date": "",
+  "venue": "EMNLP (Findings), 4006-4033",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=SP9r32UAAAAJ:oM9rj33-3hoC",
+  "authors": [
+   "Liang, S.",
+   "Zhang, L.",
+   "Zhu, H.",
+   "Wang, W.",
+   "He, Y.",
+   "Zhou, D."
+  ],
+  "truncated": false,
+  "members": [
+   "Professor Yulan He"
+  ]
+ },
+ {
+  "title": "Hallucinations are inevitable but can be made statistically negligible",
+  "year": "2025",
+  "date": "2025-02-15",
+  "venue": "arXiv preprint arXiv:2502.12187",
+  "arxiv": "2502.12187",
+  "url": "https://arxiv.org/abs/2502.12187",
+  "authors": [
+   "Suzuki, A.",
+   "He, Y.",
+   "Tian, F.",
+   "Wang, Z."
+  ],
+  "truncated": false,
+  "members": [
+   "Professor Yulan He"
+  ]
+ },
+ {
+  "title": "Beyond quantification: Navigating uncertainty in professional AI systems",
+  "year": "2025",
+  "date": "",
+  "venue": "RSS: Data Science and Artificial Intelligence 1 (1), udaf002",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=SP9r32UAAAAJ:87bMZUJgXBAC",
+  "authors": [
+   "Delacroix, S.",
+   "Robinson, D.",
+   "Bhatt, U.",
+   "Domenicucci, J.",
+   "Montgomery, J."
+  ],
+  "truncated": true,
+  "members": [
+   "Professor Yulan He"
+  ]
+ },
+ {
+  "title": "Multi-faceted multimodal monosemanticity",
+  "year": "2025",
+  "date": "",
+  "venue": "",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=SP9r32UAAAAJ:MZEFunz8frsC",
+  "authors": [
+   "Yan, H.",
+   "Cui, X.",
+   "Yin, L.",
+   "Gu, J.",
+   "Liang, P. P.",
+   "He, Y.",
+   "Wang, Y."
+  ],
+  "truncated": false,
+  "members": [
+   "Professor Yulan He",
+   "Dr Hanqi Yan"
+  ]
+ },
+ {
+  "title": "Lass: A novel and economical data augmentation framework based on language models for debiasing opinion summarization",
+  "year": "2025",
+  "date": "",
+  "venue": "Proceedings of the 31st international conference on computational …",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=SP9r32UAAAAJ:K35e6KM2uOgC",
+  "authors": [
+   "Zhang, Y.",
+   "Li, P.",
+   "Lai, Y.",
+   "He, Y.",
+   "Zhou, D."
+  ],
+  "truncated": false,
+  "members": [
+   "Professor Yulan He"
+  ]
+ },
+ {
+  "title": "Llmlink: Dual llms for dynamic entity linking on long narratives with collaborative memorisation and prompt optimisation",
+  "year": "2025",
+  "date": "",
+  "venue": "Proceedings of the 31st international conference on computational …",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=SP9r32UAAAAJ:ZNOuKgBQx1MC",
+  "authors": [
+   "Zhu, L.",
+   "Wang, J.",
+   "He, Y."
+  ],
+  "truncated": false,
+  "members": [
+   "Professor Yulan He"
+  ]
+ },
+ {
+  "title": "Fipo: Free-form instruction-oriented prompt optimization with preference dataset and modular fine-tuning schema",
+  "year": "2025",
+  "date": "",
+  "venue": "Proceedings of the 31st International Conference on Computational …",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=SP9r32UAAAAJ:FZCUiftdOUEC",
+  "authors": [
+   "Lu, J.",
+   "An, S.",
+   "Zhang, M.",
+   "He, Y.",
+   "Yin, D.",
+   "Sun, X."
+  ],
+  "truncated": false,
+  "members": [
+   "Professor Yulan He"
+  ]
+ },
+ {
+  "title": "How much zooplankton do coral-reef fish eat (in situ)?",
+  "year": "2026",
+  "date": "",
+  "venue": "INTEGRATIVE AND COMPARATIVE BIOLOGY 66, 85-85",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=JlqDXrUAAAAJ:TQgYirikUcIC",
+  "authors": [
+   "Ella, H.",
+   "Orenstein, E.",
+   "Roberts, P.",
+   "Kolesnikov, I.",
+   "Shaulov, T.",
+   "Jaffe, J.",
+   "Genin, A."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Eric Orenstein"
+  ]
+ },
+ {
+  "title": "Using machine learning to interpolate historic ocean observations of the Atlantic subpolar gyre towards prediction of tipping points",
+  "year": "2026",
+  "date": "",
+  "venue": "American Geophysical Union, Ocean Sciences Meeting, DO21A-08",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=JlqDXrUAAAAJ:e5wmG9Sq2KIC",
+  "authors": [
+   "Coney, J.",
+   "Sanchez-Franks, A.",
+   "Segabinazzi Dotto, T.",
+   "Arribas, A.",
+   "Moat, B. I."
+  ],
+  "truncated": true,
+  "members": [
+   "Dr Eric Orenstein"
+  ]
+ },
+ {
+  "title": "An Open-Source Tool for Reproducible Image Preprocessing for AI Applications in Ecological Research",
+  "year": "2026",
+  "date": "",
+  "venue": "American Geophysical Union, Ocean Sciences Meeting, ME44A-0104",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=JlqDXrUAAAAJ:R3hNpaxXUhUC",
+  "authors": [
+   "Ferreira, T.",
+   "Van Audenhaege, L.",
+   "Masoudi, M.",
+   "Durden, J. M.",
+   "Sauze, C."
+  ],
+  "truncated": true,
+  "members": [
+   "Dr Eric Orenstein"
+  ]
+ },
+ {
+  "title": "BRAIN, a framework for processing real-time high-volume data on board autonomous underwater vehicles",
+  "year": "2026",
+  "date": "",
+  "venue": "American Geophysical Union, Ocean Sciences Meeting, OT24A-1",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=JlqDXrUAAAAJ:hFOr9nPyWt4C",
+  "authors": [
+   "Baldwin, A.",
+   "Matterson, D.",
+   "Johnson, A.",
+   "Fanelli, F.",
+   "Orenstein, E."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Eric Orenstein"
+  ]
+ },
+ {
+  "title": "Assisting human annotation of marine images with foundation models",
+  "year": "2025",
+  "date": "",
+  "venue": "Frontiers in Marine Science 12, 1469396",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=JlqDXrUAAAAJ:-f6ydRqryjwC",
+  "authors": [
+   "Orenstein, E. C.",
+   "Woodward, B.",
+   "Lundsten, L.",
+   "Barnard, K.",
+   "Schlining, B.",
+   "Katjia, K."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Eric Orenstein"
+  ]
+ },
+ {
+  "title": "Tasmanian Orange Roughy Stereo Image Machine Learning Dataset",
+  "year": "2025",
+  "date": "",
+  "venue": "CSIRO Data Set, 5332",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=JlqDXrUAAAAJ:_Qo2XoVZTnwC",
+  "authors": [
+   "Scoulding, B.",
+   "Maguire, K.",
+   "Orenstein, E.",
+   "Jackett, C."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Eric Orenstein"
+  ]
+ },
+ {
+  "title": "B cells and humoral immunity in melanoma: regulatory and autoimmune-like features and implications for immunotherapy",
+  "year": "2026",
+  "date": "",
+  "venue": "OncoImmunology 15 (1), 2638620",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=LUU0EFgAAAAJ:Ug5p-4gJ2f0C",
+  "authors": [
+   "Booth, L.",
+   "Mahmood, M.",
+   "Chen, X.",
+   "Jacków-Malinowska, J.",
+   "Tsoka, S.",
+   "Tull, T. J."
+  ],
+  "truncated": true,
+  "members": [
+   "Dr Sophia Tsoka"
+  ]
+ },
+ {
+  "title": "Deep Contrastive Learning for High‐Throughput Prediction of Drug Resistance Mutations from Sequences",
+  "year": "2026",
+  "date": "",
+  "venue": "Advanced Science 13 (59), e14899",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=LUU0EFgAAAAJ:5qfkUJPXOUwC",
+  "authors": [
+   "Hu, X.",
+   "Zhang, P.",
+   "Wu, S.",
+   "Sun, H.",
+   "Li, M.",
+   "Tsoka, S.",
+   "Sheng, Z.",
+   "Deng, L."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Sophia Tsoka"
+  ]
+ },
+ {
+  "title": "Circulating B cell and T cell activation states predict clinical outcomes in melanoma and reveal dynamic immune reinvigoration with checkpoint inhibitor immunotherapy",
+  "year": "2026",
+  "date": "",
+  "venue": "Journal for Immunotherapy of Cancer 14 (8), e015585",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=LUU0EFgAAAAJ:_axFR9aDTf0C",
+  "authors": [
+   "Booth, L.",
+   "Adams, R.",
+   "Clifford, A.",
+   "Aguilar, F.",
+   "Ali, N.",
+   "Bishop, C.",
+   "Sufi, J.",
+   "Wu, Y."
+  ],
+  "truncated": true,
+  "members": [
+   "Dr Sophia Tsoka"
+  ]
+ },
+ {
+  "title": "Tumor-infiltrating B cells evolve towards interferon-rich trajectories aligned with immunotherapy in melanoma",
+  "year": "2026",
+  "date": "",
+  "venue": "Journal of Experimental & Clinical Cancer Research",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=LUU0EFgAAAAJ:86PQX7AUzd4C",
+  "authors": [
+   "Stoker, K.",
+   "Laddach, R.",
+   "Booth, L.",
+   "Crescioli, S.",
+   "Maiques, O.",
+   "Adams, R."
+  ],
+  "truncated": true,
+  "members": [
+   "Dr Sophia Tsoka"
+  ]
+ },
+ {
+  "title": "Biologically Informed Deep Neural Networks for Multi-Omic Integration, Pathway Activity Inference and Risk Stratification in Cancer",
+  "year": "2026",
+  "date": "2026-07-06",
+  "venue": "arXiv preprint arXiv:2607.05306",
+  "arxiv": "2607.05306",
+  "url": "https://arxiv.org/abs/2607.05306",
+  "authors": [
+   "Avelar, P. H. D. C.",
+   "Ou-Yang, L.",
+   "Wu, M.",
+   "Tsoka, S."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Sophia Tsoka"
+  ]
+ },
+ {
+  "title": "Designing scFlowVis: Visual Analytics for Single-Cell RNA Sequencing Analysis",
+  "year": "2026",
+  "date": "",
+  "venue": "IEEE Computer Graphics and Applications",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=LUU0EFgAAAAJ:ClCfbGk0d_YC",
+  "authors": [
+   "Xing, Y.",
+   "Owomero, S.",
+   "Tsoka, S.",
+   "Borgo, R.",
+   "Abdul-Rahman, A."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Sophia Tsoka"
+  ]
+ },
+ {
+  "title": "FP11 Circulating immunoregulatory B-and T-cell profiles in patients with melanoma modulated with checkpoint inhibitor immunotherapy",
+  "year": "2026",
+  "date": "",
+  "venue": "British Journal of Dermatology 195 (1), ljag151. 034",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=LUU0EFgAAAAJ:0N-VGjzr574C",
+  "authors": [
+   "Booth, L.",
+   "Willsmore, Z.",
+   "Stoker, K.",
+   "Osborn, G.",
+   "Adams, R.",
+   "Crescioli, S.",
+   "Wu, Y."
+  ],
+  "truncated": true,
+  "members": [
+   "Dr Sophia Tsoka"
+  ]
+ },
+ {
+  "title": "Integrated Methylome–Transcriptome Analysis Reveals Epigenomic Remodeling and Rho GTPase–Linked Immune–Epithelial Crosstalk in Atopic Dermatitis",
+  "year": "2026",
+  "date": "",
+  "venue": "Allergy 81 (7), 2417-2434",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=LUU0EFgAAAAJ:q3CdL3IzO_QC",
+  "authors": [
+   "Skoog, T.",
+   "Yang, Y.",
+   "Olah, P.",
+   "Katayama, S.",
+   "Karisola, P.",
+   "Smith, C.",
+   "Weidinger, S."
+  ],
+  "truncated": true,
+  "members": [
+   "Dr Sophia Tsoka"
+  ]
+ },
+ {
+  "title": "Mapping Molecular Transitions in Barrett’s-Associated Oesophageal Adenocarcinoma via Multi-Omics Integration and Pathway Activity Modelling",
+  "year": "2026",
+  "date": "",
+  "venue": "Cancers 18 (13), 2080",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=LUU0EFgAAAAJ:FPJr55Dyh1AC",
+  "authors": [
+   "Zeb, S.",
+   "da Costa Avelar, P. H.",
+   "Goh, V.",
+   "Tsoka, S."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Sophia Tsoka"
+  ]
+ },
+ {
+  "title": "Phenotypic, functional, prognostic and predictive significance of B-cell and antibody responses in human melanoma: a scoping review",
+  "year": "2026",
+  "date": "",
+  "venue": "British Journal of Dermatology 194 (6), 1046-1063",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=LUU0EFgAAAAJ:ruyezt5ZtCIC",
+  "authors": [
+   "Booth, L.",
+   "Chen, X.",
+   "Stoker, K.",
+   "McCraw, A.",
+   "Tahiri, M.",
+   "Wu, Y.",
+   "Geh, J. L. C."
+  ],
+  "truncated": true,
+  "members": [
+   "Dr Sophia Tsoka"
+  ]
+ },
+ {
+  "title": "SCONE: a subset-contrastive method for multi-omics network embedding",
+  "year": "2026",
+  "date": "",
+  "venue": "Briefings in Bioinformatics 27 (4), bbag381",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=LUU0EFgAAAAJ:edDO8Oi4QzsC",
+  "authors": [
+   "da Costa Avelar, P. H.",
+   "Cardoso-Silva, J.",
+   "Wu, M.",
+   "Tsoka, S."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Sophia Tsoka"
+  ]
+ },
+ {
+  "title": "An antibody-drug conjugate designed through clone and isotype selection restricts the growth of CSPG4-expressing triple-negative breast cancer",
+  "year": "2026",
+  "date": "",
+  "venue": "NPJ precision oncology 10 (1), 161",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=LUU0EFgAAAAJ:XoXfffV-tXoC",
+  "authors": [
+   "Esapa, B.",
+   "Liu, Y.",
+   "Chenoweth, A. M.",
+   "Stoker, K.",
+   "Łabędź, N.",
+   "Romero-Clavijo, P."
+  ],
+  "truncated": true,
+  "members": [
+   "Dr Sophia Tsoka"
+  ]
+ },
+ {
+  "title": "Immunophenotyping TCF1-expressing TILs: spatial profiling and prognostic value in operable non-small cell lung cancer",
+  "year": "2026",
+  "date": "",
+  "venue": "Frontiers in Immunology 17, 1731337",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=LUU0EFgAAAAJ:PoWvk5oyLR8C",
+  "authors": [
+   "Ntostoglou, K.",
+   "Christodoulopoulos, G.",
+   "Stoker, K.",
+   "Descarpentrie, J.",
+   "Xagara, A."
+  ],
+  "truncated": true,
+  "members": [
+   "Dr Sophia Tsoka"
+  ]
+ },
+ {
+  "title": "A comprehensive survey on artificial intelligence for biomolecule design",
+  "year": "2026",
+  "date": "",
+  "venue": "Innov. Life 1, 100196",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=LUU0EFgAAAAJ:Dip1O2bNi0gC",
+  "authors": [
+   "Yang, G.",
+   "Li, J.",
+   "Wang, Q.",
+   "Wu, L.",
+   "Chen, Z.",
+   "Zhao, P. C.",
+   "Wang, H.",
+   "Wang, Q.",
+   "Wen, B."
+  ],
+  "truncated": true,
+  "members": [
+   "Dr Sophia Tsoka"
+  ]
+ },
+ {
+  "title": "An Fc-Engineered Glycomodified Antibody Supports Proinflammatory Activation of Immune Effector Cells and Restricts Progression of Breast Cancer",
+  "year": "2025",
+  "date": "",
+  "venue": "Cancer Research 85 (22), 4521-4540",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=LUU0EFgAAAAJ:e_rmSamDkqQC",
+  "authors": [
+   "Chenoweth, A. M.",
+   "Cheung, A.",
+   "Chauhan, J.",
+   "Adams, R.",
+   "Osborn, G.",
+   "Stoker, K."
+  ],
+  "truncated": true,
+  "members": [
+   "Dr Sophia Tsoka"
+  ]
+ },
+ {
+  "title": "Non‐Allergic Urticarial Skin Reactions Associated With MOv18 IgE, a First‐In‐Class IgE Antibody Recognising Folate Receptor Alpha",
+  "year": "2025",
+  "date": "",
+  "venue": "Allergy 80 (8), 2225-2239",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=LUU0EFgAAAAJ:b1wdh0AR-JQC",
+  "authors": [
+   "Stavraka, C.",
+   "Chauhan, J.",
+   "Crescioli, S.",
+   "McSweeney, S. M.",
+   "Pope, A.",
+   "Gillett, C."
+  ],
+  "truncated": true,
+  "members": [
+   "Dr Sophia Tsoka"
+  ]
+ },
+ {
+  "title": "Bacterial diversity, viability and stability in lyophilised faecal microbiota capsules support ongoing clinical use",
+  "year": "2025",
+  "date": "",
+  "venue": "International Journal of Pharmaceutics 678, 125703",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=LUU0EFgAAAAJ:kz9GbA2Ns4gC",
+  "authors": [
+   "Zain, N. M. M.",
+   "Merrick, B.",
+   "Martin-Lilley, T.",
+   "Edwards, L. A.",
+   "Ter Linden, D.",
+   "Tsoka, S."
+  ],
+  "truncated": true,
+  "members": [
+   "Dr Sophia Tsoka"
+  ]
+ },
+ {
+  "title": "Circulating immunoregulatory B cell and autoreactive antibody profiles predict lack of toxicity to anti-PD-1 checkpoint inhibitor treatment in advanced melanoma",
+  "year": "2025",
+  "date": "",
+  "venue": "Journal for Immunotherapy of Cancer 13 (5), e011682",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=LUU0EFgAAAAJ:WZBGuue-350C",
+  "authors": [
+   "Willsmore, Z. N.",
+   "Booth, L.",
+   "Patel, A.",
+   "Di Meo, A.",
+   "Prassas, I.",
+   "Chauhan, J.",
+   "Wu, Y."
+  ],
+  "truncated": true,
+  "members": [
+   "Dr Sophia Tsoka"
+  ]
+ },
+ {
+  "title": "Subset-Contrastive Multi-Omics Network Embedding",
+  "year": "2025",
+  "date": "2025-04-15",
+  "venue": "arXiv preprint arXiv:2504.11321",
+  "arxiv": "2504.11321",
+  "url": "https://arxiv.org/abs/2504.11321",
+  "authors": [
+   "Avelar, P. H. D. C.",
+   "Wu, M.",
+   "Tsoka, S."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Sophia Tsoka"
+  ]
+ },
+ {
+  "title": "Enhancing generalized few-shot semantic segmentation via effective knowledge transfer",
+  "year": "2025",
+  "date": "",
+  "venue": "Proceedings of the AAAI Conference on Artificial Intelligence 39 (2), 2256-2265",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=LUU0EFgAAAAJ:tYavs44e6CUC",
+  "authors": [
+   "Chen, X.",
+   "Shi, M.",
+   "Zhou, Z.",
+   "He, L.",
+   "Tsoka, S."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Sophia Tsoka"
+  ]
+ },
+ {
+  "title": "Hyperinflammatory repolarisation of ovarian cancer patient macrophages by anti-tumour IgE antibody, MOv18, restricts an immunosuppressive macrophage: Treg cell interaction",
+  "year": "2025",
+  "date": "",
+  "venue": "Nature Communications 16 (1), 2903",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=LUU0EFgAAAAJ:VaXvl8Fpj5cC",
+  "authors": [
+   "Osborn, G.",
+   "López-Abente, J.",
+   "Adams, R.",
+   "Laddach, R.",
+   "Grandits, M.",
+   "Bax, H. J."
+  ],
+  "truncated": true,
+  "members": [
+   "Dr Sophia Tsoka"
+  ]
+ },
+ {
+  "title": "Optimisation-based feature selection for regression neural networks towards explainability",
+  "year": "2025",
+  "date": "",
+  "venue": "Machine Learning and Knowledge Extraction 7 (2), 33",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=LUU0EFgAAAAJ:LI9QrySNdTsC",
+  "authors": [
+   "Liapis, G. I.",
+   "Tsoka, S.",
+   "Papageorgiou, L. G."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Sophia Tsoka"
+  ]
+ },
+ {
+  "title": "Fc-mediated immune stimulating, pro-inflammatory and antitumor effects of anti-HER2 IgE against HER2-expressing and trastuzumab-resistant tumors",
+  "year": "2025",
+  "date": "",
+  "venue": "Journal for immunotherapy of cancer 13 (3), e010945",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=LUU0EFgAAAAJ:tuHXwOkdijsC",
+  "authors": [
+   "Grandits, M.",
+   "Palhares, L. C. G. F.",
+   "Osborn, G.",
+   "Chauhan, J.",
+   "Stoker, K.",
+   "Sow, H. S."
+  ],
+  "truncated": true,
+  "members": [
+   "Dr Sophia Tsoka"
+  ]
+ },
+ {
+  "title": "LEMON: A Large Endoscopic MONocular Dataset and Foundation Model for Perception in Surgical Settings",
+  "year": "2025",
+  "date": "2025-03-25",
+  "venue": "arXiv e-prints, arXiv: 2503.19740",
+  "arxiv": "2503.19740",
+  "url": "https://arxiv.org/abs/2503.19740",
+  "authors": [
+   "Che, C.",
+   "Wang, C.",
+   "Vercauteren, T.",
+   "Tsoka, S.",
+   "Garcia-Peraza-Herrera, L. C."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Sophia Tsoka"
+  ]
+ },
+ {
+  "title": "Interpretable optimisation-based approach for hyper-box classification",
+  "year": "2025",
+  "date": "",
+  "venue": "Machine Learning 114 (3), 51",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=LUU0EFgAAAAJ:ILKRHgRFtOwC",
+  "authors": [
+   "Liapis, G. I.",
+   "Tsoka, S.",
+   "Papageorgiou, L. G."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Sophia Tsoka"
+  ]
+ },
+ {
+  "title": "Matrix mechano-sensing at the invasive front induces a cytoskeletal and transcriptional memory supporting metastasis",
+  "year": "2025",
+  "date": "",
+  "venue": "Nature Communications 16 (1), 1394",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=LUU0EFgAAAAJ:TIZ-Mc8IlK0C",
+  "authors": [
+   "Maiques, O.",
+   "Sallan, M. C.",
+   "Laddach, R.",
+   "Pandya, P.",
+   "Varela, A.",
+   "Crosas-Molist, E."
+  ],
+  "truncated": true,
+  "members": [
+   "Dr Sophia Tsoka"
+  ]
+ },
+ {
+  "title": "An IgE antibody targeting HER2 identified by clonal selection restricts breast cancer growth via immune-stimulating activities",
+  "year": "2025",
+  "date": "",
+  "venue": "Journal of Experimental & Clinical Cancer Research 44 (1), 49",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=LUU0EFgAAAAJ:KUbvn5osdkgC",
+  "authors": [
+   "Palhares, L. C. G. F.",
+   "Grandits, M.",
+   "Stoker, K.",
+   "Chauhan, J.",
+   "Sow, H. S.",
+   "Fruhwirth, G. O."
+  ],
+  "truncated": true,
+  "members": [
+   "Dr Sophia Tsoka"
+  ]
+ },
+ {
+  "title": "Matrix mechano-sensing at the invasive front induces a cytoskeletal and tran-scriptional memory supporting metástasis",
+  "year": "2025",
+  "date": "",
+  "venue": "Nature",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=LUU0EFgAAAAJ:oNZyr7d5Mn4C",
+  "authors": [
+   "Maiques Carlos, O.",
+   "Sallan, M. C.",
+   "Laddach, R.",
+   "Pandya, P.",
+   "Varela, A."
+  ],
+  "truncated": true,
+  "members": [
+   "Dr Sophia Tsoka"
+  ]
+ },
+ {
+  "title": "General Decision Models: Benchmarking and Insights Beyond Jev",
+  "year": "2026",
+  "date": "2026-10-02",
+  "venue": "arXiv preprint arXiv:2610.03935",
+  "arxiv": "2610.03935",
+  "url": "https://arxiv.org/abs/2610.03935",
+  "authors": [
+   "Duan, F.",
+   "Lin, J.",
+   "Wang, J.",
+   "Xiang, J.",
+   "Wu, J.",
+   "Zhang, X.",
+   "Yan, H.",
+   "Wang, S.",
+   "Wei, Z."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Hanqi Yan"
+  ]
+ },
+ {
+  "title": "Linear Probing Provides Robust and Efficient Detection of Machine-Generated Text",
+  "year": "2026",
+  "date": "",
+  "venue": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language …",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=YmWi1lgAAAAJ:JV2RwH3_ST0C",
+  "authors": [
+   "Quaremba, G.",
+   "Yan, H.",
+   "Black, E.",
+   "Vrandečić, D.",
+   "Simperl, E."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Hanqi Yan"
+  ]
+ },
+ {
+  "title": "Automonitor-bench: Evaluating the reliability of llm-based misbehavior monitor",
+  "year": "2026",
+  "date": "",
+  "venue": "Findings of the Association for Computational Linguistics: ACL 2026, 2464-2483",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=YmWi1lgAAAAJ:TQgYirikUcIC",
+  "authors": [
+   "Yang, S.",
+   "Hu, J.",
+   "Li, T.",
+   "Yan, H.",
+   "Wang, W.",
+   "Wang, D."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Hanqi Yan"
+  ]
+ },
+ {
+  "title": "GRADE: Probing Knowledge Gaps in LLMs through Gradient Subspace Dynamics",
+  "year": "2026",
+  "date": "2026-04-03",
+  "venue": "arXiv preprint arXiv:2604.02830",
+  "arxiv": "2604.02830",
+  "url": "https://arxiv.org/abs/2604.02830",
+  "authors": [
+   "Wang, Y.",
+   "Liang, Y.",
+   "Lai, Y.",
+   "Zhang, H.",
+   "Yan, H."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Hanqi Yan"
+  ]
+ },
+ {
+  "title": "Not All Code Is Equal: A Data-Centric Study of Code Complexity and LLM Reasoning",
+  "year": "2026",
+  "date": "2026-01-29",
+  "venue": "https://arxiv.org/abs/2601.21894",
+  "arxiv": "2601.21894",
+  "url": "https://arxiv.org/abs/2601.21894",
+  "authors": [
+   "Twist, L.",
+   "Yang, S.",
+   "Yan, H.",
+   "Gong, J.",
+   "Wang, D.",
+   "Yannakoudakis, H.",
+   "Zhang, J. M."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Hanqi Yan",
+   "Dr Helen Yannakoudakis"
+  ]
+ },
+ {
+  "title": "When Thinking Backfires: Mechanistic Insights Into Reasoning-Induced Misalignment",
+  "year": "2025",
+  "date": "",
+  "venue": "ICLR26",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=YmWi1lgAAAAJ:-f6ydRqryjwC",
+  "authors": [
+   "Yan*, H.",
+   "Xu*, H.",
+   "Qi, S.",
+   "Yang, S.",
+   "He, Y."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Hanqi Yan"
+  ]
+ },
+ {
+  "title": "Soft reasoning: Navigating solution spaces in large language models through controlled embedding exploration",
+  "year": "2025",
+  "date": "",
+  "venue": "ICML25",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=YmWi1lgAAAAJ:ZeXyd9-uunAC",
+  "authors": [
+   "Zhu, Q.",
+   "Zhao, R.",
+   "Yan, H.",
+   "He, Y.",
+   "Chen, Y.",
+   "Gui, L."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Hanqi Yan"
+  ]
+ },
+ {
+  "title": "Scireplicate-bench: Benchmarking llms in agent-driven algorithmic reproduction from research papers",
+  "year": "2025",
+  "date": "",
+  "venue": "COLM2025",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=YmWi1lgAAAAJ:QIV2ME_5wuYC",
+  "authors": [
+   "Xiang, Y.",
+   "Yan, H.",
+   "Ouyang, S.",
+   "Gui, L.",
+   "He, Y."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Hanqi Yan"
+  ]
+ },
+ {
+  "title": "Position: LLMs Need a Bayesian Meta-Reasoning Framework for More Robust and Generalizable Reasoning",
+  "year": "2025",
+  "date": "",
+  "venue": "ICML25",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=YmWi1lgAAAAJ:dhFuZR0502QC",
+  "authors": [
+   "Yan, H.",
+   "Zhang, L.",
+   "Li, J.",
+   "Shen, Z.",
+   "He, Y."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Hanqi Yan"
+  ]
+ },
+ {
+  "title": "Direct preference optimization using sparse feature-level constraints",
+  "year": "2025",
+  "date": "",
+  "venue": "ICML25",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=YmWi1lgAAAAJ:aqlVkmm33-oC",
+  "authors": [
+   "Yin, Q.",
+   "Leong, C. T.",
+   "Zhang, H.",
+   "Zhu, M.",
+   "Yan, H.",
+   "Zhang, Q.",
+   "He, Y.",
+   "Li, W.",
+   "Wang, J."
+  ],
+  "truncated": true,
+  "members": [
+   "Dr Hanqi Yan"
+  ]
+ },
+ {
+  "title": "Reasoning-Trace Overflow in Code Generation: An Empirical Study of Explicit Reasoning Models",
+  "year": "2026",
+  "date": "2026-11-04",
+  "venue": "arXiv preprint arXiv:2611.06095",
+  "arxiv": "2611.06095",
+  "url": "https://arxiv.org/abs/2611.06095",
+  "authors": [
+   "Twist, L.",
+   "Yannakoudakis, H.",
+   "Zhang, J. M."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Helen Yannakoudakis"
+  ]
+ },
+ {
+  "title": "Software Engineering for AI-Driven Science",
+  "year": "2026",
+  "date": "2026-10-25",
+  "venue": "arXiv preprint arXiv:2610.34573",
+  "arxiv": "2610.34573",
+  "url": "https://arxiv.org/abs/2610.34573",
+  "authors": [
+   "Twist, L.",
+   "Wu, X.",
+   "Gong, J.",
+   "Ouyang, S.",
+   "Xiao, Y.",
+   "Donato, B.",
+   "Guo, Y.",
+   "Chen, Z.",
+   "Mariani, L.",
+   "Yannakoudakis, H.",
+   "Zhang, J. M."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Helen Yannakoudakis"
+  ]
+ },
+ {
+  "title": "Gradient-Free Test-Time Adaptation for Few-Shot Online Clustering with Large Language Models",
+  "year": "2026",
+  "date": "",
+  "venue": "Findings of the Association for Computational Linguistics: EMNLP 2026, 7865-7891",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=B3WGvRsAAAAJ:pyW8ca7W8N0C",
+  "authors": [
+   "Singh, A. K.",
+   "Yannakoudakis, H."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Helen Yannakoudakis"
+  ]
+ },
+ {
+  "title": "Library Hallucinations in LLM-Generated Code: A Risk Analysis Grounded in Developer Queries",
+  "year": "2026",
+  "date": "",
+  "venue": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language …",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=B3WGvRsAAAAJ:dfsIfKJdRG4C",
+  "authors": [
+   "Twist, L.",
+   "Harman, M.",
+   "Yannakoudakis, H.",
+   "Zhang, J. M."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Helen Yannakoudakis"
+  ]
+ },
+ {
+  "title": "Donors and recipients: On asymmetric transfer across tasks and languages with parameter-efficient fine-tuning",
+  "year": "2026",
+  "date": "",
+  "venue": "Findings of the Association for Computational Linguistics: EMNLP 2026, 1356-1373",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=B3WGvRsAAAAJ:SeFeTyx0c_EC",
+  "authors": [
+   "Dymkiewicz, K.",
+   "Vulić, I.",
+   "Yannakoudakis, H.",
+   "Shapira, E.",
+   "Reichart, R."
+  ],
+  "truncated": true,
+  "members": [
+   "Dr Helen Yannakoudakis"
+  ]
+ },
+ {
+  "title": "Don't Inoculate Everything: Stratified Inoculation Prompting Narrows Backdoor Triggers and Preserves Desired Traits",
+  "year": "2026",
+  "date": "2026-09-28",
+  "venue": "arXiv preprint arXiv:2609.35356",
+  "arxiv": "2609.35356",
+  "url": "https://arxiv.org/abs/2609.35356",
+  "authors": [
+   "Dymkiewicz, K.",
+   "Farrelly, T.",
+   "Prada, A.",
+   "Panigrahi, I.",
+   "Gureja, S.",
+   "Yannakoudakis, H.",
+   "Mullins, R.",
+   "Gillioz, V.",
+   "Tan, D.",
+   "Riché, M."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Helen Yannakoudakis"
+  ]
+ },
+ {
+  "title": "LangChoiceBench: Measuring and Explaining Programming-Language Choice in LLMs",
+  "year": "2026",
+  "date": "2026-08-06",
+  "venue": "arXiv preprint arXiv:2608.06041",
+  "arxiv": "2608.06041",
+  "url": "https://arxiv.org/abs/2608.06041",
+  "authors": [
+   "Twist, L.",
+   "Stone, T.",
+   "Yannakoudakis, H.",
+   "Zhang, J. M."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Helen Yannakoudakis"
+  ]
+ },
+ {
+  "title": "A study of llms’ preferences for libraries and programming languages",
+  "year": "2026",
+  "date": "",
+  "venue": "Findings of the Association for Computational Linguistics: ACL 2026, 331-351",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=B3WGvRsAAAAJ:3s1wT3WcHBgC",
+  "authors": [
+   "Twist, L.",
+   "Zhang, J. M.",
+   "Harman, M.",
+   "Syme, D.",
+   "Noppen, J.",
+   "Yannakoudakis, H."
+  ],
+  "truncated": true,
+  "members": [
+   "Dr Helen Yannakoudakis"
+  ]
+ },
+ {
+  "title": "Reasoning-Trace Collapse: Evaluating the Loss of Explicit Reasoning During Fine-Tuning",
+  "year": "2026",
+  "date": "2026-05-20",
+  "venue": "arXiv preprint arXiv:2605.21127",
+  "arxiv": "2605.21127",
+  "url": "https://arxiv.org/abs/2605.21127",
+  "authors": [
+   "Twist, L.",
+   "Yannakoudakis, H.",
+   "Zhang, J. M."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Helen Yannakoudakis"
+  ]
+ },
+ {
+  "title": "HERTy-Wiki: A Benchmark for Hierarchical Entity Reasoning and Typing in Wikidata",
+  "year": "2026",
+  "date": "",
+  "venue": "European Semantic Web Conference, 277-297",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=B3WGvRsAAAAJ:fPk4N6BV_jEC",
+  "authors": [
+   "Obretincheva, N.",
+   "Yannakoudakis, H.",
+   "Simperl, E."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Helen Yannakoudakis"
+  ]
+ },
+ {
+  "title": "KidsArtBench: Multi-Dimensional Children's Art Evaluation with Attribute-Aware MLLMs",
+  "year": "2025",
+  "date": "",
+  "venue": "Proceedings of EACL 2026",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=B3WGvRsAAAAJ:ZHo1McVdvXMC",
+  "authors": [
+   "Ye, M.",
+   "Zheng, C.",
+   "Yu, Z.",
+   "Xiang, C.",
+   "Zhao, Z.",
+   "Yuan, Z.",
+   "Yannakoudakis, H."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Helen Yannakoudakis"
+  ]
+ },
+ {
+  "title": "The Impact of Off-Policy Training Data on Probe Generalisation",
+  "year": "2025",
+  "date": "2025-11-21",
+  "venue": "arXiv preprint arXiv:2511.17408",
+  "arxiv": "2511.17408",
+  "url": "https://arxiv.org/abs/2511.17408",
+  "authors": [
+   "Kirch, N.",
+   "Dower, S.",
+   "Skapars, A.",
+   "Yannakoudakis, H.",
+   "Lubana, E. S.",
+   "Krasheninnikov, D."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Helen Yannakoudakis"
+  ]
+ },
+ {
+  "title": "Few-Shot Open-Set Classification via Reasoning-Aware Decomposition",
+  "year": "2025",
+  "date": "",
+  "venue": "Proceedings of the 2025 Conference on Empirical Methods in Natural Language …",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=B3WGvRsAAAAJ:pqnbT2bcN3wC",
+  "authors": [
+   "Singh, A. K.",
+   "Yannakoudakis, H."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Helen Yannakoudakis"
+  ]
+ },
+ {
+  "title": "What features in prompts jailbreak llms? investigating the mechanisms behind attacks",
+  "year": "2025",
+  "date": "",
+  "venue": "Proceedings of the 8th BlackboxNLP Workshop: Analyzing and Interpreting …",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=B3WGvRsAAAAJ:lSLTfruPkqcC",
+  "authors": [
+   "Kirch, N. M.",
+   "Weisser, C. N.",
+   "Field, S.",
+   "Yannakoudakis, H.",
+   "Casper, S."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Helen Yannakoudakis"
+  ]
+ },
+ {
+  "title": "A Functional Perspective on Knowledge Distillation in Neural Networks",
+  "year": "2025",
+  "date": "2025-10-14",
+  "venue": "arXiv preprint arXiv:2510.12615",
+  "arxiv": "2510.12615",
+  "url": "https://arxiv.org/abs/2510.12615",
+  "authors": [
+   "Mason-Williams, I.",
+   "Mason-Williams, G.",
+   "Yannakoudakis, H."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Helen Yannakoudakis"
+  ]
+ },
+ {
+  "title": "A Function-Centric Perspective on Flat and Sharp Minima",
+  "year": "2025",
+  "date": "2025-10-14",
+  "venue": "arXiv preprint arXiv:2510.12451",
+  "arxiv": "2510.12451",
+  "url": "https://arxiv.org/abs/2510.12451",
+  "authors": [
+   "Mason-Williams, I.",
+   "Mason-Williams, G.",
+   "Yannakoudakis, H."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Helen Yannakoudakis"
+  ]
+ },
+ {
+  "title": "Rethinking Knowledge Distillation: A Data Dependent Regulariser With a Negative Asymmetric Payoff",
+  "year": "2025",
+  "date": "",
+  "venue": "",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=B3WGvRsAAAAJ:M05iB0D1s5AC",
+  "authors": [
+   "Mason-Williams, I.",
+   "Mason-Williams, G.",
+   "Yannakoudakis, H."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Helen Yannakoudakis"
+  ]
+ },
+ {
+  "title": "Library Hallucinations in LLM-Generated Code: A Risk Analysis Grounded in Developer Queries",
+  "year": "2025",
+  "date": "2025-09-26",
+  "venue": "arXiv e-prints, arXiv: 2509.22202",
+  "arxiv": "2509.22202",
+  "url": "https://arxiv.org/abs/2509.22202",
+  "authors": [
+   "Twist, L.",
+   "Harman, M.",
+   "Yannakoudakis, H.",
+   "Zhang, J. M."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Helen Yannakoudakis"
+  ]
+ },
+ {
+  "title": "A Survey of Cognitive Distortion Detection and Classification in NLP",
+  "year": "2025",
+  "date": "",
+  "venue": "Proceedings of EMNLP (Findings)",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=B3WGvRsAAAAJ:35N4QoGY0k4C",
+  "authors": [
+   "Sage, A.",
+   "Keppens, J.",
+   "Yannakoudakis, H."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Helen Yannakoudakis"
+  ]
+ },
+ {
+  "title": "Machine unlearning in audio: Bridging the modality gap via the prune and regrow paradigm",
+  "year": "2025",
+  "date": "",
+  "venue": "",
+  "arxiv": "",
+  "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&citation_for_view=B3WGvRsAAAAJ:RYcK_YlVTxYC",
+  "authors": [
+   "Mason-Williams, I.",
+   "Han, J.",
+   "Yannakoudakis, H.",
+   "Mascolo, C."
+  ],
+  "truncated": false,
+  "members": [
+   "Dr Helen Yannakoudakis"
+  ]
+ }
+]

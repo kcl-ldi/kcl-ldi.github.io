@@ -77,32 +77,37 @@ def same(a, b):
     return n > 40 and a["authors"][0] == b["authors"][0] and difflib.SequenceMatcher(None, x[:n], y[:n], False).ratio() > 0.93
 
 
-pubs = {}
-for member in json.loads((ROOT / "people.json").read_text(encoding="utf-8"))["primary"]:
-    feed = FEED.format(member["url"].rstrip("/").split("/")[-1])
-    items = fetch(feed)
-    if len(items) >= 50:  # a feed stops at 50, most recently added first: also take the 50 latest by year
-        items += fetch(feed + BY_YEAR)
-    recent = 0
-    for item in {i.findtext("link"): i for i in items}.values():
-        p = parse(item)
-        if p["date"] >= CUTOFF and p["title"] not in EXCLUDE:
-            recent += 1
-            pubs.setdefault(p["url"], p)["members"].append(member["name"])
-    print(f"{member['name']}: {recent}")
+def main():
+    pubs = {}
+    for member in json.loads((ROOT / "people.json").read_text(encoding="utf-8"))["primary"]:
+        feed = FEED.format(member["url"].rstrip("/").split("/")[-1])
+        items = fetch(feed)
+        if len(items) >= 50:  # a feed stops at 50, most recently added first: also take the 50 latest by year
+            items += fetch(feed + BY_YEAR)
+        recent = 0
+        for item in {i.findtext("link"): i for i in items}.values():
+            p = parse(item)
+            if p["date"] >= CUTOFF and p["title"] not in EXCLUDE:
+                recent += 1
+                pubs.setdefault(p["url"], p)["members"].append(member["name"])
+        print(f"{member['name']}: {recent}")
 
-# Best record first: published, then with a venue, then with a full date
-ranked = sorted(pubs.values(), key=lambda p: (p["in_press"], not p["venue"], p["date"].endswith("-01-01"), p["url"]))
-kept = []
-for p in ranked:
-    twin = next((k for k in kept if same(k, p)), None)
-    if twin:
-        twin["members"] = sorted(set(twin["members"]) | set(p["members"]))
-        print("duplicate left out:", p["title"])
-    else:
-        kept.append(p)
-kept.sort(key=lambda p: p["title"])
-kept.sort(key=lambda p: p["date"], reverse=True)
-(ROOT / "publications.json").write_text(
-    json.dumps({"updated": date.today().isoformat(), "publications": kept}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-print(len(kept), "publications since", CUTOFF)
+    # Best record first: published, then with a venue, then with a full date
+    ranked = sorted(pubs.values(), key=lambda p: (p["in_press"], not p["venue"], p["date"].endswith("-01-01"), p["url"]))
+    kept = []
+    for p in ranked:
+        twin = next((k for k in kept if same(k, p)), None)
+        if twin:
+            twin["members"] = sorted(set(twin["members"]) | set(p["members"]))
+            print("duplicate left out:", p["title"])
+        else:
+            kept.append(p)
+    kept.sort(key=lambda p: p["title"])
+    kept.sort(key=lambda p: p["date"], reverse=True)
+    (ROOT / "publications.json").write_text(
+        json.dumps({"updated": date.today().isoformat(), "publications": kept}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    print(len(kept), "publications since", CUTOFF)
+
+
+if __name__ == "__main__":
+    main()

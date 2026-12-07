@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
 """Generate the LDI website. Edit people.json (or the text below), then run: python3 build.py"""
+import hashlib
 import json
-import re
 import unicodedata
 from itertools import groupby
 from html import escape as e
 from pathlib import Path
+
+import publications
 
 ROOT = Path(__file__).resolve().parent
 PEOPLE = json.loads((ROOT / "people.json").read_text(encoding="utf-8"))
@@ -22,6 +24,7 @@ for members in PEOPLE.values():
     members.sort(key=by_surname)
 
 GROUP = "Language and Data Intelligence"
+CSS_VERSION = hashlib.sha256((ROOT / "style.css").read_bytes()).hexdigest()[:8]  # so browsers never use an old copy
 
 ICONS = {
     "home": "M12 3 2 11.5h3V21h5.5v-6h3v6H19v-9.5h3z",
@@ -67,7 +70,7 @@ def page(filename, title, body):
 <link rel="preload" href="fonts/lato-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/lato-300.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/lato-700.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v={CSS_VERSION}">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -145,9 +148,10 @@ def authors_html(pub, limit=12):
         if m["name"] in pub["members"]:
             words = [w for w in m["name"].split() if w not in ("Dr", "Professor")]
             keys.add((letters(m.get("surname") or words[-1]), words[0][0]))
-    out, skipped = [], False
+    out, skipped, seen = [], False, set()
     for n, author in enumerate(pub["authors"]):
         surname, _, initials = author.partition(", ")
+        seen.add((letters(surname), initials[:1]))
         ours = (letters(surname), initials[:1]) in keys
         if len(pub["authors"]) > limit and n >= 6 and not ours:
             skipped = True
@@ -155,22 +159,26 @@ def authors_html(pub, limit=12):
         name = e(f"{initials} {surname}".strip()).replace(" ", "&nbsp;")
         out.append(("… " if skipped else "") + (f"<b>{name}</b>" if ours else name))
         skipped = False
-    return ", ".join(out) + (" et&nbsp;al." if skipped else "")
+    if pub["truncated"]:  # Scholar's list stops early: make sure our members are named
+        for m in PEOPLE["primary"]:
+            words = [w for w in m["name"].split() if w not in ("Dr", "Professor")]
+            name = f"{words[0][0]}.&nbsp;{e(m.get('surname') or words[-1])}".replace(" ", "&nbsp;")
+            if m["name"] in pub["members"] and (letters(m.get("surname") or words[-1]), words[0][0]) not in seen:
+                out.append(f"… <b>{name}</b>")
+    return ", ".join(out) + (" et&nbsp;al." if skipped or pub["truncated"] else "")
 
 
 def pub_html(p):
-    venue = p["venue"]
-    if venue.isupper():
-        venue = re.sub(r"\b(Of|In|And|For|The)\b", lambda m: m[0].lower(), venue.title())
-    meta = [f"<i>{e(venue)}</i>" if venue else "", e(p["when"]).replace(" ", "&nbsp;"), "In&nbsp;press" if p["in_press"] else ""]
     return (f'<li><h3><a href="{e(p["url"])}">{e(p["title"])}</a></h3><p>{authors_html(p)}</p>'
-            f'<p class="meta">{" &middot; ".join(m for m in meta if m)}</p></li>')
+            f'<p class="meta">{e(p["venue"])}</p></li>')
 
 
-PUBS = json.loads((ROOT / "publications.json").read_text(encoding="utf-8"))
-years = groupby(PUBS["publications"], key=lambda p: p["date"][:4])
+PUBS, no_venue = publications.load()
+for title in no_venue:
+    print("Not listed, no venue known:", title)
+years = groupby(PUBS, key=lambda p: p["year"])
 page("publications.html", "Publications", """<div class="pagehead"><div class="wrap"><p class="eyebrow">King's College London &middot; Department of Informatics</p><h1>Publications</h1>
-<p>Publications by our primary members from 2025 and 2026, taken from <a href="https://kclpure.kcl.ac.uk/portal/">King's research portal</a>. Names of primary members are in bold.</p>
+<p>Publications by our primary members from 2025 and 2026, collected from <a href="https://kclpure.kcl.ac.uk/portal/">King's research portal</a> and Google Scholar. Names of primary members are in bold.</p>
 </div></div>
 """ + "".join(section(y, '<ul class="pubs">' + "\n".join(map(pub_html, group)) + "</ul>", "shade" if i % 2 else "") for i, (y, group) in enumerate(years)))
 
@@ -178,5 +186,6 @@ page("contact.html", "Contact", """<div class="pagehead"><div class="wrap"><p cl
 <p>To get in touch about research, collaboration or PhD opportunities, please contact the relevant academic directly: their email addresses are on the profiles linked from our <a href="people.html">People</a> page.</p>
 </div></div>
 """ + section("Find Us", """<address>Language and Data Intelligence<br>Department of Informatics<br>King's College London<br>Bush House, 30 Aldwych<br>London WC2B 4BG<br>United Kingdom</address>
-<p class="more"><a href="https://www.openstreetmap.org/search?query=Bush%20House%2C%20Aldwych%2C%20London">View on a map &rarr;</a></p>"""))
+<iframe class="map" src="https://www.google.com/maps?q=Bush+House,+30+Aldwych,+London+WC2B+4BG&amp;z=16&amp;hl=en&amp;output=embed" title="Map showing Bush House, 30 Aldwych, London" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+<p class="more"><a href="https://www.google.com/maps/search/?api=1&amp;query=Bush+House%2C+30+Aldwych%2C+London+WC2B+4BG">Open in Google Maps &rarr;</a></p>"""))
 print("Built", ", ".join(n for n, _, _ in NAV))
